@@ -13,6 +13,8 @@ FD 1.9.8.5 原版及三个逆向复刻版本的源码、可执行程序和验证
 
 GitHub 文件页面点击 **Download raw file** 下载程序；也可以克隆整个仓库。Windows Python 单文件 EXE 已包含运行时。Ubuntu 程序不依赖 Windows、Wine 或 Python，系统库及字体依赖请使用下面的 deb 安装。
 
+三个复刻都独立实现，不调用原版 `FD.exe`，也不调用另外两套复刻。独立运行仍需要目标操作系统和系统依赖：Windows Rust 当前 EXE 动态链接 `VCRUNTIME140.dll`，目标 Windows x64 需具备 [Microsoft Visual C++ 2015–2022 x64 运行库](https://aka.ms/vs/17/release/vc_redist.x64.exe)；Python 版已将 Python 运行时和运行库打进单文件。Ubuntu 建议使用 deb 安装所声明的系统库、字体与桌面文件选择服务，裸 ELF 和便携包仍需这些系统依赖。操作设备还需相应串口驱动和访问权限。
+
 ## Windows
 
 `windows/FD1985-250729/` 包含原版、两份复刻 EXE 和原随附配置。`windows/FD_rust/`、`windows/FD_python/` 分别维护源码、资源、测试与记录。仅检查复刻界面时可运行：

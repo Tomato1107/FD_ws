@@ -1,0 +1,533 @@
+{
+  "artifact": "FD1985-250729\\FD.exe",
+  "sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "method": "Read-only original PE bytes, RT_STRING UTF-16 length validation, retained search-handler instruction byte verification",
+  "strings": [
+    {
+      "id": 153,
+      "language": 1033,
+      "offset": "0x6bcec",
+      "utf16_length": 4,
+      "text": "Open",
+      "bytes": "4f00700065006e00"
+    },
+    {
+      "id": 154,
+      "language": 1033,
+      "offset": "0x6bcf6",
+      "utf16_length": 6,
+      "text": "Search",
+      "bytes": "530065006100720063006800"
+    },
+    {
+      "id": 155,
+      "language": 1033,
+      "offset": "0x6bd04",
+      "utf16_length": 5,
+      "text": "Close",
+      "bytes": "43006c006f0073006500"
+    },
+    {
+      "id": 156,
+      "language": 1033,
+      "offset": "0x6bd10",
+      "utf16_length": 4,
+      "text": "Stop",
+      "bytes": "530074006f007000"
+    },
+    {
+      "id": 157,
+      "language": 1033,
+      "offset": "0x6bd1a",
+      "utf16_length": 19,
+      "text": "Ping ID:%d Servo...",
+      "bytes": "500069006e0067002000490044003a0025006400200053006500720076006f002e002e002e00"
+    },
+    {
+      "id": 159,
+      "language": 1033,
+      "offset": "0x6bd52",
+      "utf16_length": 5,
+      "text": "Modle",
+      "bytes": "4d006f0064006c006500"
+    },
+    {
+      "id": 153,
+      "language": 2052,
+      "offset": "0x6bd70",
+      "utf16_length": 2,
+      "text": "打开",
+      "bytes": "5362005f"
+    },
+    {
+      "id": 154,
+      "language": 2052,
+      "offset": "0x6bd76",
+      "utf16_length": 2,
+      "text": "搜索",
+      "bytes": "1c64227d"
+    },
+    {
+      "id": 155,
+      "language": 2052,
+      "offset": "0x6bd7c",
+      "utf16_length": 2,
+      "text": "关闭",
+      "bytes": "7351ed95"
+    },
+    {
+      "id": 156,
+      "language": 2052,
+      "offset": "0x6bd82",
+      "utf16_length": 2,
+      "text": "停止",
+      "bytes": "5c50626b"
+    },
+    {
+      "id": 157,
+      "language": 2052,
+      "offset": "0x6bd88",
+      "utf16_length": 14,
+      "text": "正在查找 ID:%d ...",
+      "bytes": "636b2857e5677e622000490044003a002500640020002e002e002e00"
+    },
+    {
+      "id": 159,
+      "language": 2052,
+      "offset": "0x6bdb0",
+      "utf16_length": 2,
+      "text": "型号",
+      "bytes": "8b57f753"
+    },
+    {
+      "id": 160,
+      "language": 1033,
+      "offset": "0x6bdb6",
+      "utf16_length": 2,
+      "text": "ID",
+      "bytes": "49004400"
+    },
+    {
+      "id": 161,
+      "language": 1033,
+      "offset": "0x6bdbc",
+      "utf16_length": 5,
+      "text": "Debug",
+      "bytes": "44006500620075006700"
+    },
+    {
+      "id": 162,
+      "language": 1033,
+      "offset": "0x6bdc8",
+      "utf16_length": 11,
+      "text": "Programming",
+      "bytes": "500072006f006700720061006d006d0069006e006700"
+    },
+    {
+      "id": 163,
+      "language": 1033,
+      "offset": "0x6bde0",
+      "utf16_length": 7,
+      "text": "Upgrade",
+      "bytes": "5500700067007200610064006500"
+    },
+    {
+      "id": 166,
+      "language": 1033,
+      "offset": "0x6be1a",
+      "utf16_length": 12,
+      "text": "Select ID:%d",
+      "bytes": "530065006c006500630074002000490044003a0025006400"
+    },
+    {
+      "id": 160,
+      "language": 2052,
+      "offset": "0x6bea6",
+      "utf16_length": 3,
+      "text": "ID号",
+      "bytes": "49004400f753"
+    },
+    {
+      "id": 161,
+      "language": 2052,
+      "offset": "0x6beae",
+      "utf16_length": 2,
+      "text": "调试",
+      "bytes": "038cd58b"
+    },
+    {
+      "id": 162,
+      "language": 2052,
+      "offset": "0x6beb4",
+      "utf16_length": 2,
+      "text": "编程",
+      "bytes": "167f0b7a"
+    },
+    {
+      "id": 163,
+      "language": 2052,
+      "offset": "0x6beba",
+      "utf16_length": 2,
+      "text": "升级",
+      "bytes": "4753a77e"
+    },
+    {
+      "id": 166,
+      "language": 2052,
+      "offset": "0x6bed4",
+      "utf16_length": 7,
+      "text": "选中ID:%d",
+      "bytes": "09902d4e490044003a0025006400"
+    }
+  ],
+  "search_handler": [
+    {
+      "address": "0x407190",
+      "offset": "0x6590",
+      "bytes": "56",
+      "assembly": "push    esi"
+    },
+    {
+      "address": "0x407191",
+      "offset": "0x6591",
+      "bytes": "8bf1",
+      "assembly": "mov     esi, ecx"
+    },
+    {
+      "address": "0x407193",
+      "offset": "0x6593",
+      "bytes": "83bee80d000000",
+      "assembly": "cmp     dword ptr [esi + 0xde8], 0"
+    },
+    {
+      "address": "0x40719a",
+      "offset": "0x659a",
+      "bytes": "0f8494000000",
+      "assembly": "je      0x407234"
+    },
+    {
+      "address": "0x4071a0",
+      "offset": "0x65a0",
+      "bytes": "53",
+      "assembly": "push    ebx"
+    },
+    {
+      "address": "0x4071a1",
+      "offset": "0x65a1",
+      "bytes": "57",
+      "assembly": "push    edi"
+    },
+    {
+      "address": "0x4071a2",
+      "offset": "0x65a2",
+      "bytes": "6898040000",
+      "assembly": "push    0x498"
+    },
+    {
+      "address": "0x4071a7",
+      "offset": "0x65a7",
+      "bytes": "e80a1c0100",
+      "assembly": "call    0x418db6"
+    },
+    {
+      "address": "0x4071ac",
+      "offset": "0x65ac",
+      "bytes": "6894040000",
+      "assembly": "push    0x494"
+    },
+    {
+      "address": "0x4071b1",
+      "offset": "0x65b1",
+      "bytes": "8bce",
+      "assembly": "mov     ecx, esi"
+    },
+    {
+      "address": "0x4071b3",
+      "offset": "0x65b3",
+      "bytes": "8bf8",
+      "assembly": "mov     edi, eax"
+    },
+    {
+      "address": "0x4071b5",
+      "offset": "0x65b5",
+      "bytes": "e8fc1b0100",
+      "assembly": "call    0x418db6"
+    },
+    {
+      "address": "0x4071ba",
+      "offset": "0x65ba",
+      "bytes": "83beec0d000000",
+      "assembly": "cmp     dword ptr [esi + 0xdec], 0"
+    },
+    {
+      "address": "0x4071c1",
+      "offset": "0x65c1",
+      "bytes": "8bd8",
+      "assembly": "mov     ebx, eax"
+    },
+    {
+      "address": "0x4071c3",
+      "offset": "0x65c3",
+      "bytes": "7563",
+      "assembly": "jne     0x407228"
+    },
+    {
+      "address": "0x4071c5",
+      "offset": "0x65c5",
+      "bytes": "8b8ee4000000",
+      "assembly": "mov     ecx, dword ptr [esi + 0xe4]"
+    },
+    {
+      "address": "0x4071cb",
+      "offset": "0x65cb",
+      "bytes": "e870a6ffff",
+      "assembly": "call    0x401840"
+    },
+    {
+      "address": "0x4071d0",
+      "offset": "0x65d0",
+      "bytes": "8b8edc000000",
+      "assembly": "mov     ecx, dword ptr [esi + 0xdc]"
+    },
+    {
+      "address": "0x4071d6",
+      "offset": "0x65d6",
+      "bytes": "e8351a0000",
+      "assembly": "call    0x408c10"
+    },
+    {
+      "address": "0x4071db",
+      "offset": "0x65db",
+      "bytes": "8b8ee0000000",
+      "assembly": "mov     ecx, dword ptr [esi + 0xe0]"
+    },
+    {
+      "address": "0x4071e1",
+      "offset": "0x65e1",
+      "bytes": "e81a7d0000",
+      "assembly": "call    0x40ef00"
+    },
+    {
+      "address": "0x4071e6",
+      "offset": "0x65e6",
+      "bytes": "8b86f80d0000",
+      "assembly": "mov     eax, dword ptr [esi + 0xdf8]"
+    },
+    {
+      "address": "0x4071ec",
+      "offset": "0x65ec",
+      "bytes": "50",
+      "assembly": "push    eax"
+    },
+    {
+      "address": "0x4071ed",
+      "offset": "0x65ed",
+      "bytes": "8bcf",
+      "assembly": "mov     ecx, edi"
+    },
+    {
+      "address": "0x4071ef",
+      "offset": "0x65ef",
+      "bytes": "e8ac1c0100",
+      "assembly": "call    0x418ea0"
+    },
+    {
+      "address": "0x4071f4",
+      "offset": "0x65f4",
+      "bytes": "8b4b20",
+      "assembly": "mov     ecx, dword ptr [ebx + 0x20]"
+    },
+    {
+      "address": "0x4071f7",
+      "offset": "0x65f7",
+      "bytes": "6a00",
+      "assembly": "push    0"
+    },
+    {
+      "address": "0x4071f9",
+      "offset": "0x65f9",
+      "bytes": "6a00",
+      "assembly": "push    0"
+    },
+    {
+      "address": "0x4071fb",
+      "offset": "0x65fb",
+      "bytes": "6809100000",
+      "assembly": "push    0x1009"
+    },
+    {
+      "address": "0x407200",
+      "offset": "0x6600",
+      "bytes": "51",
+      "assembly": "push    ecx"
+    },
+    {
+      "address": "0x407201",
+      "offset": "0x6601",
+      "bytes": "ff156c354500",
+      "assembly": "call    dword ptr [0x45356c]"
+    },
+    {
+      "address": "0x407207",
+      "offset": "0x6607",
+      "bytes": "6a00",
+      "assembly": "push    0"
+    },
+    {
+      "address": "0x407209",
+      "offset": "0x6609",
+      "bytes": "6a00",
+      "assembly": "push    0"
+    },
+    {
+      "address": "0x40720b",
+      "offset": "0x660b",
+      "bytes": "6a00",
+      "assembly": "push    0"
+    },
+    {
+      "address": "0x40720d",
+      "offset": "0x660d",
+      "bytes": "6a00",
+      "assembly": "push    0"
+    },
+    {
+      "address": "0x40720f",
+      "offset": "0x660f",
+      "bytes": "56",
+      "assembly": "push    esi"
+    },
+    {
+      "address": "0x407210",
+      "offset": "0x6610",
+      "bytes": "68606c4000",
+      "assembly": "push    0x406c60"
+    },
+    {
+      "address": "0x407215",
+      "offset": "0x6615",
+      "bytes": "c786ec0d000001000000",
+      "assembly": "mov     dword ptr [esi + 0xdec], 1"
+    },
+    {
+      "address": "0x40721f",
+      "offset": "0x661f",
+      "bytes": "e832c40100",
+      "assembly": "call    0x423656"
+    },
+    {
+      "address": "0x407224",
+      "offset": "0x6624",
+      "bytes": "5f",
+      "assembly": "pop     edi"
+    },
+    {
+      "address": "0x407225",
+      "offset": "0x6625",
+      "bytes": "5b",
+      "assembly": "pop     ebx"
+    },
+    {
+      "address": "0x407226",
+      "offset": "0x6626",
+      "bytes": "5e",
+      "assembly": "pop     esi"
+    },
+    {
+      "address": "0x407227",
+      "offset": "0x6627",
+      "bytes": "c3",
+      "assembly": "ret     "
+    },
+    {
+      "address": "0x407228",
+      "offset": "0x6628",
+      "bytes": "5f",
+      "assembly": "pop     edi"
+    },
+    {
+      "address": "0x407229",
+      "offset": "0x6629",
+      "bytes": "c786ec0d000000000000",
+      "assembly": "mov     dword ptr [esi + 0xdec], 0"
+    },
+    {
+      "address": "0x407233",
+      "offset": "0x6633",
+      "bytes": "5b",
+      "assembly": "pop     ebx"
+    },
+    {
+      "address": "0x407234",
+      "offset": "0x6634",
+      "bytes": "5e",
+      "assembly": "pop     esi"
+    },
+    {
+      "address": "0x407235",
+      "offset": "0x6635",
+      "bytes": "c3",
+      "assembly": "ret     "
+    },
+    {
+      "address": "0x407236",
+      "offset": "0x6636",
+      "bytes": "cc",
+      "assembly": "int3    "
+    },
+    {
+      "address": "0x407237",
+      "offset": "0x6637",
+      "bytes": "cc",
+      "assembly": "int3    "
+    },
+    {
+      "address": "0x407238",
+      "offset": "0x6638",
+      "bytes": "cc",
+      "assembly": "int3    "
+    },
+    {
+      "address": "0x407239",
+      "offset": "0x6639",
+      "bytes": "cc",
+      "assembly": "int3    "
+    },
+    {
+      "address": "0x40723a",
+      "offset": "0x663a",
+      "bytes": "cc",
+      "assembly": "int3    "
+    },
+    {
+      "address": "0x40723b",
+      "offset": "0x663b",
+      "bytes": "cc",
+      "assembly": "int3    "
+    },
+    {
+      "address": "0x40723c",
+      "offset": "0x663c",
+      "bytes": "cc",
+      "assembly": "int3    "
+    },
+    {
+      "address": "0x40723d",
+      "offset": "0x663d",
+      "bytes": "cc",
+      "assembly": "int3    "
+    },
+    {
+      "address": "0x40723e",
+      "offset": "0x663e",
+      "bytes": "cc",
+      "assembly": "int3    "
+    },
+    {
+      "address": "0x40723f",
+      "offset": "0x663f",
+      "bytes": "cc",
+      "assembly": "int3    "
+    }
+  ]
+}

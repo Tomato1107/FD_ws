@@ -1,0 +1,144 @@
+ACTION ["controls", {"firmware_delay": 0.08}]
+ACTION ["click", 1065, 711]
+ACTION ["sleep", 0.5]
+ACTION ["mark", "013-cancel-fw"]
+ACTION ["click", 536, 444]
+ACTION ["sleep", 0.8]
+ACTION ["click", 1065, 711]
+ACTION ["sleep", 0.5]
+ACTION ["assert_kind", "013-cancel-fw", "firmware"]
+PASS fresh wire events firmware 20
+ACTION ["assert_no_more_kind", "firmware", 0.5]
+PASS stopped wire operation firmware
+ACTION ["shot", "117-013-firmware-cancelled"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+调试 编程
+端口 号 jdewttys4 通信 测试
+ID 成 功 ”失败 ”响应 hs SFB Ys kbit/s
+ater 115200 了
+TX0B/RX0B-: 失 败 0
+人 NONE 了
+it 100
+关闭
+SAUER
+搜索
+oe 测试 清除
+1 srs3215
+BHR
+2 STS3040
+3 3.3(FT22)
+4 SM29BLMD
+9 scs215
+(GB 19/512
+* 在 线 检测 打开 固件 升级 固件
+简体 中 文 v
+
+ 
+
+设置 ”操作 失败 离线 | TX0B/RX 0B.01s
+
+EEN, 设 备 可 能 停留 在 引导 程序 。 请 重新 连接 并 按 设 备 人 外流 程 处 理 .
+
+* 错误 详情
+ACTION ["controls", {}]
+ACTION ["click", 175, 200]
+ACTION ["sleep", 0.5]
+ACTION ["click", 175, 200]
+ACTION ["sleep", 0.5]
+ACTION ["click", 174, 283]
+ACTION ["sleep", 4]
+ACTION ["shot", "118-013-firmware-reconnected"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+通信 设置
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+jeep 100
+
+关闭
+
+ 
+
+ 
+
+ID 型 号
+
+1 SrS3215
+2 STS3040
+3 3.3(Fr22)
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+调试 we
+通信 测试
+
+ 
+
+D RR FRR ATs SHES bins
+TXOB/RXOB- Sem O-
+
+测试
+
+清除
+
+ 
+
+固件 升级
+
+ 
+
+三 om
+
+ 
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+
+ 
+
+设置 ”停止 离线 | TX0B/RX0B.0hs

@@ -1,0 +1,65 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 145
+ 
+
+ 
+
+ 
+
+ 
+
+调试 编程
+通信 测试
+ID ah RAK MAR US 平均 15 kbit/s
+1 106 521464 52815.0 169.40
+2 104 53112377 53533.1 0.00
+
+‘TX 36505 B /RX 139080 B - SER 105,
+
+清除
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID we
+2 STS3040
+3 3.3(FT22)
+4 SM29BLMD
+9 scs21s
+语言
+简体 中 文 全
+
+固件 升级
+
+ 
+
+@-of
+
+ 
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+
+ 
+
+设置 ”通信 测试 已 停止 离线 | TX 36505 B/RX 139080B .112377 hs

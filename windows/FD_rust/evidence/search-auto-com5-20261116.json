@@ -1,0 +1,17 @@
+{
+  "baud": 1000000,
+  "default_port": "COM5",
+  "desktop_verified": false,
+  "errors": [],
+  "kind": "packaged own hidden controls + real serial scan",
+  "native_rows": [],
+  "parity": "NONE",
+  "port": "COM5",
+  "scan_seconds": 23.2771981,
+  "search_button": "搜索",
+  "search_list_enabled": true,
+  "status": "停止",
+  "success": true,
+  "timeout_ms": 25,
+  "worker_stopped": true
+}

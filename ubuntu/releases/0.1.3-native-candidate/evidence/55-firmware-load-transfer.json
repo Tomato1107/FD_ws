@@ -1,0 +1,1 @@
+[["click",440,321],["key","Return"],["sleep",0.5],["click",1065,711],["sleep",0.5],["shot","113-013-firmware-confirm"],["mark","013-firmware"],["click",608,444],["sleep",2],["assert_firmware","/home/fdtest/firmware.bin"],["shot","114-013-firmware-completed"]]

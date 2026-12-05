@@ -1,0 +1,1 @@
+[["click",105,396],["sleep",0.4],["click",446,36],["mark","final-invalid-param-real"],["click",450,88],["sleep",1.5],["shot","174-invalid-param-dialog",true],["click",440,295],["key","ctrl+l"],["paste","/home/fdtest/invalid.xdat"],["key","Return"],["sleep",1],["shot","175-final-invalid-param-real",true]]

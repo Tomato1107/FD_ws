@@ -1,0 +1,372 @@
+ACTION ["sleep", 1]
+ACTION ["activate"]
+ACTION ["key", "alt+F5"]
+ACTION ["resize", 1180, 820]
+ACTION ["click", 175, 213]
+ACTION ["click", 174, 301]
+ACTION ["sleep", 5]
+ACTION ["click", 100, 420]
+ACTION ["mark", "final-native-motion"]
+ACTION ["field", 565, 561, "2456"]
+ACTION ["sleep", 0.5]
+ACTION ["assert_write", "final-native-motion", {"id": 1, "address": 41}]
+PASS actual wire write {'id': 1, 'address': 41}
+ACTION ["assert_state", 1, "target", 2456]
+PASS peer state [1, 'target', 2456]
+ACTION ["shot", "70-final-native-debug-zh"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 123
+Detected 33 diacritics
+fC)
+v BAD
+V 速度 ( 绿 )
+电流 ( 青 )
+温度 6
+BERGE)
+
+水 平 位 移
+
+水 平 缩放
+
+0
+
+0
+
+于
+于
+了 二 PSPSPS IE TIP TIES
+SEES
+
+有
+
+---h--rh--h--h--h--h--h--h--h--h-
+LT LTLCLL LU
+
+1
+---H--r--H--H--r--r--H--r--r--r-
+
+“yuettbtbas
+
+ 
+
+123
+
+120V
+
+aE:
+
+25
+
+电流 :
+
+2456
+
+位 置 :
+
+36°C
+
+am
+
+2456
+
+目标
+
+移动 :
+
+通信 正常 (0x00)
+
+状态 :
+
+导出
+
+0
+
+bial)
+
+清空
+
+0
+
+文件 行 数 。 /home/fdtest/F
+
+ 
+
+ 
+
+ 
+
+ 
+
+同步 写 Ros 扭矩 输出
+
+普通 写
+
+行
+
+3
+
+目标
+
+加 速度
+
+ 
+
+ 
+
+自动 调试
+
+EHH) 2500
+
+0
+
+20
+
+1023 步 数 延 时
+
+结束
+
+ 
+
+ 
+
+通信 设置
+
+/dewttys4
+115200
+
+Os
+波 特 率
+校 验 位
+
+超时
+ID 型 号
+
+ 
+
+关闭
+搜索
+
+NONE
+100
+
+ 
+
+2 STS3040
+
+3 33(FT22)
+
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+设 杆 ”运动 指令 已 发 送 离线 | TX 494B/RX 1125B .45778 hs
+ACTION ["click", 446, 36]
+ACTION ["mark", "native-filter"]
+ACTION ["field", 1000, 270, "13"]
+ACTION ["assert_no_write", "native-filter"]
+PASS no write native-filter
+ACTION ["click", 275, 168]
+ACTION ["mark", "native-parameter"]
+ACTION ["field", 950, 735, "66"]
+ACTION ["sleep", 1]
+ACTION ["assert_write", "native-parameter", {"id": 1, "address": 13, "data": "42"}]
+PASS actual wire write {'id': 1, 'address': 13, 'data': '42'}
+ACTION ["shot", "71-final-native-parameter-write"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+at 编程 HR
+woe /devtbs4 了
+wee 115200 了 保存 参数 mAs 数 在 线 乱入 Le
+wantr = NONE 了 sok ERR
+we 100 13 最 高 温度 上 限 66 。。 EPROM aR
+关闭
+sem
+搜索
+ID 型 号
+2 STS3040
+3 3.3(FT22)
+4 sMz9BLVD
+9 scs215
+we
+简体 中 文 a
+
+ 
+
+ 
+
+设置 ”参数 已 写 和 并 重新 读 取 离线
+
+TX1326B/RX 3517B.50767 hs
+
+通信 正常 (0x00)
+
+B
+
+编辑 默认 参数
+设备 内 备份
+ACTION ["field", 1000, 270, "56"]
+ACTION ["click", 275, 168]
+ACTION ["mark", "native-readonly"]
+ACTION ["field", 950, 735, "999"]
+ACTION ["click", 1080, 735]
+ACTION ["assert_no_write", "native-readonly"]
+PASS no write native-readonly
+ACTION ["shot", "72-final-native-readonly"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 155
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+调试 编程 升级
+ane /devtbyst v
+wx 115000 sere men BRA tee
+校 验 位 NONE 工 地 址 wee ff 区 域 BS
+100 (BE) sinttat 24s6 seam 。 只 读
+关闭
+SAUER
+搜索
+1D ms
+2 sTs3040
+3 33(Fr22)
+4 SM29BLMD
+9 scs215
+语言
+简体 中 文 四
+
+ 
+
+ 
+
+设置 ”参数 已 写 和 并 重新 读 取 离线
+
+TX1326B/RX 3517B.50767 hs
+
+通信 正常 (0x00)
+
+56
+
+编辑 默认 参数
+设备 内 备份
+
+范围 一 …
+默认 0
+
+56: 当前 位 置
+ACTION ["field", 1000, 270, "ID"]
+ACTION ["click", 275, 168]
+ACTION ["mark", "native-collision"]
+ACTION ["field", 950, 735, "2"]
+ACTION ["sleep", 0.5]
+ACTION ["assert_no_write", "native-collision"]
+PASS no write native-collision
+ACTION ["shot", "73-final-native-id-collision"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+at 编程 Hh
+woe — /devittys4 v
+wee (115200 保存 参数 mAs 数 在 线 乱入 恢复 参数
+位 NONE 了 Sk m 有 表 值 区域 。 读 写
+100 >t EPROM es
+关闭
+sem
+搜索
+ID 型 号
+2 STS3040
+3 3.3(FT22)
+4 sMz9BLVD
+9 scs215
+we
+be ¥
+
+ 
+
+ 
+
+设置 ”参数 已 写 入 并 重新 谈 取 离线
+总 线 已 经 存在 此 ID。 请 选择 其 他 ID。
+
+* 错误 详情
+
+1K 1326 B/RX 3517 B 50767 us
+
+通信 正常 (0x00)
+
+范围 0.… 253
+默认 0

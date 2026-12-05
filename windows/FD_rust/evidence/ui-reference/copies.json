@@ -1,0 +1,16 @@
+[
+  {
+    "source": "C:/Users/xuxio/AppData/Local/Temp/codex-clipboard-260fa014-ec42-47ba-9632-fe0f884ea75f.png",
+    "file": "rust-before.png",
+    "bytes": 151203,
+    "sha256": "40f15ecc5cdb0f6d6c9a17876d4732b7b9d23ed0ff566ca6f28ec825032661e6",
+    "byte_equal": true
+  },
+  {
+    "source": "C:/Users/xuxio/AppData/Local/Temp/codex-clipboard-9a167624-d9aa-4092-b6e5-43e288de16eb.png",
+    "file": "original-debug.png",
+    "bytes": 100054,
+    "sha256": "479827f150ae662f488618f9a17a9f107df8135853dd8911ba7249ebb9020155",
+    "byte_equal": true
+  }
+]

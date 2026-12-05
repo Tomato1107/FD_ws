@@ -1,0 +1,18 @@
+[package]
+name = "fd-firmware-check"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "../../src/firmware.rs"
+
+[[bin]]
+name = "fd-firmware-compare"
+path = "compare.rs"
+
+[[bin]]
+name = "fd-firmware-loop"
+path = "compare_loop.rs"
+
+[dependencies]
+ureq = "=2.12.1"

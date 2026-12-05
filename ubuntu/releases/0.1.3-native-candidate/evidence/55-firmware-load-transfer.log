@@ -1,0 +1,126 @@
+ACTION ["click", 440, 321]
+ACTION ["key", "Return"]
+ACTION ["sleep", 0.5]
+ACTION ["click", 1065, 711]
+ACTION ["sleep", 0.5]
+ACTION ["shot", "113-013-firmware-confirm"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 155
+通信 设置
+
+wag [TY
+
+wee «115200
+
+wat: NONE
+
+SANE
+
+关闭
+
+搜索
+
+ 
+
+ID 型 号
+
+2 sTs3040
+3 33(FT22)
+4 SM29BLMD
+
+9 SCs215
+
+ 
+
+ 
+
+ 
+
+调试 编程 升级
+通信 测试
+
+ID 成 功 ”失败 ”响应 1s 平均 1s kbitks
+TXOB/RX0B- 失 败 0
+
+确认 设备 操作
+/home/Fdtest/Firmware.bin
+BLEEP AMR. ROTERES AMR,
+marr BA WAAAT
+/home/Fdtest/Firmware.bin
+
+Bus. 128 $45 -0x0000
+
+Go
+
+AE HGRA, eRe WH | TK 0B/RX0B-0ps
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+ACTION ["mark", "013-firmware"]
+ACTION ["click", 608, 444]
+ACTION ["sleep", 2]
+ACTION ["assert_firmware", "/home/fdtest/firmware.bin"]
+PASS actual firmware bytes 128
+ACTION ["shot", "114-013-firmware-completed"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 155
+通信 设置
+
+wag [TY
+
+wee «115200
+
+wat: NONE
+
+SANE
+
+关闭
+
+搜索
+
+ 
+
+ID 型 号
+
+2 sTs3040
+3 33(FT22)
+4 SM29BLMD
+
+9 SCs215
+
+ 
+
+ 
+
+ 
+
+调试 编程 升级
+通信 测试
+
+ID 成 功 ”失败 ”响应 1s 平均 1s kbitks
+TXOB/RX0B- 失 败 0
+
+确认 设备 操作
+/home/Fdtest/Firmware.bin
+BLEEP AMR. ROTERES AMR,
+marr BA WAAAT
+/home/Fdtest/Firmware.bin
+
+Bus. 128 $45 -0x0000
+
+Go
+
+AE HGRA, eRe WH | TK 0B/RX0B-0ps
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件

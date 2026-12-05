@@ -1,0 +1,2082 @@
+{
+  "port": "COM5",
+  "baud": 1000000,
+  "events": [
+    [
+      "opened"
+    ],
+    [
+      "device_cleared"
+    ],
+    [
+      "sequence_stopped"
+    ],
+    [
+      "scan_progress",
+      253
+    ],
+    [
+      "scan_progress",
+      0
+    ],
+    [
+      "scan_progress",
+      1
+    ],
+    [
+      "scan_progress",
+      2
+    ],
+    [
+      "scan_progress",
+      3
+    ],
+    [
+      "scan_progress",
+      4
+    ],
+    [
+      "scan_progress",
+      5
+    ],
+    [
+      "scan_progress",
+      6
+    ],
+    [
+      "scan_progress",
+      7
+    ],
+    [
+      "scan_progress",
+      8
+    ],
+    [
+      "scan_progress",
+      9
+    ],
+    [
+      "found",
+      {
+        "id": 9,
+        "identity": [
+          0,
+          5,
+          1,
+          5,
+          35
+        ],
+        "endian": 1,
+        "name": "SCS215",
+        "profile": {
+          "major": 0,
+          "minor_start": 0,
+          "minor_end": 39,
+          "endian": 1,
+          "registers": [
+            {
+              "address": 0,
+              "name": "固件主版本号",
+              "width": 1,
+              "default": null,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "只读",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 1,
+              "name": "固件次版本号",
+              "width": 1,
+              "default": null,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "只读",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 3,
+              "name": "舵机主版本号",
+              "width": 1,
+              "default": null,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "只读",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 4,
+              "name": "舵机次版本号",
+              "width": 1,
+              "default": null,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "默认",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 5,
+              "name": "ID",
+              "width": 1,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 253
+            },
+            {
+              "address": 6,
+              "name": "波特率",
+              "width": 1,
+              "default": 4,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 10
+            },
+            {
+              "address": 7,
+              "name": "预留地址",
+              "width": 1,
+              "default": 250,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 8,
+              "name": "应答状态级别",
+              "width": 1,
+              "default": 1,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 1
+            },
+            {
+              "address": 9,
+              "name": "最小角度限制",
+              "width": 2,
+              "default": 0,
+              "sign_bit": 15,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 1023
+            },
+            {
+              "address": 11,
+              "name": "最大角度限制",
+              "width": 2,
+              "default": 0,
+              "sign_bit": 15,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 1023
+            },
+            {
+              "address": 13,
+              "name": "最高温度上限",
+              "width": 1,
+              "default": 80,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 100
+            },
+            {
+              "address": 14,
+              "name": "最高输入电压",
+              "width": 1,
+              "default": 140,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 15,
+              "name": "最低输入电压",
+              "width": 1,
+              "default": 80,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 16,
+              "name": "最大扭矩",
+              "width": 2,
+              "default": 1000,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 1000
+            },
+            {
+              "address": 18,
+              "name": "相位",
+              "width": 1,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 19,
+              "name": "卸载条件",
+              "width": 1,
+              "default": 37,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 20,
+              "name": "LED报警条件",
+              "width": 1,
+              "default": 37,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 21,
+              "name": "P 比例系数",
+              "width": 1,
+              "default": 32,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 22,
+              "name": "D 微分系数",
+              "width": 1,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 24,
+              "name": "最小启动力",
+              "width": 2,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 1000
+            },
+            {
+              "address": 26,
+              "name": "顺时针不灵敏区",
+              "width": 1,
+              "default": 2,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 32
+            },
+            {
+              "address": 27,
+              "name": "逆时针不灵敏区",
+              "width": 1,
+              "default": 2,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 32
+            },
+            {
+              "address": 37,
+              "name": "保护扭矩",
+              "width": 1,
+              "default": 40,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 38,
+              "name": "保护时间",
+              "width": 1,
+              "default": 80,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 39,
+              "name": "过载扭矩",
+              "width": 1,
+              "default": 80,
+              "sign_bit": -1,
+              "region": "EPROM",
+              "access": "读写",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 40,
+              "name": "扭矩开关",
+              "width": 1,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "SRAM",
+              "access": "读写",
+              "min": 0,
+              "max": 2
+            },
+            {
+              "address": 42,
+              "name": "目标位置",
+              "width": 2,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "SRAM",
+              "access": "读写",
+              "min": 0,
+              "max": 1023
+            },
+            {
+              "address": 44,
+              "name": "运行时间",
+              "width": 2,
+              "default": 0,
+              "sign_bit": 10,
+              "region": "SRAM",
+              "access": "读写",
+              "min": -32766,
+              "max": 32766
+            },
+            {
+              "address": 46,
+              "name": "运行速度",
+              "width": 2,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "SRAM",
+              "access": "读写",
+              "min": 0,
+              "max": 32766
+            },
+            {
+              "address": 48,
+              "name": "锁标志",
+              "width": 1,
+              "default": 1,
+              "sign_bit": -1,
+              "region": "SRAM",
+              "access": "读写",
+              "min": 0,
+              "max": 1
+            },
+            {
+              "address": 56,
+              "name": "当前位置",
+              "width": 2,
+              "default": 0,
+              "sign_bit": 15,
+              "region": "SRAM",
+              "access": "只读",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 58,
+              "name": "当前速度",
+              "width": 2,
+              "default": 0,
+              "sign_bit": 15,
+              "region": "SRAM",
+              "access": "只读",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 60,
+              "name": "当前负载",
+              "width": 2,
+              "default": 0,
+              "sign_bit": 10,
+              "region": "SRAM",
+              "access": "只读",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 62,
+              "name": "当前电压",
+              "width": 1,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "SRAM",
+              "access": "只读",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 63,
+              "name": "当前温度",
+              "width": 1,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "SRAM",
+              "access": "只读",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 64,
+              "name": "异步写标志",
+              "width": 1,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "SRAM",
+              "access": "只读",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 65,
+              "name": "舵机状态",
+              "width": 1,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "SRAM",
+              "access": "只读",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 66,
+              "name": "移动标志",
+              "width": 1,
+              "default": 0,
+              "sign_bit": -1,
+              "region": "SRAM",
+              "access": "只读",
+              "min": null,
+              "max": null
+            },
+            {
+              "address": 78,
+              "name": "PWM模式最大步进",
+              "width": 1,
+              "default": 20,
+              "sign_bit": -1,
+              "region": "DEFAULT",
+              "access": "默认",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 79,
+              "name": "移动速度阀值*50",
+              "width": 1,
+              "default": 1,
+              "sign_bit": -1,
+              "region": "DEFAULT",
+              "access": "默认",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 80,
+              "name": "DTs(ms)",
+              "width": 1,
+              "default": 5,
+              "sign_bit": -1,
+              "region": "DEFAULT",
+              "access": "默认",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 81,
+              "name": "最小速度限制*50",
+              "width": 1,
+              "default": 20,
+              "sign_bit": -1,
+              "region": "DEFAULT",
+              "access": "默认",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 82,
+              "name": "最大速度限制*50",
+              "width": 1,
+              "default": 20,
+              "sign_bit": -1,
+              "region": "DEFAULT",
+              "access": "默认",
+              "min": 0,
+              "max": 254
+            },
+            {
+              "address": 83,
+              "name": "加速度",
+              "width": 1,
+              "default": 10,
+              "sign_bit": -1,
+              "region": "DEFAULT",
+              "access": "默认",
+              "min": 0,
+              "max": 254
+            }
+          ]
+        },
+        "debug": {
+          "major": 0,
+          "minor_start": 0,
+          "minor_end": 39,
+          "endian": 1,
+          "feedback_start": 56,
+          "feedback_end": 72,
+          "control_start": 41,
+          "position_scale": 4,
+          "speed_scale": 2,
+          "target_position": 0,
+          "torque_switch": 40,
+          "reserved": [
+            0,
+            0
+          ]
+        }
+      }
+    ],
+    [
+      "scan_progress",
+      10
+    ],
+    [
+      "scan_progress",
+      11
+    ],
+    [
+      "scan_progress",
+      12
+    ],
+    [
+      "scan_progress",
+      13
+    ],
+    [
+      "scan_progress",
+      14
+    ],
+    [
+      "scan_progress",
+      15
+    ],
+    [
+      "scan_progress",
+      16
+    ],
+    [
+      "scan_progress",
+      17
+    ],
+    [
+      "scan_progress",
+      18
+    ],
+    [
+      "scan_progress",
+      19
+    ],
+    [
+      "scan_progress",
+      20
+    ],
+    [
+      "scan_progress",
+      21
+    ],
+    [
+      "scan_progress",
+      22
+    ],
+    [
+      "scan_progress",
+      23
+    ],
+    [
+      "scan_progress",
+      24
+    ],
+    [
+      "scan_progress",
+      25
+    ],
+    [
+      "scan_progress",
+      26
+    ],
+    [
+      "scan_progress",
+      27
+    ],
+    [
+      "scan_progress",
+      28
+    ],
+    [
+      "scan_progress",
+      29
+    ],
+    [
+      "scan_progress",
+      30
+    ],
+    [
+      "scan_progress",
+      31
+    ],
+    [
+      "scan_progress",
+      32
+    ],
+    [
+      "scan_progress",
+      33
+    ],
+    [
+      "scan_progress",
+      34
+    ],
+    [
+      "scan_progress",
+      35
+    ],
+    [
+      "scan_progress",
+      36
+    ],
+    [
+      "scan_progress",
+      37
+    ],
+    [
+      "scan_progress",
+      38
+    ],
+    [
+      "scan_progress",
+      39
+    ],
+    [
+      "scan_progress",
+      40
+    ],
+    [
+      "scan_progress",
+      41
+    ],
+    [
+      "scan_progress",
+      42
+    ],
+    [
+      "scan_progress",
+      43
+    ],
+    [
+      "scan_progress",
+      44
+    ],
+    [
+      "scan_progress",
+      45
+    ],
+    [
+      "scan_progress",
+      46
+    ],
+    [
+      "scan_progress",
+      47
+    ],
+    [
+      "scan_progress",
+      48
+    ],
+    [
+      "scan_progress",
+      49
+    ],
+    [
+      "scan_progress",
+      50
+    ],
+    [
+      "scan_progress",
+      51
+    ],
+    [
+      "scan_progress",
+      52
+    ],
+    [
+      "scan_progress",
+      53
+    ],
+    [
+      "scan_progress",
+      54
+    ],
+    [
+      "scan_progress",
+      55
+    ],
+    [
+      "scan_progress",
+      56
+    ],
+    [
+      "scan_progress",
+      57
+    ],
+    [
+      "scan_progress",
+      58
+    ],
+    [
+      "scan_progress",
+      59
+    ],
+    [
+      "scan_progress",
+      60
+    ],
+    [
+      "scan_progress",
+      61
+    ],
+    [
+      "scan_progress",
+      62
+    ],
+    [
+      "scan_progress",
+      63
+    ],
+    [
+      "scan_progress",
+      64
+    ],
+    [
+      "scan_progress",
+      65
+    ],
+    [
+      "scan_progress",
+      66
+    ],
+    [
+      "scan_progress",
+      67
+    ],
+    [
+      "scan_progress",
+      68
+    ],
+    [
+      "scan_progress",
+      69
+    ],
+    [
+      "scan_progress",
+      70
+    ],
+    [
+      "scan_progress",
+      71
+    ],
+    [
+      "scan_progress",
+      72
+    ],
+    [
+      "scan_progress",
+      73
+    ],
+    [
+      "scan_progress",
+      74
+    ],
+    [
+      "scan_progress",
+      75
+    ],
+    [
+      "scan_progress",
+      76
+    ],
+    [
+      "scan_progress",
+      77
+    ],
+    [
+      "scan_progress",
+      78
+    ],
+    [
+      "scan_progress",
+      79
+    ],
+    [
+      "scan_progress",
+      80
+    ],
+    [
+      "scan_progress",
+      81
+    ],
+    [
+      "scan_progress",
+      82
+    ],
+    [
+      "scan_progress",
+      83
+    ],
+    [
+      "scan_progress",
+      84
+    ],
+    [
+      "scan_progress",
+      85
+    ],
+    [
+      "scan_progress",
+      86
+    ],
+    [
+      "scan_progress",
+      87
+    ],
+    [
+      "scan_progress",
+      88
+    ],
+    [
+      "scan_progress",
+      89
+    ],
+    [
+      "scan_progress",
+      90
+    ],
+    [
+      "scan_progress",
+      91
+    ],
+    [
+      "scan_progress",
+      92
+    ],
+    [
+      "scan_progress",
+      93
+    ],
+    [
+      "scan_progress",
+      94
+    ],
+    [
+      "scan_progress",
+      95
+    ],
+    [
+      "scan_progress",
+      96
+    ],
+    [
+      "scan_progress",
+      97
+    ],
+    [
+      "scan_progress",
+      98
+    ],
+    [
+      "scan_progress",
+      99
+    ],
+    [
+      "scan_progress",
+      100
+    ],
+    [
+      "scan_progress",
+      101
+    ],
+    [
+      "scan_progress",
+      102
+    ],
+    [
+      "scan_progress",
+      103
+    ],
+    [
+      "scan_progress",
+      104
+    ],
+    [
+      "scan_progress",
+      105
+    ],
+    [
+      "scan_progress",
+      106
+    ],
+    [
+      "scan_progress",
+      107
+    ],
+    [
+      "scan_progress",
+      108
+    ],
+    [
+      "scan_progress",
+      109
+    ],
+    [
+      "scan_progress",
+      110
+    ],
+    [
+      "scan_progress",
+      111
+    ],
+    [
+      "scan_progress",
+      112
+    ],
+    [
+      "scan_progress",
+      113
+    ],
+    [
+      "scan_progress",
+      114
+    ],
+    [
+      "scan_progress",
+      115
+    ],
+    [
+      "scan_progress",
+      116
+    ],
+    [
+      "scan_progress",
+      117
+    ],
+    [
+      "scan_progress",
+      118
+    ],
+    [
+      "scan_progress",
+      119
+    ],
+    [
+      "scan_progress",
+      120
+    ],
+    [
+      "scan_progress",
+      121
+    ],
+    [
+      "scan_progress",
+      122
+    ],
+    [
+      "scan_progress",
+      123
+    ],
+    [
+      "scan_progress",
+      124
+    ],
+    [
+      "scan_progress",
+      125
+    ],
+    [
+      "scan_progress",
+      126
+    ],
+    [
+      "scan_progress",
+      127
+    ],
+    [
+      "scan_progress",
+      128
+    ],
+    [
+      "scan_progress",
+      129
+    ],
+    [
+      "scan_progress",
+      130
+    ],
+    [
+      "scan_progress",
+      131
+    ],
+    [
+      "scan_progress",
+      132
+    ],
+    [
+      "scan_progress",
+      133
+    ],
+    [
+      "scan_progress",
+      134
+    ],
+    [
+      "scan_progress",
+      135
+    ],
+    [
+      "scan_progress",
+      136
+    ],
+    [
+      "scan_progress",
+      137
+    ],
+    [
+      "scan_progress",
+      138
+    ],
+    [
+      "scan_progress",
+      139
+    ],
+    [
+      "scan_progress",
+      140
+    ],
+    [
+      "scan_progress",
+      141
+    ],
+    [
+      "scan_progress",
+      142
+    ],
+    [
+      "scan_progress",
+      143
+    ],
+    [
+      "scan_progress",
+      144
+    ],
+    [
+      "scan_progress",
+      145
+    ],
+    [
+      "scan_progress",
+      146
+    ],
+    [
+      "scan_progress",
+      147
+    ],
+    [
+      "scan_progress",
+      148
+    ],
+    [
+      "scan_progress",
+      149
+    ],
+    [
+      "scan_progress",
+      150
+    ],
+    [
+      "scan_progress",
+      151
+    ],
+    [
+      "scan_progress",
+      152
+    ],
+    [
+      "scan_progress",
+      153
+    ],
+    [
+      "scan_progress",
+      154
+    ],
+    [
+      "scan_progress",
+      155
+    ],
+    [
+      "scan_progress",
+      156
+    ],
+    [
+      "scan_progress",
+      157
+    ],
+    [
+      "scan_progress",
+      158
+    ],
+    [
+      "scan_progress",
+      159
+    ],
+    [
+      "scan_progress",
+      160
+    ],
+    [
+      "scan_progress",
+      161
+    ],
+    [
+      "scan_progress",
+      162
+    ],
+    [
+      "scan_progress",
+      163
+    ],
+    [
+      "scan_progress",
+      164
+    ],
+    [
+      "scan_progress",
+      165
+    ],
+    [
+      "scan_progress",
+      166
+    ],
+    [
+      "scan_progress",
+      167
+    ],
+    [
+      "scan_progress",
+      168
+    ],
+    [
+      "scan_progress",
+      169
+    ],
+    [
+      "scan_progress",
+      170
+    ],
+    [
+      "scan_progress",
+      171
+    ],
+    [
+      "scan_progress",
+      172
+    ],
+    [
+      "scan_progress",
+      173
+    ],
+    [
+      "scan_progress",
+      174
+    ],
+    [
+      "scan_progress",
+      175
+    ],
+    [
+      "scan_progress",
+      176
+    ],
+    [
+      "scan_progress",
+      177
+    ],
+    [
+      "scan_progress",
+      178
+    ],
+    [
+      "scan_progress",
+      179
+    ],
+    [
+      "scan_progress",
+      180
+    ],
+    [
+      "scan_progress",
+      181
+    ],
+    [
+      "scan_progress",
+      182
+    ],
+    [
+      "scan_progress",
+      183
+    ],
+    [
+      "scan_progress",
+      184
+    ],
+    [
+      "scan_progress",
+      185
+    ],
+    [
+      "scan_progress",
+      186
+    ],
+    [
+      "scan_progress",
+      187
+    ],
+    [
+      "scan_progress",
+      188
+    ],
+    [
+      "scan_progress",
+      189
+    ],
+    [
+      "scan_progress",
+      190
+    ],
+    [
+      "scan_progress",
+      191
+    ],
+    [
+      "scan_progress",
+      192
+    ],
+    [
+      "scan_progress",
+      193
+    ],
+    [
+      "scan_progress",
+      194
+    ],
+    [
+      "scan_progress",
+      195
+    ],
+    [
+      "scan_progress",
+      196
+    ],
+    [
+      "scan_progress",
+      197
+    ],
+    [
+      "scan_progress",
+      198
+    ],
+    [
+      "scan_progress",
+      199
+    ],
+    [
+      "scan_progress",
+      200
+    ],
+    [
+      "scan_progress",
+      201
+    ],
+    [
+      "scan_progress",
+      202
+    ],
+    [
+      "scan_progress",
+      203
+    ],
+    [
+      "scan_progress",
+      204
+    ],
+    [
+      "scan_progress",
+      205
+    ],
+    [
+      "scan_progress",
+      206
+    ],
+    [
+      "scan_progress",
+      207
+    ],
+    [
+      "scan_progress",
+      208
+    ],
+    [
+      "scan_progress",
+      209
+    ],
+    [
+      "scan_progress",
+      210
+    ],
+    [
+      "scan_progress",
+      211
+    ],
+    [
+      "scan_progress",
+      212
+    ],
+    [
+      "scan_progress",
+      213
+    ],
+    [
+      "scan_progress",
+      214
+    ],
+    [
+      "scan_progress",
+      215
+    ],
+    [
+      "scan_progress",
+      216
+    ],
+    [
+      "scan_progress",
+      217
+    ],
+    [
+      "scan_progress",
+      218
+    ],
+    [
+      "scan_progress",
+      219
+    ],
+    [
+      "scan_progress",
+      220
+    ],
+    [
+      "scan_progress",
+      221
+    ],
+    [
+      "scan_progress",
+      222
+    ],
+    [
+      "scan_progress",
+      223
+    ],
+    [
+      "scan_progress",
+      224
+    ],
+    [
+      "scan_progress",
+      225
+    ],
+    [
+      "scan_progress",
+      226
+    ],
+    [
+      "scan_progress",
+      227
+    ],
+    [
+      "scan_progress",
+      228
+    ],
+    [
+      "scan_progress",
+      229
+    ],
+    [
+      "scan_progress",
+      230
+    ],
+    [
+      "scan_progress",
+      231
+    ],
+    [
+      "scan_progress",
+      232
+    ],
+    [
+      "scan_progress",
+      233
+    ],
+    [
+      "scan_progress",
+      234
+    ],
+    [
+      "scan_progress",
+      235
+    ],
+    [
+      "scan_progress",
+      236
+    ],
+    [
+      "scan_progress",
+      237
+    ],
+    [
+      "scan_progress",
+      238
+    ],
+    [
+      "scan_progress",
+      239
+    ],
+    [
+      "scan_progress",
+      240
+    ],
+    [
+      "scan_progress",
+      241
+    ],
+    [
+      "scan_progress",
+      242
+    ],
+    [
+      "scan_progress",
+      243
+    ],
+    [
+      "scan_progress",
+      244
+    ],
+    [
+      "scan_progress",
+      245
+    ],
+    [
+      "scan_progress",
+      246
+    ],
+    [
+      "scan_progress",
+      247
+    ],
+    [
+      "scan_progress",
+      248
+    ],
+    [
+      "scan_progress",
+      249
+    ],
+    [
+      "scan_progress",
+      250
+    ],
+    [
+      "scan_progress",
+      251
+    ],
+    [
+      "scan_progress",
+      252
+    ]
+  ],
+  "open": "串口已打开 / Connected",
+  "scan": "搜索完成：1 台 / Search complete",
+  "devices": {
+    "9": {
+      "id": 9,
+      "identity": [
+        0,
+        5,
+        1,
+        5,
+        35
+      ],
+      "endian": 1,
+      "name": "SCS215",
+      "profile": {
+        "major": 0,
+        "minor_start": 0,
+        "minor_end": 39,
+        "endian": 1,
+        "registers": [
+          {
+            "address": 0,
+            "name": "固件主版本号",
+            "width": 1,
+            "default": null,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "只读",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 1,
+            "name": "固件次版本号",
+            "width": 1,
+            "default": null,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "只读",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 3,
+            "name": "舵机主版本号",
+            "width": 1,
+            "default": null,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "只读",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 4,
+            "name": "舵机次版本号",
+            "width": 1,
+            "default": null,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "默认",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 5,
+            "name": "ID",
+            "width": 1,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 253
+          },
+          {
+            "address": 6,
+            "name": "波特率",
+            "width": 1,
+            "default": 4,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 10
+          },
+          {
+            "address": 7,
+            "name": "预留地址",
+            "width": 1,
+            "default": 250,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 8,
+            "name": "应答状态级别",
+            "width": 1,
+            "default": 1,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 1
+          },
+          {
+            "address": 9,
+            "name": "最小角度限制",
+            "width": 2,
+            "default": 0,
+            "sign_bit": 15,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 1023
+          },
+          {
+            "address": 11,
+            "name": "最大角度限制",
+            "width": 2,
+            "default": 0,
+            "sign_bit": 15,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 1023
+          },
+          {
+            "address": 13,
+            "name": "最高温度上限",
+            "width": 1,
+            "default": 80,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 100
+          },
+          {
+            "address": 14,
+            "name": "最高输入电压",
+            "width": 1,
+            "default": 140,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 15,
+            "name": "最低输入电压",
+            "width": 1,
+            "default": 80,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 16,
+            "name": "最大扭矩",
+            "width": 2,
+            "default": 1000,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 1000
+          },
+          {
+            "address": 18,
+            "name": "相位",
+            "width": 1,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 19,
+            "name": "卸载条件",
+            "width": 1,
+            "default": 37,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 20,
+            "name": "LED报警条件",
+            "width": 1,
+            "default": 37,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 21,
+            "name": "P 比例系数",
+            "width": 1,
+            "default": 32,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 22,
+            "name": "D 微分系数",
+            "width": 1,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 24,
+            "name": "最小启动力",
+            "width": 2,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 1000
+          },
+          {
+            "address": 26,
+            "name": "顺时针不灵敏区",
+            "width": 1,
+            "default": 2,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 32
+          },
+          {
+            "address": 27,
+            "name": "逆时针不灵敏区",
+            "width": 1,
+            "default": 2,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 32
+          },
+          {
+            "address": 37,
+            "name": "保护扭矩",
+            "width": 1,
+            "default": 40,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 38,
+            "name": "保护时间",
+            "width": 1,
+            "default": 80,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 39,
+            "name": "过载扭矩",
+            "width": 1,
+            "default": 80,
+            "sign_bit": -1,
+            "region": "EPROM",
+            "access": "读写",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 40,
+            "name": "扭矩开关",
+            "width": 1,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "SRAM",
+            "access": "读写",
+            "min": 0,
+            "max": 2
+          },
+          {
+            "address": 42,
+            "name": "目标位置",
+            "width": 2,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "SRAM",
+            "access": "读写",
+            "min": 0,
+            "max": 1023
+          },
+          {
+            "address": 44,
+            "name": "运行时间",
+            "width": 2,
+            "default": 0,
+            "sign_bit": 10,
+            "region": "SRAM",
+            "access": "读写",
+            "min": -32766,
+            "max": 32766
+          },
+          {
+            "address": 46,
+            "name": "运行速度",
+            "width": 2,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "SRAM",
+            "access": "读写",
+            "min": 0,
+            "max": 32766
+          },
+          {
+            "address": 48,
+            "name": "锁标志",
+            "width": 1,
+            "default": 1,
+            "sign_bit": -1,
+            "region": "SRAM",
+            "access": "读写",
+            "min": 0,
+            "max": 1
+          },
+          {
+            "address": 56,
+            "name": "当前位置",
+            "width": 2,
+            "default": 0,
+            "sign_bit": 15,
+            "region": "SRAM",
+            "access": "只读",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 58,
+            "name": "当前速度",
+            "width": 2,
+            "default": 0,
+            "sign_bit": 15,
+            "region": "SRAM",
+            "access": "只读",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 60,
+            "name": "当前负载",
+            "width": 2,
+            "default": 0,
+            "sign_bit": 10,
+            "region": "SRAM",
+            "access": "只读",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 62,
+            "name": "当前电压",
+            "width": 1,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "SRAM",
+            "access": "只读",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 63,
+            "name": "当前温度",
+            "width": 1,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "SRAM",
+            "access": "只读",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 64,
+            "name": "异步写标志",
+            "width": 1,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "SRAM",
+            "access": "只读",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 65,
+            "name": "舵机状态",
+            "width": 1,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "SRAM",
+            "access": "只读",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 66,
+            "name": "移动标志",
+            "width": 1,
+            "default": 0,
+            "sign_bit": -1,
+            "region": "SRAM",
+            "access": "只读",
+            "min": null,
+            "max": null
+          },
+          {
+            "address": 78,
+            "name": "PWM模式最大步进",
+            "width": 1,
+            "default": 20,
+            "sign_bit": -1,
+            "region": "DEFAULT",
+            "access": "默认",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 79,
+            "name": "移动速度阀值*50",
+            "width": 1,
+            "default": 1,
+            "sign_bit": -1,
+            "region": "DEFAULT",
+            "access": "默认",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 80,
+            "name": "DTs(ms)",
+            "width": 1,
+            "default": 5,
+            "sign_bit": -1,
+            "region": "DEFAULT",
+            "access": "默认",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 81,
+            "name": "最小速度限制*50",
+            "width": 1,
+            "default": 20,
+            "sign_bit": -1,
+            "region": "DEFAULT",
+            "access": "默认",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 82,
+            "name": "最大速度限制*50",
+            "width": 1,
+            "default": 20,
+            "sign_bit": -1,
+            "region": "DEFAULT",
+            "access": "默认",
+            "min": 0,
+            "max": 254
+          },
+          {
+            "address": 83,
+            "name": "加速度",
+            "width": 1,
+            "default": 10,
+            "sign_bit": -1,
+            "region": "DEFAULT",
+            "access": "默认",
+            "min": 0,
+            "max": 254
+          }
+        ]
+      },
+      "debug": {
+        "major": 0,
+        "minor_start": 0,
+        "minor_end": 39,
+        "endian": 1,
+        "feedback_start": 56,
+        "feedback_end": 72,
+        "control_start": 41,
+        "position_scale": 4,
+        "speed_scale": 2,
+        "target_position": 0,
+        "torque_switch": 40,
+        "reserved": [
+          0,
+          0
+        ]
+      }
+    }
+  },
+  "success": true,
+  "seconds": 15.34299999999348
+}

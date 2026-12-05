@@ -1,0 +1,69 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+通信 设置
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+jeep 100
+
+关闭
+
+ 
+
+ 
+
+ID 型 号
+
+1 SrS3215
+2 STS3040
+3 3.3(Fr22)
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+调试 we
+通信 测试
+
+ 
+
+D RR FRR ATs SHES bins
+TXOB/RXOB- Sem O-
+
+测试
+
+清除
+
+ 
+
+固件 升级
+
+ 
+
+三 om
+
+ 
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+
+ 
+
+设置 ”停止 离线 | TX0B/RX0B.0hs

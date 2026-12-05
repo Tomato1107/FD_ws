@@ -1,0 +1,85 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 151
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+sven = ~
+端口 号 /dev/ttyS4 v
+
+we CEES 保育 娄 mee 在 8 入
+
+jamin = NONE enka a
+
+os 100 0 miei = «3 EPROM 只
+
+1 BRR = 0 EPROM. RR
+
+和 3 多 MI 主 版 本 9 EpROM pli
+
+4 能 机 次 版 本 号 3 EPROM 默认
+
+地 机 接 索 5 ID 1 EPROM 读 写
+
+=a 6 波 特 率 4 EPROM i=
+
+7 预 留 地址 0 EPROM i
+
+om ee EphoM 训
+
+9 ABER = 0 。 EPROM 读
+
+[ssss] 11 mkII = 0。 EpROM 读 写
+
+2 STS3040 13 最 高 温度 上 限 67 EPROM 恋 写
+
+3 33(FT22) 14 。 RRMA 压 80 。。 EpROM GR
+
+4 sM29BLM0 15 AGMA © 40«=CEPROM. aR
+
+9 scsats 16 Ree 1000 EPROM 3k
+
+18 fet 0 EPROM aR
+
+19 DRE 37 EPROM 读 写
+
+20 IED 报 警 条 件 37 EPROM i
+
+21 teen 32 EPROM 3k
+
+22 MRR «= 32 EPROM. aR
+
+a 23 1 积分 系数 0 EPROM 恋 写
+
+as “ 24 uN 0 EPROM RE
+
+ 
+
+ 
+
+通信 正常 (0x00)
+
+编辑 默认 参数
+设备 内 备份
+
+ 
+
+设置 ”运动 指令 已 发 送 离线
+
+TX1158B/RX 3034B.45478 hs

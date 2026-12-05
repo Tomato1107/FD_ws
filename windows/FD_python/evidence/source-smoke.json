@@ -1,0 +1,30 @@
+{
+  "kind": "packaged hidden Win32 control self-test",
+  "hardware_verified": false,
+  "screenshots_observed": false,
+  "languages": [
+    {
+      "english": false,
+      "controls": 109,
+      "client": [
+        0,
+        0,
+        915,
+        688
+      ],
+      "title": "FT SCServo Debug V1.9.8.5"
+    },
+    {
+      "english": true,
+      "controls": 109,
+      "client": [
+        0,
+        0,
+        915,
+        688
+      ],
+      "title": "FT SCServo Debug V1.9.8.5"
+    }
+  ],
+  "success": true
+}

@@ -1,0 +1,454 @@
+ACTION ["mark", "import"]
+ACTION ["click", 567, 444]
+ACTION ["sleep", 3]
+ACTION ["assert_write", "import", {"id": 1, "address": 55}]
+PASS actual wire write {'id': 1, 'address': 55}
+ACTION ["shot", "17-import-applied"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 127
+Port
+
+下
+
+/dewttys4
+
+/dewttys4
+
+Refresh
+
+Baud
+
+115200 ¥
+
+115200
+
+None
+
+Y
+
+Timeout ms
+
+100
+
+ScServo
+
+Y
+
+Close
+
+English
+
+v
+
+Devices
+
+Debug [GE Firmware
+
+ID
+
+1
+
+-
+
+9
+
+Read parameters
+
+Save parameters
+
+Load parameters
+
+Load online
+
+Restore
+
+Calibrate center
+
+Search devices
+
+Stop
+
+Back up in device
+
+Edit default parameters Filter Max Temperature
+
+Select a device
+
+‘Address Name
+
+Value
+
+Default
+
+width
+
+v
+
+1 STS3215
+
+Region
+
+‘Access Range
+
+v
+
+2 sTs3040
+
+Search and select a device to show its registers.
+
+4 SM29BLMD
+
+9 SCS215
+
+Checked devices receive sync
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+Parameters applied; search after device restart Offline
+
+‘TX 16138 B /RX 46033 B - 43053 ps
+ACTION ["click", 60, 160]
+ACTION ["sleep", 5]
+ACTION ["click", 80, 227]
+ACTION ["sleep", 1]
+ACTION ["click", 33, 74]
+ACTION ["sleep", 1]
+ACTION ["shot", "18-disconnected-parameter-state"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 127
+Port
+
+下
+
+dewtbs4
+
+/dewtbys4
+
+Refresh
+
+Baud
+
+115200 ¥
+
+115200
+
+None
+
+Timeout ms
+
+100 ScServo
+
+y
+
+Open | English
+
+v
+
+Devices
+
+debug (FSSAEEE) Frmware
+
+ID
+
+1
+
+-
+
+9
+
+Read parameters
+
+Save parameters
+
+Load parameters
+
+Load online
+
+Restore
+
+Calibrate center
+
+Search devices
+
+Stop
+
+Back up in device
+
+Edit default parameters Filter Max Temperature
+
+Disconnected
+
+‘Address Name
+
+Value
+
+Default
+
+width
+
+‘Open a serial port and search,
+
+Region
+
+‘Access Range
+
+‘Search and select a device to show its registers.
+
+Checked devices receive sync
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+Disconnected Offline
+
+‘TX 16138 B /RX 46033 B - 43053 ps
+ACTION ["assert_text", "18-disconnected-parameter-state", "Disconnected"]
+PASS rendered text Disconnected
+ACTION ["click", 33, 74]
+ACTION ["sleep", 1]
+ACTION ["shot", "19-reopened-without-device"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 128
+Port
+
+下
+
+/dewttys4
+
+/dewttys4
+
+Refresh
+
+Baud
+
+115200 ¥
+
+115200
+
+None
+
+Y
+
+Timeout ms
+
+100
+
+ScServo
+
+Y
+
+Close | English
+
+v
+
+Devices
+
+Debug [GE Firmware
+
+ID
+
+1
+
+-
+
+9
+
+Read parameters
+
+Save parameters
+
+Load parameters
+
+Load online
+
+Restore
+
+Calibrate center
+
+Search devices
+
+Stop
+
+Back up in device
+
+Edit default parameters Filter Max Temperature
+
+Select a device
+
+‘Address Name
+
+Value
+
+Default
+
+width
+
+‘Open a serial port and search.
+
+Region
+
+‘Access Range
+
+Search and select a device to show its registers.
+
+Checked devices receive sync
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+Serial port open Offline
+
+‘TX 16138 B /RX 46033 B - 43053 ps
+ACTION ["click", 60, 160]
+ACTION ["sleep", 5]
+ACTION ["click", 80, 227]
+ACTION ["sleep", 1]
+ACTION ["click", 410, 106]
+ACTION ["click", 425, 148]
+ACTION ["sleep", 1]
+ACTION ["key", "ctrl+l"]
+ACTION ["type", "/home/fdtest/firmware.bin"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 1]
+ACTION ["shot", "20-firmware-loaded"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 128
+Port
+
+下
+
+/dewttys4
+
+/dewttys4
+
+Refresh
+
+Baud
+
+115200
+
+Y
+
+115200
+
+None
+
+Y
+
+Timeout ms
+
+100
+
+ScServo
+
+Y
+
+Close
+
+English
+
+v
+
+Devices
+
+Debug
+
+Parameters Enviar)
+
+ID
+
+1
+
+-
+
+9
+
+HEX mode Bus
+
+Upgrade Firmware
+
+Cancel transfer
+
+Search devices
+
+2 checkonlng
+
+Stop
+
+/home/fdtest/Firmware.bin
+
+[sssl
+
+Bus: 128 bytes - base 0x0000
+
+2 sTs3040
+
+@o
+
+4 SM29BLMD
+
+‘Communication test
+
+Clear statistics Max latest duration 43053 ss - TX 16138 B - RX 46033 B - Failures 1
+
+9 SCS215
+
+‘Communication test stopped
+
+ID
+
+ok
+
+Fall
+
+bs
+
+‘Mean ps kbit/s
+
+ID 1.STS3215
+
+Firmware 3.0
+
+Verify the device model and firmware before upgrading. After transfer, search again and verify the version and motion.
+
+Model 9.3
+
+Byte order 0
+
+Checked devices receive sync
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+Select ID:1 Offline
+
+‘TX 16138 B /RX 46033 B - 43053 ps

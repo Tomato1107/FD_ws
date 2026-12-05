@@ -1,0 +1,804 @@
+{
+  "source_sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "original_function": "0x40EC00 plus original frame/CRC routines",
+  "engine": "Unicorn 2.1.4 x86-32",
+  "python_module": "FD_python/firmware.py",
+  "cases": 96,
+  "matched": 96,
+  "outbound_exchanges_compared": 4358,
+  "modes": [
+    "Bus",
+    "PWM",
+    "Modbus",
+    "Open"
+  ],
+  "lengths": [
+    1,
+    65,
+    16448
+  ],
+  "scenarios": [
+    "ACK",
+    "NAK then ACK",
+    "unexpected byte",
+    "initial timeout"
+  ],
+  "stubbed": [
+    "bootloader preparation",
+    "UART exchange with scripted replies",
+    "progress/window/error UI",
+    "serial setting restoration",
+    "security cookie check"
+  ],
+  "limits": "Upload-loop machine-code differential test; no hardware or GUI runtime.",
+  "results": [
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 1,
+      "scenario": "ack",
+      "writes": 3,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 1,
+      "scenario": "nak_first",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 1,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 1,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 65,
+      "scenario": "ack",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 65,
+      "scenario": "nak_first",
+      "writes": 5,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 65,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 65,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "ack",
+      "writes": 259,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "nak_first",
+      "writes": 260,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 0,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 1,
+      "scenario": "ack",
+      "writes": 3,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 1,
+      "scenario": "nak_first",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 1,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 1,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 65,
+      "scenario": "ack",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 65,
+      "scenario": "nak_first",
+      "writes": 5,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 65,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 65,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "ack",
+      "writes": 259,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "nak_first",
+      "writes": 260,
+      "status": "ok"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 0,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 1,
+      "scenario": "ack",
+      "writes": 2,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 1,
+      "scenario": "nak_first",
+      "writes": 3,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 1,
+      "scenario": "bad_second",
+      "writes": 2,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 1,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 65,
+      "scenario": "ack",
+      "writes": 3,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 65,
+      "scenario": "nak_first",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 65,
+      "scenario": "bad_second",
+      "writes": 2,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 65,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "ack",
+      "writes": 258,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "nak_first",
+      "writes": 259,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "bad_second",
+      "writes": 2,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 1,
+      "scenario": "ack",
+      "writes": 2,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 1,
+      "scenario": "nak_first",
+      "writes": 3,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 1,
+      "scenario": "bad_second",
+      "writes": 2,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 1,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 65,
+      "scenario": "ack",
+      "writes": 3,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 65,
+      "scenario": "nak_first",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 65,
+      "scenario": "bad_second",
+      "writes": 2,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 65,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "ack",
+      "writes": 258,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "nak_first",
+      "writes": 259,
+      "status": "ok"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "bad_second",
+      "writes": 2,
+      "status": "error"
+    },
+    {
+      "mode": 1,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 1,
+      "scenario": "ack",
+      "writes": 3,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 1,
+      "scenario": "nak_first",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 1,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 1,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 65,
+      "scenario": "ack",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 65,
+      "scenario": "nak_first",
+      "writes": 5,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 65,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 65,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "ack",
+      "writes": 259,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "nak_first",
+      "writes": 260,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 1,
+      "scenario": "ack",
+      "writes": 3,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 1,
+      "scenario": "nak_first",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 1,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 1,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 65,
+      "scenario": "ack",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 65,
+      "scenario": "nak_first",
+      "writes": 5,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 65,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 65,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "ack",
+      "writes": 259,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "nak_first",
+      "writes": 260,
+      "status": "ok"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 2,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 1,
+      "scenario": "ack",
+      "writes": 3,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 1,
+      "scenario": "nak_first",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 1,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 1,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 65,
+      "scenario": "ack",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 65,
+      "scenario": "nak_first",
+      "writes": 5,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 65,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 65,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "ack",
+      "writes": 259,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "nak_first",
+      "writes": 260,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 0,
+      "length": 16448,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 1,
+      "scenario": "ack",
+      "writes": 3,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 1,
+      "scenario": "nak_first",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 1,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 1,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 65,
+      "scenario": "ack",
+      "writes": 4,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 65,
+      "scenario": "nak_first",
+      "writes": 5,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 65,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 65,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "ack",
+      "writes": 259,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "nak_first",
+      "writes": 260,
+      "status": "ok"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "bad_second",
+      "writes": 3,
+      "status": "error"
+    },
+    {
+      "mode": 3,
+      "binary": 1,
+      "length": 16448,
+      "scenario": "timeout_start",
+      "writes": 1,
+      "status": "error"
+    }
+  ]
+}

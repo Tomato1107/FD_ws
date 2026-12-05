@@ -1,0 +1,141 @@
+ACTION ["mark", "filter"]
+ACTION ["field", 650, 178, "Max Temperature"]
+ACTION ["assert_no_write", "filter"]
+PASS no write filter
+ACTION ["click", 233, 252]
+ACTION ["shot", "11-parameter-editor"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 128
+Port
+
+下
+
+/dewttys4
+
+/dewttys4
+
+Refresh
+
+Baud
+
+115200
+
+Y
+
+115200
+
+None
+
+Y
+
+Timeout ms
+
+100
+
+ScServo
+
+Y
+
+Close
+
+English
+
+Devices
+
+debug (FSSAEEE) Frmware
+
+ID
+
+1
+
+-
+
+9
+
+Read parameters
+
+Save parameters
+
+Load parameters
+
+Load online
+
+Restore
+
+Calibrate center
+
+Search devices
+
+Stop
+
+Back up in device
+
+Edit default parameters Filter Max Temperature
+
+Device status Normal (0x00)
+
+‘Address Name
+
+Value
+
+Default
+
+width
+
+» (issas]]
+
+Region
+
+Access Range
+
+v
+
+2 sTs3040
+
+国
+
+Max Temperature limit 80
+
+80
+
+1
+
+EPROM rw
+
+0
+
+100
+
+4 SM29BLMD
+
+13: Max Temperature limit
+
+80
+
+Write and read back
+
+9 SCS215
+
+ID 1.STS3215
+
+Firmware 3.0
+
+Model 9.3
+
+Byte order 0
+
+Checked devices receive sync
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+Motion sent Offline
+
+‘TX 16138 B /RX 46033 B - 43053 ps

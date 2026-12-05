@@ -1,0 +1,5 @@
+ACTION ["key", "alt+Tab"]
+ACTION ["key", "Escape"]
+ACTION ["sleep", 0.4]
+ACTION ["activate"]
+ACTION ["key", "alt+F4"]

@@ -1,0 +1,56 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 147
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+调试 we Hk
+端口 号 jdewtbys4 v
+wee 115200 ee maem BORA Le 中 位 校准
+位 NONE 地 由。 内 存 表 值 ce RE 通信 正常 (0x00)
+超时 100 100 。 PALER 0 EPROM Rik
+101 国 件 次 版 本 号 0 EPROM Rit
+a 102 国 件 主 版 本 号 0 EPROM Rit
+103 1D 1 EPROM 3h Se
+ileal — 104 位置 P 32 EPROM i= ae
+105 。 位 置 | 0 EPROM jt 多
+106 位置 D 0 EPROM i wenen
+ae 107 。 采样 时 间 0 EPROM i
+108 mies 0 EPROM 读 写
+5 109 。 最 KE 和 «0 EpROM 读 写
+2 110 。 最 YE 行 种 度 。 0 。 EPROM GRE
+ER ree 5 EPROM 38m
+4 SM2SBLMD 112 。 角度 分 辩 率 1 EPROM #5
+8 Scseis 113° StS 80 EPROM i
+114 RIPE 40 EPROM ie
+115 。 保 j 时 间 80 EPROM. Rt
+116 局 动 扭矩 0 EPROM i
+118 最 大 扭矩 1000, EPROM 恋 写
+ee 120 。 运行 模式 0 EPROM 读 写
+121 最 小 角度 限制 0 EPROM ji
+mere = 123 KARAM) «1023. EPROM 读 写 a
+设置 ”选中 D:3 离线 | TX 23832 B/RX 66549B.43104 hs

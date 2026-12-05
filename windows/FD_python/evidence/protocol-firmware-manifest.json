@@ -1,0 +1,24 @@
+{
+  "time_utc": "2026-11-15T11:48:46.075853+00:00",
+  "python": "3.11.9 (tags/v3.11.9:de54cf5, Apr  2 2024, 10:12:12) [MSC v.1938 64 bit (AMD64)]",
+  "platform": "Windows-10-10.0.26300-SP0",
+  "original_sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "tests": 25,
+  "passed": 25,
+  "protocol_cases": 215,
+  "firmware_frame_cases": 288,
+  "firmware_loop_cases": 96,
+  "files": {
+    "FD_python/protocol.py": "aaf621991a9cbf6ebe4c88da3d472ed03be0f9c198ee0bec26ddd68726429e81",
+    "FD_python/firmware.py": "0041d0032c7d4017a77783ba8d276fd83a635127c0f74f9c6b07d333675b1cde",
+    "FD_python/tests/test_protocol.py": "518e528198c1537f22654f19de81d4c3e8691f505a4ab9078a7c22d489ddf2fd",
+    "FD_python/tests/test_firmware.py": "a19f8443dacb96657c2929bb5fdb1595c9751da4cac251f3733a9b2860f99379",
+    "FD_python/evidence/protocol-check/compare_original.py": "99345a3251f523a32432118bb0a1c02848b31fe08818e93375737e24bfe646d1",
+    "FD_python/evidence/protocol-check/differential-result.json": "b8609e8a0f711c0af5fd149c20e6d31b3227edbde68c3e6ae101d791fd0bf44c",
+    "FD_python/evidence/firmware-check/compare.py": "8fb6fca6898e387d1bcba31016614ddce34a35f2135f625ddbf2fbabc0981eab",
+    "FD_python/evidence/firmware-check/compare_loop.py": "3b7fe2210d6d7d798822cf00f847c8ece31407db4d173c617f4f9e2fbf0441cc",
+    "FD_python/evidence/firmware-check/frame-results.json": "59ec0a01dd3b637aabf7d1d33d9795f6c36c1a22af4780f920df36523e39b80a",
+    "FD_python/evidence/firmware-check/loop-results.json": "bcfb8f26c8e9a74df3ea7a99c06dbe69e01e5ea0a02a2b4e3709a4a763573ac9"
+  },
+  "limits": "No serial hardware, physical bootloader, vendor network or native GUI was exercised by this component task."
+}

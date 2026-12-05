@@ -1,0 +1,151 @@
+{
+  "created_utc": "2026-11-16T01:51:43.570Z",
+  "files": {
+    "FD1985-250729/FD.exe": {
+      "sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+      "bytes": 447488
+    },
+    "FD1985-250729/FD_python.exe": {
+      "sha256": "066baabe8aa6f4e3b14e3ec6964e44978fbe2728868249e5adfd0732fd59590f",
+      "bytes": 9260803
+    },
+    "FD1985-250729/FD_rust.exe": {
+      "sha256": "fb4fd943e240464f251b512f6fcc91c61920096454f2626e8556766f0e0d33a5",
+      "bytes": 1696256
+    }
+  },
+  "source_sha256": {
+    "FD_python/catalog.py": "506b4fa4cca11b7b7f622855cf9ab2f9a44dcdd87024266f596559e6fe5f9e0f",
+    "FD_python/communication.py": "63d1311da62a1125b213bb9d65364ed8dd1e2b4fb2422977b06bce701bb96503",
+    "FD_python/config_store.py": "85a9701d8cc291e3dd56d7aef99a87595e1666bf6e3bd172472042e692c1985a",
+    "FD_python/device.py": "2f241d3883a89ab8ce6b0923ae818bf17bb1d22da4a3f84bad1984e3fa8c2f1c",
+    "FD_python/firmware.py": "0041d0032c7d4017a77783ba8d276fd83a635127c0f74f9c6b07d333675b1cde",
+    "FD_python/formats.py": "8f54bcd1c2fb7293a2ef3d0aca82c020e9554bf3705297d45d15fa6ee1789cb3",
+    "FD_python/graphics.py": "45e6e75e24d1fb2891e935ffb618f1c09f40f9cd1d9909f7cda608f520a08e35",
+    "FD_python/launcher.py": "1b83860d4e1a8dbaa3efe6134aa1c2fca52ade79871d4837062e3d9bb90728a7",
+    "FD_python/native.py": "b2cca0f802d4fdfef43ac2259bb6a4fbc9a568be143460539376cba6385764ce",
+    "FD_python/parameters.py": "6c9701c1555fa6e93cf2bc6fe4e6b240dc5184b5a9b9d028dd93961c4563400e",
+    "FD_python/protocol.py": "aaf621991a9cbf6ebe4c88da3d472ed03be0f9c198ee0bec26ddd68726429e81",
+    "FD_python/recording.py": "4fa61e51d4eb8ec1cc268c7a363575ac6b38de22ef1a644891215969768883c0",
+    "FD_python/validation.py": "cdc9bd2d1f6d1ff43e77d8c6cf8018ab1d43e17283c70ae5a63e2cbbc258d4ea",
+    "FD_python/win32ui.py": "012a93f4b3839cb6f56532ec8b8e37abac75c7f88bc8b3667477cb709a52f961",
+    "FD_python/worker.py": "596324f8cf55eec255c5622b2f7c0aadaeb526e775d97af16c9a6928037a6ca3",
+    "FD_python/__init__.py": "0c3670d01213ccb7d651ac92bb7afdb4c888fc761cd61f829c5056542824113f",
+    "FD_python/__main__.py": "7299d1b1533d74fa09d3e9d586ea3f47166db2f12372d6ef56d818e186d1839f",
+    "FD_rust/src/catalog.rs": "d8fd779d16578700b5baf6f876d3f8cb5bb35826cc1f5796cc2f9af18e9c6cc4",
+    "FD_rust/src/communication.rs": "a2412da155cc6506239f668cb58f137572947c1a55dabe2767d09ca0272012aa",
+    "FD_rust/src/config_store.rs": "8ff41a8b6d51a4e087b8254049aafdabff8cc44bd3660dfcd4b6be6339e095f4",
+    "FD_rust/src/device.rs": "2f72cab44539af7a39f9e9f8698e761a2127ad2e94c743b16e4f35797e9eb82d",
+    "FD_rust/src/firmware.rs": "87126287211e076d9b6f2433317372642a3726fec226dd52bfbdd67da7c6fc29",
+    "FD_rust/src/formats.rs": "7aeba02c86c009a0cf160b7ed9c6bc76b4679bc3624509acb969132b98524617",
+    "FD_rust/src/main.rs": "f270c25abba09d894950a92ec21e6e8fedd9fb1eaf1712c25fa835c63291a02d",
+    "FD_rust/src/native.rs": "f6c6f83e8576a5445d87318347f967a0488d73417b999dd664643e138b989097",
+    "FD_rust/src/native_plot.rs": "0c02c4e46c586c81fed40e5b567420820ab1a6edcbc2b12c91e19b0569b8c162",
+    "FD_rust/src/native_progress.rs": "38de9e8de120b1c1397b18bd847b61fb888d1e9020b1ec0b10a4b26c78c78553",
+    "FD_rust/src/parameters.rs": "50af0b0a9cb65c43a441e2bd1ba5941d7154b6ef139a9adad78141e11efb4689",
+    "FD_rust/src/protocol.rs": "00b554d941f126c25207df3a86d580d260dca5d0e7a10f9c856be4f56dc613bf",
+    "FD_rust/src/protocol_tests.rs": "6cfd44c90983829689f615e2622484a9d4eed58c0d43e667011842f69d886ecf",
+    "FD_rust/src/recording.rs": "cf576b4af2926809e5bb481fbab5f9b18b67773de4b822d47503a9a047d095eb",
+    "FD_rust/src/worker.rs": "486dcc306f675e014346492b8b9f45aec77e8cabbce4728b1ac52d21eea0c49f",
+    "FD_python/action_messages.py": "cde9a2bbbeae8e6c20e082bcc9ceabc4a884774d1c6c71056251714658feecd2",
+    "FD_python/file_dialog.py": "601f644c84ce00ea57a4e4655c3773a07b53f7858c208435632718bcc500a573",
+    "FD_python/requirements.txt": "16dd874a108e256ba17dd44421a81576cea3fd0c2dd99202cd057bb8489a1cba",
+    "FD_python/assets/action_messages.json": "25cfc096706bd33245a77094e016eb38a4a9dc9789e70f3fa7af0072e2470615",
+    "FD_python/assets/app.manifest": "d9e9362080b827810db09aa7091f2a82a4b0b874018a131707f572454649484e",
+    "FD_python/assets/dialog_103_1033.bin": "b3da9ee5f8eefadab026175de0d8faec7029577e4fa4b3cc304b421678f15e39",
+    "FD_python/assets/dialog_103_2052.bin": "1da92c0610962319d0f5402920caec0a97653d9d476a4b567757ab87cae74b31",
+    "FD_python/assets/dialog_129_1033.bin": "c96aec2e5cd913902f7643694d295d065a0d48d4b8b31856ef89fd44e16e486a",
+    "FD_python/assets/dialog_129_2052.bin": "c07f2805ab53afc135a4dab2ca42b3622e9c050b3584f7d9d0c0c94c38a870d0",
+    "FD_python/assets/dialog_130_1033.bin": "789cda0e79374a4e39a51e32101f8774768dfb9a12342d8c96694e2af11ee277",
+    "FD_python/assets/dialog_130_2052.bin": "236bc3231a9cb94f26981568bb19ee226f020cd55308eecfbd444dfa6548a816",
+    "FD_python/assets/dialog_131_1033.bin": "5f57e915fcde8ab415b26d901e1f83c92b0bcd8511e866fd0b78f6d0f3f9aab3",
+    "FD_python/assets/dialog_131_2052.bin": "f7c6f8cdbab3aeb683f29dcf82dcdc607960f26e10ba7de5946da1a1581d8d15",
+    "FD_python/assets/fd.ico": "4d4c9c9e4479696f8b31e9002fdd94e7907dc21f39e60fafefec79f1b79b2018",
+    "FD_python/assets/setup.log": "d8bf9800f5f4cb515a28d11ce370fb1c556ec94b2d7e7ceadff54556a96695df",
+    "FD_python/assets/setup_en.log": "bdf0c38dd95b31bacb727036d6874e9c66a3c09718df07361349481f910fb6a2",
+    "FD_python/assets/setup_modbus.log": "7197f99d37d26b0289b5cdef7dd1910a3b23712790b3e14093abefa41f392136",
+    "FD_python/assets/setup_modbus_en.log": "31ec5fe70925f9da9b609b3a40f91dcc7f392ce8a5e1d7542c00cde642669f21",
+    "FD_python/assets/setup_pwm.log": "aaf3643f765ec0e2b5923dbfcfc4bff5574abd8359f8be57496da6443f192d58",
+    "FD_python/assets/setup_pwm_en.log": "d7e76c451e5374552743e06516c512de65c2354776736f46b3512b5f4c635ada",
+    "FD_python/tests/test_action_messages.py": "17f1a9bc266d426561018055c3f999ec48d8c0f321aeaccdfb62cacd7a93b9b2",
+    "FD_python/tests/test_config_cache.py": "2b6d09f6905e37384989d30143d8d3ee30bbe0e293d49e81b1b4cb807fd5e0b8",
+    "FD_python/tests/test_data.py": "84324bcaef9505bf838fe868eeb98f6af98785257cbb1cb3fe94af6166462077",
+    "FD_python/tests/test_file_dialog.py": "087b9fda969c583d823d77eaed83f83d073fb82c828fadd643a07013f35284c7",
+    "FD_python/tests/test_firmware.py": "a19f8443dacb96657c2929bb5fdb1595c9751da4cac251f3733a9b2860f99379",
+    "FD_python/tests/test_id_collision.py": "1ab328cc49d6da5e4af9d7902cffac2ec7248b2462e2572f63c8189e69c6e0ca",
+    "FD_python/tests/test_native.py": "8fff2a03dc90b7785a0106dfdca4082dcd4c651f2120bbe6c37c719a2b3b3303",
+    "FD_python/tests/test_parameter_poll.py": "01b747de3b79f0e89b1a3a442a004b1f756a9aadf914caed06597344a2e0f512",
+    "FD_python/tests/test_protocol.py": "518e528198c1537f22654f19de81d4c3e8691f505a4ab9078a7c22d489ddf2fd",
+    "FD_python/tests/test_worker.py": "1bf8f8886cf8ddc3b924f7e5d97907407476aae40f53addfb36bc2a2053e7698",
+    "FD_rust/src/action_messages.rs": "b9a42e8debe2816755ccdba4f936d6d04c0c563ec696ed2c454442bd39911abf",
+    "FD_rust/src/file_dialog.rs": "a781bce42712fad233da1501d5a99c0dc978524eb268f73edfafdd24e48fac31",
+    "FD_python/build.ps1": "a9e0c06ada2346a3a2825b249391dd0b8d2836ef8eaceb87233d06d24975dc0e",
+    "FD_rust/build.ps1": "93642b75db3065ab395d7146206b173d6d054572a6930905c3acbfd8602a77f6",
+    "FD_rust/Cargo.toml": "e909a927385f74729a966bf5d502743360961bbb02d14617fd1a0a1253ee6238",
+    "FD_rust/Cargo.lock": "c26c91aa4a402d5d3c9a0e95fb90fb5ec3b0fc35ad56363ab295c6174ea9adf1"
+  },
+  "checks": {
+    "python_tests": 106,
+    "python_subtests": 27,
+    "rust_tests": 100,
+    "python_exe_self_test": true,
+    "original_protocol_cases": 215,
+    "original_firmware_frame_cases": 288,
+    "original_firmware_flow_cases": 96,
+    "original_motion_cases": 315,
+    "original_feedback_cases": 128,
+    "original_id_collision_cases": 535,
+    "python_id_comparisons": 1605,
+    "rust_id_comparisons": 1605,
+    "native_com_configuration_without_show": true
+  },
+  "not_verified": [
+    "visible desktop screenshots and mouse/keyboard operation",
+    "physical serial hardware and all device models",
+    "actual firmware upgrade and recovery",
+    "live vendor service",
+    "all DPI and Windows themes"
+  ],
+  "desktop_service_error": "failed to launch codex app-server: 拒绝访问。 (os error 5)",
+  "full_equivalence_accepted": false,
+  "final_verification": {
+    "source_and_artifact_hashes_match": true,
+    "mismatches": [],
+    "checked_utc": "2026-11-15T12:09:30.073Z",
+    "running_processes": [
+      {
+        "Id": 51320,
+        "ProcessName": "FD",
+        "Path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD.exe",
+        "MainWindowTitle": "FT SCServo Debug V1.9.8.5",
+        "Responding": true
+      },
+      {
+        "Id": 34248,
+        "ProcessName": "FD_python",
+        "Path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD_python.exe",
+        "MainWindowTitle": "FT SCServo Debug V1.9.8.5",
+        "Responding": true
+      },
+      {
+        "Id": 45384,
+        "ProcessName": "FD_python",
+        "Path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD_python.exe",
+        "MainWindowTitle": "",
+        "Responding": true
+      },
+      {
+        "Id": 4748,
+        "ProcessName": "FD_rust",
+        "Path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD_rust.exe",
+        "MainWindowTitle": "FT SCServo Debug V1.9.8.5",
+        "Responding": true
+      }
+    ]
+  },
+  "hardware": {
+    "connected": false,
+    "user_confirmed_date": "2026-11-16"
+  },
+  "acceptance": "Not fully equivalent: desktop, hardware and live services acceptance incomplete; intentional validation/confirmation/diagnostic differences remain."
+}

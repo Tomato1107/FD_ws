@@ -1,0 +1,167 @@
+ACTION ["mark", "B-firmware-cancel"]
+ACTION ["click", 527, 450]
+ACTION ["sleep", 0.8]
+ACTION ["click", 1065, 711]
+ACTION ["sleep", 0.5]
+ACTION ["assert_kind", "B-firmware-cancel", "firmware"]
+PASS fresh wire events firmware 4
+ACTION ["assert_no_more_kind", "firmware", 0.5]
+PASS stopped wire operation firmware
+ACTION ["shot", "208-final-B-firmware-cancelled"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+Com Settings
+Com [eevitys4 ¥
+BaudR 115200
+pPaity NONE 了
+TimeOut 100,
+
+Close
+
+ 
+
+Search
+
+Servo List 一 一
+
+ 
+
+ID Model
+
+1 SrS3215
+
+2 STS3040
+
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+ID OK Fail 上 由 Mean ps bits.
+TX0B/RX0B-FailuresO
+
+Test Clear
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language 一 一 一 一
+
+English 内
+
+ 
+
+ 
+
+Firmware update
+
+ 
+
+ 
+
+Online Open Upgrade
+
+ 
+
+ 
+
+Settings Transfer complete; search and verify version Offline | TX0B/RX0B-Oys
+ACTION ["controls", {}]
+ACTION ["click", 175, 200]
+ACTION ["sleep", 0.3]
+ACTION ["click", 175, 200]
+ACTION ["click", 174, 283]
+ACTION ["sleep", 4]
+ACTION ["shot", "209-final-B-recovered-after-cancel"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 132
+Com Settings
+Com [eevitys4 ¥
+BaudR 115200
+pPaity NONE 了
+TimeOut 100,
+
+Close
+
+ 
+
+ 
+
+Servo List 一 一 一
+
+ 
+
+ID Model
+
+1 SrS3215
+
+2 STS3040
+
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+ID OK Fail 上 由 Mean ps bits.
+TX0B/RX0B-FailuresO
+
+Test
+
+Clear
+
+ 
+
+ 
+
+ 
+
+ 
+
+English 内
+
+ 
+
+Language 一 一 一 一
+
+ 
+
+ 
+
+Firmware update
+
+ 
+
+@-of
+
+Online
+
+Open
+
+Upgrade
+
+ 
+
+ 
+
+Settings Stop Offline | TX0B/RXOB-Ops

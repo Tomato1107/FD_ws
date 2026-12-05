@@ -1,0 +1,52 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+‘Com /dewtbs4 了 Communication test
+a EEE ID OK Fall. ps Means kbitfs
+Bau 1X 159982 8 / RX 601722 8 -Fallures O
+pPaty NONE ¥
+Timeout 100
+Close
+Servo List
+Search
+ID Model Test Clear
+—— Firmware update
+3 33(FT22)
+4 SM29BLMD
+9 scs215
+@-op
+Language online ‘Open Upgrade
+English +
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Settings Select ID:1 Offline | TX 159982 B /RX 601722 8 - 44987 ps

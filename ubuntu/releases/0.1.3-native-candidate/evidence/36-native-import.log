@@ -1,0 +1,22 @@
+ACTION ["activate"]
+ACTION ["mark", "native-import-cancel"]
+ACTION ["key", "Escape"]
+ACTION ["sleep", 0.3]
+ACTION ["assert_no_write", "native-import-cancel"]
+PASS no write native-import-cancel
+ACTION ["click", 450, 94]
+ACTION ["sleep", 0.5]
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/原版布局参数.xdat"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 0.5]
+ACTION ["mark", "native-import-confirm"]
+ACTION ["click", 587, 444]
+ACTION ["sleep", 1.5]
+ACTION ["assert_write", "native-import-confirm", {"id": 1, "address": 6}]
+Traceback (most recent call last):
+  File "/home/fdtest/ui_ctl.py", line 103, in <module>
+    print('ACTION',json.dumps(a,ensure_ascii=False),flush=True);action(a)
+  File "/home/fdtest/ui_ctl.py", line 53, in action
+    assert found, ('Missing actual wire write',a)
+AssertionError: ('Missing actual wire write', ['assert_write', 'native-import-confirm', {'id': 1, 'address': 6}])

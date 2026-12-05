@@ -1,0 +1,744 @@
+ACTION ["click", 90, 696]
+ACTION ["sleep", 0.5]
+ACTION ["shot", "124-013-debug-en"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 125
+[5
+
+二 -二
+fone
+
+“fT
+
+soe
+for
+
+a
+ia oy
+下--F--H
+
+roc
+-上 -FF--r
+
+a
+
+a-t-td eee
+1
+
+:
+
+|
+
+pyr
+
+ 
+
+2
+[二
+人
+
+-5
+FT- |
+
+上
+2
+
+SoHE oobi
+
+mye
+
+f
+
+LU L Ite
+Fr
+
+---F--r--r--|
+SoHE oobi
+
+a
+
+a
+
+serpecpecp oer
+上
+---L--L--L-- code
+
+---H--F--H--|
+下
+
+-|
+
+poe
+
+soe pen pe np oP
+
+Lo
+
+ 
+
+ 
+
+[RISE
+
+-+--F--h--hH--F-
+
+上 上 -|
+十 -FF
+een 堵
+上-
+-二 -上 -二
+了 CT
+上
+
+直 -FFF
+上
+
+-上 --F--h--h--F-
+全 上
+
+ 
+
+123
+
+120V
+
+电压 :
+
+电流 :
+
+-25
+
+1023
+
+位 置 :
+
+36°C
+
+JE:
+
+1023
+
+目标 :
+
+通信 正常 (0x00)
+
+状态 :
+
+导出
+
+1
+
+bial)
+
+清空
+
+5
+
+文件 行 数 。 /homefdtest
+
+ 
+
+ 
+
+ 
+
+ 
+
+同步 写 Ros 扭矩 输出
+
+。* 普通 写
+
+异步 执行
+
+2490
+
+目标
+
+加 速度
+
+ 
+
+ 
+
+自动 调试
+
+EHH) 2500
+
+0
+
+20
+
+1023 POSEN
+
+结束
+
+ 
+
+ 
+
+/dewttys4
+115200
+NONE
+
+100
+
+超时
+
+关闭
+
+ 
+
+ 
+
+ 
+
+ID 型 号
+
+2 STS3040
+
+3 33(FT22)
+
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+ 
+
+设置 ”记录 已 停止 ， 可 导出 CSV ME | TX 23504B/RX 65606 B- 44624 ps
+ACTION ["click", 446, 36]
+ACTION ["click", 1000, 270]
+ACTION ["key", "ctrl+a"]
+ACTION ["key", "BackSpace"]
+ACTION ["shot", "125-013-programming-en-sc"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 151
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ae fate He
+端口 号 jdewtbys4 v
+
+wee 115200 SRE msm HRA
+
+warty = NONE 下 ok era 值 ce Re
+
+100 0 固件 主 版 本 号 3 EPROM Rit
+
+1 mR = «0 EPROM.
+
+a 3 femEHRS «= 9 CEPROM aR
+
+4 == «3 EPROM: BRA
+
+5 ID 1 EPROM 读 写
+
+=a 6 波 特 率 4 EPROM i=
+
+7 预 留 地 址 0 EPROM 读 写
+
+we 8 (ERAN 1 EPROM GRE
+
+a er EPROM 读 写
+
+[ssss] ee a 0。 EpROM 读 写
+
+2 STS3040 13 。。 最 高 浊 度 上 限 。 67 = EPROM RE
+
+Seize 14 RAGE 80 EPROM RE
+
+4 SMZSBLMD. 15 HEAR = 40 EPROM. GR
+
+8 Scs2ts 16 RAHBE 1000 EPROM aR
+
+18 相位 0 EPROM j<&
+
+19 oma 37 EPROM aR
+
+20 。 ED 报警 条 件 37 EPROM aR
+
+21 Pe 32 EPROM RS
+
+22 aos 32. EPROM GR
+
+a 23 1 积分 系数 0 EPROM 恋 写
+
+id = 24 NE 动 力 0 EPROM. aR
+
+ 
+
+ 
+
+通信 正常 (0x00)
+
+编辑 默认 参数
+设备 内 备份
+
+ 
+
+设置 ”记录 已 停 上 ， 可 导出 CSV 离线
+
+ 
+
+‘TX 23832 B /RX 66549 B - 43104 ys
+ACTION ["click", 105, 478]
+ACTION ["sleep", 0.5]
+ACTION ["shot", "126-013-programming-en-pwm"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 147
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+调试 we Hk
+端口 号 jdewtbys4 v
+wee 115200 ee maem BORA Le 中 位 校准
+位 NONE 地 由。 内 存 表 值 ce RE 通信 正常 (0x00)
+超时 100 100 。 PALER 0 EPROM Rik
+101 国 件 次 版 本 号 0 EPROM Rit
+a 102 国 件 主 版 本 号 0 EPROM Rit
+103 1D 1 EPROM 3h Se
+ileal — 104 位置 P 32 EPROM i= ae
+105 。 位 置 | 0 EPROM jt 多
+106 位置 D 0 EPROM i wenen
+ae 107 。 采样 时 间 0 EPROM i
+108 mies 0 EPROM 读 写
+5 109 。 最 KE 和 «0 EpROM 读 写
+2 110 。 最 YE 行 种 度 。 0 。 EPROM GRE
+ER ree 5 EPROM 38m
+4 SM2SBLMD 112 。 角度 分 辩 率 1 EPROM #5
+8 Scseis 113° StS 80 EPROM i
+114 RIPE 40 EPROM ie
+115 。 保 j 时 间 80 EPROM. Rt
+116 局 动 扭矩 0 EPROM i
+118 最 大 扭矩 1000, EPROM 恋 写
+ee 120 。 运行 模式 0 EPROM 读 写
+121 最 小 角度 限制 0 EPROM ji
+mere = 123 KARAM) «1023. EPROM 读 写 a
+设置 ”选中 D:3 离线 | TX 23832 B/RX 66549B.43104 hs
+ACTION ["click", 105, 506]
+ACTION ["sleep", 0.5]
+ACTION ["shot", "127-013-programming-en-modbus"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+amit 8 天
+端口 号 /dev/ttyS4 v
+wee 115200 red Ae 在 8 入 te
+warty = NONE 下 ek aera a nd SRE (0700)
+超时 100 0 固件 版 本 号 2000 INFO Rk
+1 全 号。 2005 INFO. A
+xm
+2 mFRARIBENNRG) 2026 INFO 只 读
+3 mRNA) 12 NFO 只 读 Cs
+ATR
+10 mp 4 EPROM aR
+ioe sem 数
+11 Bes 2 EPROM 读 写
+时 ee
+2 通 500 EPROM
+ad 设备 内 备份
+bese 13 Rua 0 EPROM. Ra
+14 最 大 角度 限制 0 EPROM 恋 写
+1 srs3215
+15 。 位 校正 0 EPROM. kts
+2
+STss040 16 运行 模式 0 EPROM. ep
+3 33(FT22)
+17 位置 p 此 全 条 数 32 EPROM. aR
+[| 18 位 置 环 D 微分 系数 0 EPROM i=
+9 scs215
+19 位 置 环 | 积分 系数 0 EPROM 恋 写
+20 。 下 p 此 便条 娄 32 EPROM aR
+21 速度 环 | 积分 系数 0 EPROM 恋 写
+128 。 目标 位置 0 SRAM ak
+129 。 EEK 0 SRAM 府
+130° mise 0 sRAM
+_ a
+ed 0 SRAM ak
+tetkoh ~ ee
+132 扭矩 限制 1000 SRAM RS
+3QMehID4 WH | 1X 23832 B/RX 66549 B 43104 ps
+ACTION ["click", 571, 36]
+ACTION ["shot", "128-013-upgrade-en"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+通信 设置
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+jeep 100
+
+关闭
+
+ 
+
+ 
+
+ID 型 号
+
+1 STS3215
+2 STS3040
+3 33(FT22)
+
+9 SCS215
+
+ 
+
+oe
+
+通信 测试
+
+1D oh FRB Ls 平均 1s it’s
+TX 23832 B/ RX 66549 B- Sei 1
+
+清除
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+固件 升级
+
+@-of
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+
+ 
+
+设置 ”选中 D:4 离线 | TX 23832 B/RX 66549B.43104 hs
+ACTION ["resize", 960, 700]
+ACTION ["shot", "129-013-upgrade-en-small"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+于 调试 编程 升级
+mane — /devtbs4 了 通信 测试
+aie = 115200 了 'D 成 功 ”失败 ”响应 hs 平均 1s kbit/s
+TX 23832 B /RX 66549 B 失败 1
+watt, © NONE 下
+超时 。 100
+关闭
+舵 机 搜索
+搜索
+pas 清除
+1 SrS3215 可
+2 sTs3040
+3 3.3(Fr22)
+9 scs21s
+三 om
+在 线 检测 打开 固件 升级 固件
+简体 中 文 ~
+
+ 
+
+ 
+
+设置 ”选中 D:4 离线
+
+TX 23832B/RX 66549B.43104 hs
+ACTION ["click", 365, 32]
+ACTION ["shot", "130-013-programming-en-small"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+—_ om na
+mom — /dev/ttys4
+wee 1152007 eek MAK aN 恢复 参 数 。。 中 位 校准
+位 ONE 了 地 由。 内 存 表 值 。 区域。 读 写 通信 正常 (0x00)
+超时 。 100 0 国人 版 村 2000 ”INFO 。 只 读
+关闭 1 人 BR 版 本 号 2005 INFO. BA
+2 。。 国 伯 发布 日 期 年 2026 。 INFO RR 司
+般 机 搜索 一 | | 3 固件 发 布 B 期 B) 12 INFO RR
+fd 10D 4 EPROM 计时 Pcs
+11 aha 2 EPROM RE seater
+型 号 12 SIEREBY 500 EPROM 3k 设备 内 备份
+| | | 93 Rv 0 EPROM ik
+0 14 最 大 角度 限制 。 0 EPROM RE
+3 3.3(FT22) 15 位 置 校正 0 EPROM j<5
+[Sa 16 运行 模式 0 EPROM RE
+9 scs215 17 位 置 环 P 比例 系数 32 EPROM it
+18 位 置 环 D 微分 系数 0 EPROM j<5
+19 aR RAK 0 EPROM RE
+20 SRBEERP LOB 32 EPROM ie
+_ 21 。。 速 席 环 | 积 分 系数 0 EPROM RE
+简体 中 文 人 128 Benfica 0 SRAM 。 读 写 ar
+129 OBER 0 SRAM 。 读 写
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”选中 D:4 离线 | TX 23832B/RX 66549B.43104 hs
+ACTION ["click", 265, 32]
+ACTION ["controls", {"status": 255}]
+ACTION ["sleep", 0.5]
+ACTION ["shot", "131-013-debug-en-small-faults"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+ 
+
+ 
+
+ 
+
+ 
+
+123
+
+120V
+
+电压 :
+
+电流 :
+
+sae.
+
+移动
+
+位 置 : 2047
+
+36°C
+
+2047
+
+目标 :
+
+载 其 他 故障 (0xFF)
+
+状态 : 过 EE/ 欠 压 .传感器 出 错 . 过 热 - 过 流 过
+
+导出
+
+1
+
+bial)
+
+清空
+
+文件 行 数 “/homeyfdtes
+
+ 
+
+ 
+
+ 
+
+ 
+
+mos Ros BH
+
+普通 写
+
+fT
+
+异步 执 和
+
+2047
+
+加 速度
+
+ 
+
+ 
+
+自动 调试
+
+2500
+
+EH)
+
+0
+
+步 数 延 时 4 20
+
+1023
+
+结束
+
+ 
+
+ 
+
+通信 设置
+
+/dewttys4 了
+
+Os
+
+100
+
+超时
+
+关闭
+
+ 
+
+ 
+
+ID 型 号
+
+1 STS3215
+
+2 STS3040
+
+3 33(FT22)
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+设置 ”选中 D:4 离线 | TX 29752B/RX 90279B.45117 hs
+ACTION ["controls", {}]

@@ -1,0 +1,50 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 155
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ast 编程 Hh
+端 D 号 Mevityst v
+wee 115200 保存 参数 mAs 数 在 线 乱入 恢复 参数 中 位 校 准
+tam NONE sot RA MR
+jx 100 5 pb 1 EpROM RE
+关闭
+sea
+搜索
+1D 确认 设备 操作
+/nome/fdtest/Final-013-export.xdat
+[srssz15] MAD AOROCH? EAST.
+2 733040 取消 UAT
+3 3.3(FT22)
+4 SM29BLMD
+9 scs215
+ae
+简体 中 文 v
+
+ 
+
+ 
+
+ 
+
+设置 ”已 保存 : /home/fdtest/finaL013-exportxdat 离线
+
+TX 34702B/RX 103688 B .42844 hs
+
+通信 正常 (0x00)
+
+筛选
+
+编辑 默认 参数
+设备 内 备份

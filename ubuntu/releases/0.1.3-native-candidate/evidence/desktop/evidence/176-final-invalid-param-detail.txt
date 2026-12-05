@@ -1,0 +1,55 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+通信 设置
+wos — /devitys4 ¥
+波 特 率 115200
+warty «= «NONE ov
+让 时 。 100
+关闭
+SAUER
+搜索
+10 ae
+2 sT53040
+3 3.3(FT22)
+4 SM29BLMD
+9 SCs215
+语言
+简体 中 文 v
+
+ 
+
+ 
+
+ 
+
+调试 编程 升级
+保存 参数 载 入 参数 在 线 载 入 恢复 参数
+地 址 ”内存 表 ” 值 ae RS
+5 ID 1 EPROM 恋 写
+
+ 
+
+ 
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 103688 B .42844 hs
+操作 失败 。 请 查看 错误 详情 并 检查 输入 、 文 件 或 设备 连接 后 重 试 。
+
+Y 错误 详情
+
+| Truncated parameter segment payload
+
+通信 正常 (0x00)

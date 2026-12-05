@@ -1,0 +1,11 @@
+{
+  "at": "2026-11-16T07:52:11.452Z",
+  "desktop_error": "failed to launch codex app-server: 拒绝访问。 (os error 5)",
+  "com5_seen_by_pyserial": true,
+  "frida_previous_session": "No open Frida session after reboot",
+  "previous_evidence_preserved": [
+    "original-read-evidence.json",
+    "original-move-evidence.json"
+  ],
+  "hardware_scan_latest": "python-exe-scan-after-reboot.json"
+}

@@ -1,0 +1,134 @@
+ACTION ["click", 412, 457]
+ACTION ["sleep", 3]
+ACTION ["shot", "27-firmware-transfer-result"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 129
+Port
+
+下
+
+/dewtbys4
+
+/dewttys4
+
+Refresh
+
+Baud
+
+115200 v
+
+115200
+
+None
+
+Y
+
+Timeout ms
+
+100 scServo
+
+Y
+
+Close
+
+English
+
+v
+
+Devices
+
+Debug
+
+poraneters_ EGG
+
+ID
+
+1
+
+9
+
+HEX mode
+
+Bus
+
+v
+
+‘Open Firmware
+
+Check online
+
+Upgrade Firmware
+
+Cancel transfer
+
+Search devices
+
+Stop
+
+home/fdtestffirmware bin
+
+1 STS3215
+
+Bus: 128 bytes - base 0x0000
+
+@o
+
+[ssool
+
+4 SM29BLMD
+
+Communication test
+
+Clear statistics Max latest duration 0 ps- TX 0B - RX 0B - Failures O
+
+9 SCS215
+
+Communication test stopped
+
+ID
+
+Ok
+
+Fall
+
+bs
+
+ID 2-STs3040
+
+Mean is kbit/s
+
+Firmware 3.0
+
+Verify the device model and Firmwa|
+
+Confirm device operation
+
+version and motion.
+
+Model 9.4
+
+shome/fdtest/firmware.bin
+
+Verify this Firmware matches the device. Cancelling cannot
+
+Byte order 0
+
+undo data already written.
+
+Checked devices receive sync
+
+Cancel
+
+Apply
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+‘Communication statistics cleared Offline | TXOB/RXOB-Ops

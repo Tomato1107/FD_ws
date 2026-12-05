@@ -1,0 +1,20 @@
+{
+  "source_sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "engine": "Unicorn 2.1.4 x86-32",
+  "implementation": "FD_python/device.py",
+  "motion_cases": 315,
+  "motion_matched": 315,
+  "feedback_cases": 128,
+  "feedback_matched": 128,
+  "original_functions": [
+    "0x4161A0",
+    "0x416240",
+    "0x4162E0",
+    "0x415AC0",
+    "0x413040",
+    "0x401490",
+    "0x411D70",
+    "0x411DC0"
+  ],
+  "limits": "Original motion payload and feedback normalization code only. Serial reads/writes and locking stubbed; no hardware or GUI."
+}

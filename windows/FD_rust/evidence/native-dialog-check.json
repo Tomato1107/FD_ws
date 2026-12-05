@@ -1,0 +1,32 @@
+[
+  {
+    "client": [
+      915,
+      688
+    ],
+    "controls": 109,
+    "english": false,
+    "evidence": "Win32 control instantiation; not screenshot acceptance",
+    "font": "Tahoma",
+    "font_height": -13,
+    "window": [
+      931,
+      727
+    ]
+  },
+  {
+    "client": [
+      915,
+      688
+    ],
+    "controls": 109,
+    "english": true,
+    "evidence": "Win32 control instantiation; not screenshot acceptance",
+    "font": "Tahoma",
+    "font_height": -13,
+    "window": [
+      931,
+      727
+    ]
+  }
+]

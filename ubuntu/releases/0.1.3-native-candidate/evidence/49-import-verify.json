@@ -1,0 +1,1 @@
+[["sleep",1],["shot","102-async-import-confirm"],["mark","013-cancel-import"],["key","Escape"],["sleep",0.5],["assert_no_write","013-cancel-import"],["click",450,94],["sleep",1],["key","ctrl+l"],["paste","/home/fdtest/原版布局参数.xdat"],["key","Return"],["sleep",1],["shot","103-async-import-ready"]]

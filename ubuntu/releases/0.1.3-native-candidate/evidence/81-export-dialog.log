@@ -1,0 +1,118 @@
+ACTION ["assert_no_write", "final-invalid-param-real"]
+PASS no write final-invalid-param-real
+ACTION ["click", 75, 806]
+ACTION ["shot", "176-final-invalid-param-detail"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+通信 设置
+wos — /devitys4 ¥
+波 特 率 115200
+warty «= «NONE ov
+让 时 。 100
+关闭
+SAUER
+搜索
+10 ae
+2 sT53040
+3 3.3(FT22)
+4 SM29BLMD
+9 SCs215
+语言
+简体 中 文 v
+
+ 
+
+ 
+
+ 
+
+调试 编程 升级
+保存 参数 载 入 参数 在 线 载 入 恢复 参数
+地 址 ”内存 表 ” 值 ae RS
+5 ID 1 EPROM 恋 写
+
+ 
+
+ 
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 103688 B .42844 hs
+操作 失败 。 请 查看 错误 详情 并 检查 输入 、 文 件 或 设备 连接 后 重 试 。
+
+Y 错误 详情
+
+| Truncated parameter segment payload
+
+通信 正常 (0x00)
+ACTION ["click", 105, 398]
+ACTION ["sleep", 0.4]
+ACTION ["click", 345, 94]
+ACTION ["sleep", 1.5]
+ACTION ["shot", "177-final-save-chooser", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 137
+Activities FD Ubuntu Dec5 05:41
+
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+a 调试 编 各 FR
+
+Hevittys4 ¥
+
+ROK RASH 在 线 载 入 中 位 校准
+
+PR ffi 区 域 ke (0x00)
+
+ID EPROM i
+
+Cancel Name | parameters.xdat
+
+G} Home < Gt Fdtest
+
+© Desktop
+
+® Desktop
+
+® Documents
+
+& Downloads © Downloads
+® Music
+
+eMusic @ Pictures
+
+2 sTs3040 & Public
+
+3 3.3(F122) Pictures © Templates
+
+© videos
+
+B assets
+
+Documents.
+
+ID ms
+
+ 
+
+1 STS3215
+
+ 
+
+SEN 日 videos
+
+9 SCs215
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 103688 B .42844 hs

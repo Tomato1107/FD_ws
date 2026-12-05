@@ -1,0 +1,1243 @@
+{
+  "target": "FD1985-250729/FD.exe",
+  "target_sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "generated_utc": "2026-11-16T01:36:40.132274+00:00",
+  "evidence_type": "Static retained REA pseudocode + original PE literals/RT_STRING + bounded original x86 disassembly",
+  "language_branch": {
+    "parameter_dialog": "DWORD at this+220: nonzero Chinese, zero English",
+    "firmware_dialog": "DWORD at this+600: nonzero Chinese, zero English"
+  },
+  "message_count": 15,
+  "messages": [
+    {
+      "key": "parameter_write_below_minimum",
+      "action": "parameter_single_write",
+      "handler": "0x40bc00",
+      "outcome": "below_minimum",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数错误",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x45478c",
+              "file_offset": "0x52f8c",
+              "raw_hex": "b2cecafdb4edcef3",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "%s不能少于%d",
+            "source": {
+              "kind": "RT_STRING",
+              "id": 194,
+              "language": 2052,
+              "rva": "0x729c2",
+              "file_offset": "0x6c1c2",
+              "raw_hex": "250073000d4efd80115c8e4e25006400",
+              "encoding": "utf-16-le"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter error",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x45477c",
+              "file_offset": "0x52f7c",
+              "raw_hex": "506172616d65746572206572726f72",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "%s Cannot less than %d",
+            "source": {
+              "kind": "RT_STRING",
+              "id": 194,
+              "language": 1033,
+              "rva": "0x72896",
+              "file_offset": "0x6c096",
+              "raw_hex": "250073002000430061006e006e006f00740020006c0065007300730020007400680061006e00200025006400",
+              "encoding": "utf-16-le"
+            }
+          }
+        }
+      },
+      "flags": 16,
+      "flags_hex": "0x10",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONERROR"
+      ],
+      "branch": "configured minimum != -1 and atoi(input) < minimum",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40bfbb"
+        ],
+        "en": [
+          "0x40bfc7"
+        ],
+        "format": [
+          "0x40bf9c"
+        ]
+      },
+      "notes": [
+        "Message is formatted with the selected parameter name and configured limit. Preserve original English grammar."
+      ]
+    },
+    {
+      "key": "parameter_write_above_maximum",
+      "action": "parameter_single_write",
+      "handler": "0x40bc00",
+      "outcome": "above_maximum",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数错误",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x45478c",
+              "file_offset": "0x52f8c",
+              "raw_hex": "b2cecafdb4edcef3",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "%s不能大于%d",
+            "source": {
+              "kind": "RT_STRING",
+              "id": 193,
+              "language": 2052,
+              "rva": "0x729b0",
+              "file_offset": "0x6c1b0",
+              "raw_hex": "250073000d4efd8027598e4e25006400",
+              "encoding": "utf-16-le"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter error",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x45477c",
+              "file_offset": "0x52f7c",
+              "raw_hex": "506172616d65746572206572726f72",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "%s Cannot be greater than %d",
+            "source": {
+              "kind": "RT_STRING",
+              "id": 193,
+              "language": 1033,
+              "rva": "0x7285c",
+              "file_offset": "0x6c05c",
+              "raw_hex": "250073002000430061006e006e006f0074002000620065002000670072006500610074006500720020007400680061006e00200025006400",
+              "encoding": "utf-16-le"
+            }
+          }
+        }
+      },
+      "flags": 16,
+      "flags_hex": "0x10",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONERROR"
+      ],
+      "branch": "configured maximum != -1 and atoi(input) > maximum",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40bfbb"
+        ],
+        "en": [
+          "0x40bfc7"
+        ],
+        "format": [
+          "0x40c035"
+        ]
+      },
+      "notes": [
+        "Message is formatted with the selected parameter name and configured limit. Preserve original English grammar."
+      ]
+    },
+    {
+      "key": "parameter_write_success",
+      "action": "parameter_single_write",
+      "handler": "0x40bc00",
+      "outcome": "success",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数保存",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454770",
+              "file_offset": "0x52f70",
+              "raw_hex": "b2cecafdb1a3b4e6",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "参数保存成功",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4546cc",
+              "file_offset": "0x52ecc",
+              "raw_hex": "b2cecafdb1a3b4e6b3c9b9a6",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter saving",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x45474c",
+              "file_offset": "0x52f4c",
+              "raw_hex": "506172616d6574657220736176696e67",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "Parameters saved successfully",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4546ac",
+              "file_offset": "0x52eac",
+              "raw_hex": "506172616d6574657273207361766564207375636365737366756c6c79",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 48,
+      "flags_hex": "0x30",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONWARNING"
+      ],
+      "branch": "write helper result is neither -2 nor -1",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40c14b"
+        ],
+        "en": [
+          "0x40c247"
+        ]
+      },
+      "notes": [
+        "Applies to persistent and SRAM writes; title is Parameter saving even when row button says Set."
+      ]
+    },
+    {
+      "key": "parameter_write_failure",
+      "action": "parameter_single_write",
+      "handler": "0x40bc00",
+      "outcome": "failure",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数保存",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454770",
+              "file_offset": "0x52f70",
+              "raw_hex": "b2cecafdb1a3b4e6",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "参数保存失败",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454760",
+              "file_offset": "0x52f60",
+              "raw_hex": "b2cecafdb1a3b4e6caa7b0dc",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter saving",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x45474c",
+              "file_offset": "0x52f4c",
+              "raw_hex": "506172616d6574657220736176696e67",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "Parameter save failed",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454734",
+              "file_offset": "0x52f34",
+              "raw_hex": "506172616d657465722073617665206661696c6564",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 16,
+      "flags_hex": "0x10",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONERROR"
+      ],
+      "branch": "write helper returns -2, or Modbus region does not match EPROM/SRAM/DEFAULT/INFO",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40c0ee"
+        ],
+        "en": [
+          "0x40c0fd"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "key": "parameter_write_duplicate_id",
+      "action": "parameter_single_write",
+      "handler": "0x40bc00",
+      "outcome": "duplicate_id",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数保存",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454770",
+              "file_offset": "0x52f70",
+              "raw_hex": "b2cecafdb1a3b4e6",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "总线已经存在当前ID舵机",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x45471c",
+              "file_offset": "0x52f1c",
+              "raw_hex": "d7dccfdfd2d1beadb4e6d4dab5b1c7b04944b6e6bbfa",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter save",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x45470c",
+              "file_offset": "0x52f0c",
+              "raw_hex": "506172616d657465722073617665",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "The current ID servo already exists in the bus",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4546dc",
+              "file_offset": "0x52edc",
+              "raw_hex": "5468652063757272656e7420494420736572766f20616c72656164792065786973747320696e2074686520627573",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 16,
+      "flags_hex": "0x10",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONERROR"
+      ],
+      "branch": "write helper returns -1; SC helper 0x40A0D0 detects ID already in current bus list",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40c11e"
+        ],
+        "en": [
+          "0x40c12d"
+        ]
+      },
+      "notes": [
+        "English title differs deliberately: Parameter save, not Parameter saving."
+      ]
+    },
+    {
+      "key": "parameter_import_success",
+      "action": "parameter_import",
+      "handler": "0x40c350",
+      "outcome": "success",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数载入",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454880",
+              "file_offset": "0x53080",
+              "raw_hex": "b2cecafdd4d8c8eb",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "参数载入成功",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454830",
+              "file_offset": "0x53030",
+              "raw_hex": "b2cecafdd4d8c8ebb3c9b9a6",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter loading",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x45485c",
+              "file_offset": "0x5305c",
+              "raw_hex": "506172616d65746572206c6f6164696e67",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "Parameters loaded successfully",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454810",
+              "file_offset": "0x53010",
+              "raw_hex": "506172616d6574657273206c6f61646564207375636365737366756c6c79",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 48,
+      "flags_hex": "0x30",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONWARNING"
+      ],
+      "branch": "DAT: 0x409DA0 result != -2. XDAT: compatibility/writes pass and backup returns nonzero, then reboot is sent. MDAT: compatibility and all region writes pass, backup returns nonzero, then reboot is sent.",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40c6af",
+          "0x40c9b9",
+          "0x40cc23"
+        ],
+        "en": [
+          "0x40c6bb",
+          "0x40c9c5",
+          "0x40cc2f"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "key": "parameter_import_failure",
+      "action": "parameter_import",
+      "handler": "0x40c350",
+      "outcome": "failure",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数载入",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454880",
+              "file_offset": "0x53080",
+              "raw_hex": "b2cecafdd4d8c8eb",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "参数载入失败",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454870",
+              "file_offset": "0x53070",
+              "raw_hex": "b2cecafdd4d8c8ebcaa7b0dc",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter loading",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x45485c",
+              "file_offset": "0x5305c",
+              "raw_hex": "506172616d65746572206c6f6164696e67",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "Parameter loading failed",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454840",
+              "file_offset": "0x53040",
+              "raw_hex": "506172616d65746572206c6f6164696e67206661696c6564",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 16,
+      "flags_hex": "0x10",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONERROR"
+      ],
+      "branch": "DAT write returns -2; XDAT/MDAT compatibility check returns 1, region write failure, or final backup fails.",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40c68d",
+          "0x40c7ef",
+          "0x40c9de",
+          "0x40cc48"
+        ],
+        "en": [
+          "0x40c699",
+          "0x40c7fb",
+          "0x40c9ea",
+          "0x40cc54"
+        ]
+      },
+      "notes": [
+        "Failure can occur after earlier region writes; it does not prove the device was unchanged."
+      ]
+    },
+    {
+      "key": "parameter_import_mismatch",
+      "action": "parameter_import",
+      "handler": "0x40c350",
+      "outcome": "incompatible",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数载入",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454880",
+              "file_offset": "0x53080",
+              "raw_hex": "b2cecafdd4d8c8eb",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "参数不适配当前舵机请更换参数文件",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4547ec",
+              "file_offset": "0x52fec",
+              "raw_hex": "b2cecafdb2bbcacac5e4b5b1c7b0b6e6bbfac7ebb8fcbbbbb2cecafdcec4bcfe",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter loading",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x45485c",
+              "file_offset": "0x5305c",
+              "raw_hex": "506172616d65746572206c6f6164696e67",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "The parameter does not fit this servo. Please replace the parameter file",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4547a0",
+              "file_offset": "0x52fa0",
+              "raw_hex": "54686520706172616d6574657220646f6573206e6f7420666974207468697320736572766f2e20506c65617365207265706c6163652074686520706172616d657465722066696c65",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 16,
+      "flags_hex": "0x10",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONERROR"
+      ],
+      "branch": "XDAT or MDAT: 0x405C40 returns 2 (file profile and reread device profile differ).",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40c777"
+        ],
+        "en": [
+          "0x40c783"
+        ]
+      },
+      "notes": []
+    },
+    {
+      "key": "restore_failure",
+      "action": "restore",
+      "handler": "0x409bb0",
+      "outcome": "failure",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数恢复",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4545a4",
+              "file_offset": "0x52da4",
+              "raw_hex": "b2cecafdbbd6b8b4",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "参数恢复失败",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454594",
+              "file_offset": "0x52d94",
+              "raw_hex": "b2cecafdbbd6b8b4caa7b0dc",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter recovery",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454580",
+              "file_offset": "0x52d80",
+              "raw_hex": "506172616d65746572207265636f76657279",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "Parameter recovery failed",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454564",
+              "file_offset": "0x52d64",
+              "raw_hex": "506172616d65746572207265636f76657279206661696c6564",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 16,
+      "flags_hex": "0x10",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONERROR"
+      ],
+      "branch": "Modbus restore returns 0; SC/PWM restore returns 0 AND protocol response-level byte is nonzero.",
+      "pseudocode_sites": {
+        "zh": [
+          "0x409c3f"
+        ],
+        "en": [
+          "0x409c56"
+        ]
+      },
+      "notes": [
+        "Guard: this[2981] must not equal -1. No pre-action confirmation appears in this handler."
+      ]
+    },
+    {
+      "key": "restore_success",
+      "action": "restore",
+      "handler": "0x409bb0",
+      "outcome": "success",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数恢复",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4545a4",
+              "file_offset": "0x52da4",
+              "raw_hex": "b2cecafdbbd6b8b4",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "参数恢复成功",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454554",
+              "file_offset": "0x52d54",
+              "raw_hex": "b2cecafdbbd6b8b4b3c9b9a6",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter recovery",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454580",
+              "file_offset": "0x52d80",
+              "raw_hex": "506172616d65746572207265636f76657279",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "Parameters recovered successfully",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454530",
+              "file_offset": "0x52d30",
+              "raw_hex": "506172616d6574657273207265636f7665726564207375636365737366756c6c79",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 48,
+      "flags_hex": "0x30",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONWARNING"
+      ],
+      "branch": "After guard passes, any path not meeting the failure condition: Modbus restore returns 0; SC/PWM restore returns 0 AND protocol response-level byte is nonzero.",
+      "pseudocode_sites": {
+        "zh": [
+          "0x409c7e"
+        ],
+        "en": [
+          "0x409d8d"
+        ]
+      },
+      "notes": [
+        "Guard: this[2981] must not equal -1. No pre-action confirmation appears in this handler.",
+        "Original success wording is a protocol/UI result, not independent proof of device state."
+      ]
+    },
+    {
+      "key": "backup_failure",
+      "action": "backup",
+      "handler": "0x40a3b0",
+      "outcome": "failure",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数备份",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454618",
+              "file_offset": "0x52e18",
+              "raw_hex": "b2cecafdb1b8b7dd",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "参数备份失败",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454608",
+              "file_offset": "0x52e08",
+              "raw_hex": "b2cecafdb1b8b7ddcaa7b0dc",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter backup",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4545f4",
+              "file_offset": "0x52df4",
+              "raw_hex": "506172616d65746572206261636b7570",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "Parameter backup failed",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4545dc",
+              "file_offset": "0x52ddc",
+              "raw_hex": "506172616d65746572206261636b7570206661696c6564",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 16,
+      "flags_hex": "0x10",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONERROR"
+      ],
+      "branch": "Modbus backup returns 0; SC/PWM backup returns 0 AND protocol response-level byte is nonzero.",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40a43f"
+        ],
+        "en": [
+          "0x40a456"
+        ]
+      },
+      "notes": [
+        "Guard: this[2981] must not equal -1. Backup stores parameters inside the servo; this is not file export."
+      ]
+    },
+    {
+      "key": "backup_success",
+      "action": "backup",
+      "handler": "0x40a3b0",
+      "outcome": "success",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "参数备份",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454618",
+              "file_offset": "0x52e18",
+              "raw_hex": "b2cecafdb1b8b7dd",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "参数备份成功",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4545cc",
+              "file_offset": "0x52dcc",
+              "raw_hex": "b2cecafdb1b8b7ddb3c9b9a6",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Parameter backup",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4545f4",
+              "file_offset": "0x52df4",
+              "raw_hex": "506172616d65746572206261636b7570",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "Parameter backup successful",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x4545b0",
+              "file_offset": "0x52db0",
+              "raw_hex": "506172616d65746572206261636b7570207375636365737366756c",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 48,
+      "flags_hex": "0x30",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONWARNING"
+      ],
+      "branch": "After guard passes, any path not meeting the failure condition: Modbus backup returns 0; SC/PWM backup returns 0 AND protocol response-level byte is nonzero.",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40a47e"
+        ],
+        "en": [
+          "0x40a58d"
+        ]
+      },
+      "notes": [
+        "Guard: this[2981] must not equal -1. Backup stores parameters inside the servo; this is not file export.",
+        "Original success wording is a protocol/UI result, not independent proof of device state."
+      ]
+    },
+    {
+      "key": "calibration_failure",
+      "action": "calibration",
+      "handler": "0x40a5a0",
+      "outcome": "failure",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "中位校准",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454694",
+              "file_offset": "0x52e94",
+              "raw_hex": "d6d0cebbd0a3d7bc",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "中位校准失败",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454684",
+              "file_offset": "0x52e84",
+              "raw_hex": "d6d0cebbd0a3d7bccaa7b0dc",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Median calibration",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454670",
+              "file_offset": "0x52e70",
+              "raw_hex": "4d656469616e2063616c6962726174696f6e",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "Median calibration failed",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454654",
+              "file_offset": "0x52e54",
+              "raw_hex": "4d656469616e2063616c6962726174696f6e206661696c6564",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 16,
+      "flags_hex": "0x10",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONERROR"
+      ],
+      "branch": "Modbus calibration returns 0; SC command result == 0 AND follow-up Torque Enable=128 result == 0 AND response-level byte is nonzero.",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40a63a"
+        ],
+        "en": [
+          "0x40a651"
+        ]
+      },
+      "notes": [
+        "Guard: this[2981] != -1 and protocol != PWM(1). If torque register is absent, follow-up result starts as 1. Original uses AND of both SC results; do not silently replace this evidence with OR."
+      ]
+    },
+    {
+      "key": "calibration_success",
+      "action": "calibration",
+      "handler": "0x40a5a0",
+      "outcome": "success",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "中位校准",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454694",
+              "file_offset": "0x52e94",
+              "raw_hex": "d6d0cebbd0a3d7bc",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "中位校准成功",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454644",
+              "file_offset": "0x52e44",
+              "raw_hex": "d6d0cebbd0a3d7bcb3c9b9a6",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Median calibration",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454670",
+              "file_offset": "0x52e70",
+              "raw_hex": "4d656469616e2063616c6962726174696f6e",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "Median calibration successfully",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454624",
+              "file_offset": "0x52e24",
+              "raw_hex": "4d656469616e2063616c6962726174696f6e207375636365737366756c6c79",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 48,
+      "flags_hex": "0x30",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONWARNING"
+      ],
+      "branch": "After guard passes, any path not meeting the failure condition: Modbus calibration returns 0; SC command result == 0 AND follow-up Torque Enable=128 result == 0 AND response-level byte is nonzero.",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40a679"
+        ],
+        "en": [
+          "0x40a7b7"
+        ]
+      },
+      "notes": [
+        "Guard: this[2981] != -1 and protocol != PWM(1). If torque register is absent, follow-up result starts as 1. Original uses AND of both SC results; do not silently replace this evidence with OR.",
+        "Original success wording is a protocol/UI result, not independent proof of device state."
+      ]
+    },
+    {
+      "key": "firmware_upgrade_failure",
+      "action": "firmware_upgrade",
+      "handler": "0x40edd0 -> 0x40ed60 -> 0x40ec00",
+      "outcome": "failure",
+      "locales": {
+        "zh": {
+          "title": {
+            "text": "固件升级",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454ad4",
+              "file_offset": "0x532d4",
+              "raw_hex": "b9ccbcfec9fdbcb6",
+              "encoding": "GBK"
+            }
+          },
+          "message": {
+            "text": "固件升级失败",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454ac4",
+              "file_offset": "0x532c4",
+              "raw_hex": "b9ccbcfec9fdbcb6caa7b0dc",
+              "encoding": "GBK"
+            }
+          }
+        },
+        "en": {
+          "title": {
+            "text": "Firmware upgrade",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454ab0",
+              "file_offset": "0x532b0",
+              "raw_hex": "4669726d776172652075706772616465",
+              "encoding": "ASCII"
+            }
+          },
+          "message": {
+            "text": "Firmware upgrade failed",
+            "source": {
+              "kind": "PE C string",
+              "va": "0x454a98",
+              "file_offset": "0x53298",
+              "raw_hex": "4669726d776172652075706772616465206661696c6564",
+              "encoding": "ASCII"
+            }
+          }
+        }
+      },
+      "flags": 16,
+      "flags_hex": "0x10",
+      "flag_names": [
+        "MB_OK",
+        "MB_ICONERROR"
+      ],
+      "branch": "First required handshake exchange or 0x01 exchange returns -1; or a 70-byte block exchange returns a value other than ACK(6) or NAK(21).",
+      "pseudocode_sites": {
+        "zh": [
+          "0x40ec85"
+        ],
+        "en": [
+          "0x40ed20"
+        ]
+      },
+      "notes": [
+        "NAK(21) retries the same payload with incremented sequence; original loop has no retry limit. No custom success message appears in this traced chain."
+      ]
+    }
+  ],
+  "non_message_paths": [
+    {
+      "action": "parameter_single_write",
+      "kind": "silent_guard",
+      "handler": "0x40bc00",
+      "branch": "No focused/selected list row, or access string matches RT_STRING190 r/只读.",
+      "custom_message": null,
+      "sites": [
+        "0x40bcbe",
+        "0x40bead"
+      ],
+      "limit": "No-readonly-write message is present in this handler; control enabling is handled elsewhere."
+    },
+    {
+      "action": "parameter_import",
+      "kind": "silent_return",
+      "handler": "0x40c350",
+      "branch": "this[2982] == 0; file dialog canceled; CFile::Open fails; or file status query 0x426733 returns 0.",
+      "custom_message": null,
+      "sites": [
+        "0x40c38f",
+        "0x40c4a5",
+        "0x40c54d",
+        "0x40c606"
+      ],
+      "limit": "MFC/Windows file-dialog or exception messages are separate and were not fully traced."
+    },
+    {
+      "action": "parameter_export",
+      "kind": "no_custom_message_observed",
+      "handler": "0x40cd30",
+      "branch": "Handler checks this[2982], opens save dialog, writes DAT/XDAT/MDAT and closes; no CWnd::MessageBox call in inspected handler.",
+      "custom_message": null,
+      "sites": [
+        "0x40cd6c",
+        "0x40ce6f",
+        "0x40cf37",
+        "0x40cf69",
+        "0x40d101"
+      ],
+      "limit": "Do not invent an original Saved successfully popup. MFC exceptions/file dialog prompts remain outside this negative claim."
+    },
+    {
+      "action": "firmware_local_open",
+      "kind": "no_custom_message_observed",
+      "handler": "0x40ef30",
+      "branch": "Cancel returns. Confirmed path clears image length at 0x40F050. Open failure, HEX parse failure, or binary >0x20000 disables Upgrade. Successful parse resets progress and enables Upgrade.",
+      "custom_message": null,
+      "sites": [
+        "0x40eff4",
+        "0x40f050",
+        "0x40f0a2",
+        "0x40f20b",
+        "0x40f322",
+        "0x40f41a"
+      ],
+      "limit": "0x20000 is the original file admission check; the transfer length is uint16. Do not infer safe 128KiB support or reproduce truncation."
+    },
+    {
+      "action": "firmware_upgrade",
+      "kind": "no_preflight_confirmation_observed",
+      "handler": "0x40edd0",
+      "branch": "Disables Upgrade, starts 0x40ED60; no MessageBox call in 0x40EDD0..0x40EDF1.",
+      "custom_message": null,
+      "sites": [
+        "0x40edd8",
+        "0x40ede6",
+        "0x40edeb"
+      ],
+      "limit": "Saved pseudocode for 0x40EDD0 is missing; statement is based on bounded disassembly from original PE. Thread/framework startup failure behavior not established."
+    },
+    {
+      "action": "firmware_upgrade",
+      "kind": "no_success_message_observed",
+      "handler": "0x40ec00",
+      "branch": "All blocks acknowledged: progress advances, Upgrade is re-enabled, serial baud restored; no success MessageBox.",
+      "custom_message": null,
+      "sites": [
+        "0x40ecf6",
+        "0x40ed29",
+        "0x40ed43"
+      ],
+      "limit": "No actual bootloader or device outcome was observed."
+    },
+    {
+      "action": "restore_calibration_backup_import",
+      "kind": "no_preflight_confirmation_observed",
+      "handler": "0x409bb0 / 0x40a5a0 / 0x40a3b0 / 0x40c350",
+      "branch": "Application handlers perform operation after guards/file selection and only then show result message.",
+      "custom_message": null,
+      "sites": [],
+      "limit": "User-required destructive-operation confirmation in a reconstruction is an intentional safety difference; do not remove it merely for popup parity."
+    }
+  ],
+  "sources": [
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x40bc00.c",
+      "sha256": "e85f448e1340be54493dd74fc7968a7aea526e2e1a9717862629cf15ad1e7553"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x40c350.c",
+      "sha256": "2facf94c88058c752a5fd7f4a3f4f4a5f0289ec0e17fbfda6be3df082ab02a4c"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x40cd30.c",
+      "sha256": "550116c27a0d543a38360a90a84a765fc31e3ac7d3f776b7f12405cb68b765a6"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x409bb0.c",
+      "sha256": "25b71c404f6fd38ac30eb26cdfdad6db9f9e8d857fc3dfb9f7ef4b6ca04c2078"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x40a5a0.c",
+      "sha256": "83d209ca18524439a2fa702c5299bf3390d4a84970d10deb8028eabe97f89050"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x40a3b0.c",
+      "sha256": "7374a93a0bea80bfd2748764503d872b9f5ed5a33cce619c444e2aeea422ab32"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x40ef30.c",
+      "sha256": "21ddd62f1807b0251967ee5cde022d438156c7d2ef22519020091d2be95c15ba"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x40ed60.c",
+      "sha256": "d829f3c87aa8fcdbb7c228426ff2dacae8cd5e95530e68edf6e33c5333908491"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x40ec00.c",
+      "sha256": "7425ff9f5d5545b4260530679564428623fa416eecc62f29863bfdf21344fa81"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x40a830.c",
+      "sha256": "78d9dc169dacd9a9020f9a17eaba051373bc0f2bbbc5c137c2c829db14d60cbf"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x405c40.c",
+      "sha256": "a3aa08fe0e66eca42767fa1228ab5001d3c7508fc71d27369df81935cbe95469"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x40a0d0.c",
+      "sha256": "11d2ac7994c0ac4048eefe5833bb40522ab16ea3fe8329921b7aa2fd427cc0c5"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x40eaf0.c",
+      "sha256": "1fd855ef2f7dbef09cdceb3201e2f88116cc8f324ebc211ccab552053a702554"
+    },
+    {
+      "path": "FD_rust/evidence/application-code/functions/0x411200.c",
+      "sha256": "f77ae59129a71fda9a04b194a268f1ae046109277677ff2f271189baaccf34fa"
+    }
+  ],
+  "disassembly": "FD_python/evidence/original-action-handlers.asm.txt",
+  "limitations": [
+    "No FD process, real UART, device, GUI message box, or vendor request was executed.",
+    "REA pseudocode is provider output, not original source; its missing body-range/indirect-call coverage limits remain.",
+    "Pseudocode address annotations may label a branch jump rather than the final shared call; refer to disassembly for exact instruction role.",
+    "Bounded absence of custom MessageBox does not establish absence of MFC/OS exception dialogs."
+  ]
+}

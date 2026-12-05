@@ -1,0 +1,110 @@
+ACTION ["click", 105, 396]
+ACTION ["sleep", 0.4]
+ACTION ["click", 446, 36]
+ACTION ["mark", "final-invalid-param-real"]
+ACTION ["click", 450, 88]
+ACTION ["sleep", 1.5]
+ACTION ["shot", "174-invalid-param-dialog", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 140
+Activities FD Ubuntu
+
+通信 设置
+
+#08
+
+ID
+
+ 
+
+1 STS3215
+
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+编 各 FR
+/devttys4 了
+
+5200 ¥ 载 入 参数 在 线 载 入
+NONE =]
+00 5 EPROM
+
+原版 布局 参数 .xdat
+
+Gi Home 中 文 参数 xdat
+
+口 pesktop
+
+Documents
+
+ 
+
+& Downloads
+
+2 sTs3040
+
+J. Music
+
+3 33(FT22)
+
+加 馈 Pictures
+
+9 SCs215
+
+Open files read-only
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 103688 B .42844 hs
+
+Dec 5 05:40
+
+51bytes
+51bytes
+
+unknown
+unknown
+
+04:51
+04:14
+ACTION ["click", 440, 295]
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/invalid.xdat"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 1]
+ACTION ["shot", "175-final-invalid-param-real", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+面 Foubuntu
+
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+idevittysA ¥
+
+ 
+
+none ae RS 通信 正常 (0x00)
+
+00 EPROM 读 写
+
+ 
+
+2 STS3040
+3 33(FT22)
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 103688B. 42844 hs
+操作 失败 。 请 查看 错误 详情 并 检查 输入 、3 备 连接 后
+
+* 错误 详情

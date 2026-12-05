@@ -1,0 +1,10 @@
+[package]
+name = "fd-native-plot-check"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+path = "../../src/native_plot.rs"
+
+[dependencies]
+windows-sys = { version = "0.59", features = ["Win32_Foundation", "Win32_Graphics_Gdi"] }

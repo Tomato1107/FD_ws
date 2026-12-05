@@ -1,0 +1,124 @@
+   Compiling fd-rust v0.1.0 (F:\HT_workspace\ida_ws\FD_rust)
+warning: methods `profile`, `model_name`, `model_for_endian`, and `debug_profile` are never used
+   --> src\catalog.rs:278:12
+    |
+ 96 | impl Catalog {
+    | ------------ methods in this implementation
+...
+278 |     pub fn profile(&self, major: u16, minor: u16) -> Option<&Profile> {
+    |            ^^^^^^^
+...
+291 |     pub fn model_name(&self, major: u16, minor: u16) -> Option<&str> {
+    |            ^^^^^^^^^^
+...
+298 |     pub fn model_for_endian(&self, major: u16, minor: u16, endian: u8) -> Option<&Model> {
+    |            ^^^^^^^^^^^^^^^^
+...
+305 |     pub fn debug_profile(&self, major: u16, minor: u16) -> Option<&DebugProfile> {
+    |            ^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `probe` is never used
+  --> src\communication.rs:90:8
+   |
+90 | pub fn probe(bus: &mut Bus, device: &Device, stats: &mut Stats) -> Result<(), String> {
+   |        ^^^^^
+
+warning: method `get` is never used
+  --> src\config_store.rs:17:12
+   |
+16 | impl Catalogs {
+   | ------------- method in this implementation
+17 |     pub fn get(&self, p: Protocol) -> &Catalog {
+   |            ^^^
+
+warning: function `identify_auto` is never used
+   --> src\device.rs:121:8
+    |
+121 | pub fn identify_auto(bus: &mut Bus, id: u8, english: bool) -> Result<(Protocol, Device), String> {
+    |        ^^^^^^^^^^^^^
+
+warning: function `firmware_identifier` is never used
+   --> src\firmware.rs:249:8
+    |
+249 | pub fn firmware_identifier(major: u8, minor: u8, channel: Option<char>) -> Result<String, String> {
+    |        ^^^^^^^^^^^^^^^^^^^
+
+warning: function `parameter_identifier` is never used
+   --> src\firmware.rs:256:8
+    |
+256 | pub fn parameter_identifier(major: u8, minor: u8) -> String {
+    |        ^^^^^^^^^^^^^^^^^^^^
+
+warning: function `draw` is never used
+   --> src\native_plot.rs:113:15
+    |
+113 | pub unsafe fn draw(
+    |               ^^^^
+
+warning: function `write_value` is never used
+   --> src\parameters.rs:604:8
+    |
+604 | pub fn write_value(bus: &mut Bus, device: &Device, address: u16, value: i32) -> Result<(), String> {
+    |        ^^^^^^^^^^^
+
+warning: variants `ReadParameters`, `ResponseLevel`, and `Language` are never constructed
+  --> src\worker.rs:53:5
+   |
+44 | pub enum Command {
+   |          ------- variants in this enum
+...
+53 |     ReadParameters,
+   |     ^^^^^^^^^^^^^^
+...
+71 |     ResponseLevel(bool),
+   |     ^^^^^^^^^^^^^
+72 |     SequenceUpdate(Motion, WriteMode, Vec<u8>),
+73 |     Language(bool),
+   |     ^^^^^^^^
+
+warning: fields `1` and `2` are never read
+  --> src\worker.rs:79:36
+   |
+79 |     CommunicationStats(Vec<Stats>, u64, u64),
+   |     ------------------             ^^^  ^^^
+   |     |
+   |     fields in this variant
+   |
+help: consider changing the fields to be of unit type to suppress this warning while preserving the field numbering, or remove the fields
+   |
+79 -     CommunicationStats(Vec<Stats>, u64, u64),
+79 +     CommunicationStats(Vec<Stats>, (), ()),
+   |
+
+warning: field `1` is never read
+  --> src\worker.rs:84:19
+   |
+84 |     IdChanged(u8, u8),
+   |     ---------     ^^
+   |     |
+   |     field in this variant
+   |
+help: consider changing the field to be of unit type to suppress this warning while preserving the field numbering, or remove the field
+   |
+84 -     IdChanged(u8, u8),
+84 +     IdChanged(u8, ()),
+   |
+
+warning: fields `1`, `2`, and `3` are never read
+  --> src\worker.rs:87:24
+   |
+87 |     Feedback(Feedback, u128, u64, u64),
+   |     --------           ^^^^  ^^^  ^^^
+   |     |
+   |     fields in this variant
+   |
+help: consider changing the fields to be of unit type to suppress this warning while preserving the field numbering, or remove the fields
+   |
+87 -     Feedback(Feedback, u128, u64, u64),
+87 +     Feedback(Feedback, (), (), ()),
+   |
+
+warning: `fd-rust` (bin "FD_rust") generated 12 warnings
+    Finished `release` profile [optimized] target(s) in 3.02s

@@ -1,0 +1,140 @@
+ACTION ["click", 440, 292]
+ACTION ["key", "Return"]
+ACTION ["sleep", 0.8]
+ACTION ["shot", "211-B-32k-firmware-loaded"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 132
+Com Settings
+Com [eevitys4 ¥
+BaudR 115200
+pPaity NONE 了
+TimeOut 100,
+
+Close
+
+ 
+
+Servo List
+
+Search
+
+ 
+
+ID Model
+
+2 STS3040
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+ID OK Fail 上 由 Mean ps bits.
+TX0B/RX0B-FailuresO
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language
+
+ 
+
+English 内
+
+ 
+
+ 
+
+ 
+
+Test Clear
+Firmware update
+/home/fdtest/native-cancel.bin
+Bus- 32768 bytes - 00000
+@-op
+Online Open Upgrade
+
+ 
+
+ 
+
+Settings Firmware loaded; verify the model before upgrading Offline | TX0B/RXOB-Oys
+ACTION ["assert_text", "211-B-32k-firmware-loaded", "32768"]
+PASS rendered text 32768
+ACTION ["click", 1065, 711]
+ACTION ["shot", "212-B-32k-firmware-confirm"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 130
+Com Settings
+
+ 
+
+ 
+
+ 
+
+ 
+
+com [devfttys4 ¥
+BaudR 115200
+DPaity NONE ov
+TimeOut 100
+Close
+Servo List.
+Search
+ID Model
+2 srs3040
+3 33(FT22)
+4 SM29BLMD
+9 scs215
+Language
+English a
+
+Debug Programming Upgrade
+Communication test
+
+ID OK Fail «= s_ Mean ps kbit/s.
+1X0B/RX0B-FailuresO
+
+Confirm device operation
+
+/home/fdtest/native-cancel.bin
+Verify this firmware matches the device. Cancelling cannot
+undo data already written,
+
+Firmware update
+
+Cancel Apply
+
+ 
+
+/home/fdtest/native-cancel bin
+
+Bus- 32768 bytes -0x0000
+
+Go
+
+Online
+
+‘Open
+
+Test
+
+Clear
+
+Upgrade
+
+ 
+
+Settings Firmware loaded; verify the model before upgrading Offline | TX0B/RXOB-Oys

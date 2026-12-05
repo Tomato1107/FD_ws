@@ -1,0 +1,111 @@
+ACTION ["click", 767, 455]
+ACTION ["sleep", 0.8]
+ACTION ["shot", "183-final-app-overwrite-confirm"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 155
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ast 编程 Hh
+端 D 号 Mevityst v
+wee 115200 保存 参数 mAs 数 在 线 乱入 恢复 参数 中 位 校 准
+tam NONE sot RA MR
+jx 100 5 pb 1 EpROM RE
+关闭
+sea
+搜索
+1D 确认 设备 操作
+/nome/fdtest/Final-013-export.xdat
+[srssz15] MAD AOROCH? EAST.
+2 733040 取消 UAT
+3 3.3(FT22)
+4 SM29BLMD
+9 scs215
+ae
+简体 中 文 v
+
+ 
+
+ 
+
+ 
+
+设置 ”已 保存 : /home/fdtest/finaL013-exportxdat 离线
+
+TX 34702B/RX 103688 B .42844 hs
+
+通信 正常 (0x00)
+
+筛选
+
+编辑 默认 参数
+设备 内 备份
+ACTION ["key", "Escape"]
+ACTION ["assert_file_unchanged", "/home/fdtest/final-013-export.xdat", "/home/fdtest/final-013-export.snapshot"]
+PASS file unchanged /home/fdtest/final-013-export.xdat
+ACTION ["shot", "184-final-overwrite-cancelled"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+woe /devtbs4 了
+week 115200 下
+want «= NONE 下
+
+超时 100
+关闭
+舵 机 搜索
+搜索
+ID 型 号
+2 STS3040
+3 3.3(FT22)
+4 SM29BLMD
+9 SCS215
+语言
+简体 中 文 v
+
+保存 参数 载 入 参数 在 线 载 入
+
+恢复 参数
+
+ 
+
+ht ER 值 ee RS
+5 ID 1 EPROM 恋 写
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”已 保存 : /homeyfdtest/finaL013-exportxdat 离线 | TX 34702 B/RX 103688 B .42844 hs
+
+通信 正常 (0x00)

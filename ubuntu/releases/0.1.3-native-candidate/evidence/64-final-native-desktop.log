@@ -1,0 +1,774 @@
+ACTION ["sleep", 1]
+ACTION ["activate"]
+ACTION ["key", "alt+F5"]
+ACTION ["resize", 1180, 820]
+ACTION ["click", 175, 213]
+ACTION ["click", 174, 301]
+ACTION ["sleep", 4]
+ACTION ["click", 105, 420]
+ACTION ["mark", "final013-move"]
+ACTION ["field", 565, 561, "2500"]
+ACTION ["sleep", 0.3]
+ACTION ["assert_write", "final013-move", {"id": 1, "address": 41}]
+PASS actual wire write {'id': 1, 'address': 41}
+ACTION ["assert_state", 1, "target", 2500]
+PASS peer state [1, 'target', 2500]
+ACTION ["shot", "140-final-debug-zh"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 123
+Detected 30 diacritics
+fC)
+v BAD
+V 速度 ( 绿 )
+电流 ( 青 )
+温度 6
+BERGE)
+水 平 位 移
+水 平 缩放
+0
+
+    
+
+2 二 二 二
+2
+
+1
+---H--r--H--H--r--r--H--r--r--r-
+
+“yuettbtbas
+
+ 
+
+123
+
+120V
+
+aE:
+
+25
+
+电流 :
+
+2500
+
+位 置 :
+
+36°C
+
+am
+
+2500
+
+Bir
+
+Bm
+
+通信 正常 (0x00)
+
+状态 :
+
+导出
+
+0
+
+bial)
+
+清空
+
+0
+
+文件 行 数 。 /home/fdtest/F
+
+ 
+
+ 
+
+ 
+
+ 
+
+同步 写 Ros 扭矩 输出
+
+普通 写
+
+行
+
+3
+
+目标
+
+加 速度
+
+ 
+
+ 
+
+自动 调试
+
+EHH) 2500
+
+0
+
+20
+
+1023 步 数 延 时
+
+结束
+
+ 
+
+ 
+
+通信 设置
+
+/dewttys4
+115200
+
+Os
+波 特 率
+校 验 位
+超时
+
+ID 型 号
+
+ 
+
+关闭
+搜索
+
+NONE
+100
+
+ 
+
+2 STS3040
+
+3 33(FT22)
+
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+设置 ”运动 指令 已 发 送 离线 | TX 510B/RX 1171B .45630 hs
+ACTION ["click", 446, 36]
+ACTION ["shot", "141-final-programming-zh"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 151
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+sven = ~
+端口 号 /dev/ttyS4 v
+
+we CEES 保育 娄 mee 在 8 入
+
+jamin = NONE enka a
+
+os 100 0 miei = «3 EPROM 只
+
+1 BRR = 0 EPROM. RR
+
+和 3 多 MI 主 版 本 9 EpROM pli
+
+4 能 机 次 版 本 号 3 EPROM 默认
+
+地 机 接 索 5 ID 1 EPROM 读 写
+
+=a 6 波 特 率 4 EPROM i=
+
+7 预 留 地址 0 EPROM i
+
+om ee EphoM 训
+
+9 ABER = 0 。 EPROM 读
+
+[ssss] 11 mkII = 0。 EpROM 读 写
+
+2 STS3040 13 最 高 温度 上 限 67 EPROM 恋 写
+
+3 33(FT22) 14 。 RRMA 压 80 。。 EpROM GR
+
+4 sM29BLM0 15 AGMA © 40«=CEPROM. aR
+
+9 scsats 16 Ree 1000 EPROM 3k
+
+18 fet 0 EPROM aR
+
+19 DRE 37 EPROM 读 写
+
+20 IED 报 警 条 件 37 EPROM i
+
+21 teen 32 EPROM 3k
+
+22 MRR «= 32 EPROM. aR
+
+a 23 1 积分 系数 0 EPROM 恋 写
+
+as “ 24 uN 0 EPROM RE
+
+ 
+
+ 
+
+通信 正常 (0x00)
+
+编辑 默认 参数
+设备 内 备份
+
+ 
+
+设置 ”运动 指令 已 发 送 离线
+
+TX1158B/RX 3034B.45478 hs
+ACTION ["click", 571, 36]
+ACTION ["shot", "142-final-upgrade-zh"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+ 
+
+ 
+
+ 
+
+oe
+
+通信 测试
+
+D RR FRR ATs SHES bins
+‘TX 1158 B/ RX 3034 B - Sem O-
+
+清除
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID we
+2 STS3040
+3 3.3(FT22)
+4 SM29BLMD
+9 scs21s
+语言
+简体 中 文 全
+
+固件 升级
+
+ 
+
+@-of
+
+ 
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+
+ 
+
+设置 ”运动 指令 已 发 送 离线
+
+TX1158B/RX 3034B.45478 hs
+ACTION ["click", 160, 736]
+ACTION ["click", 90, 794]
+ACTION ["sleep", 0.5]
+ACTION ["click", 105, 420]
+ACTION ["click", 321, 36]
+ACTION ["shot", "143-final-debug-en"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 121
+Detected 22 diacritics
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+_ 总 2
+ey etek oe g 2
+2ezg2fFs x ne 8 8 a6
+eas $5 & 8 8
+了 > 了 > 2
+3 4 ees
+Vfae PEPSg
+roe eo 8 s
+i i
+[ . :
+eh 三 只
+[eI 8 8 a
+deb 2
+STEEP | gg ek wg Js
+二
+了 wor: BF 8 68 2° ee é
+于 s =
+COTECIECIECIECIECIECIESIESIESIES |B &
+3 § 3 中
+2 3
+e 只
+本
+Bo.
+zg O g
+3 g a
+&é 8 号 对
+a 2
+2 = &
+5 8
+é = 8
+a
+DIOPDIELOE ELIE IELIECTEL LECCE |g . o 8
+a ae ae ae a | 3 2
+By) - bbb bb bbb 5 2 总 & zB
+° PEPE Pee 3 5 se 2
+eee be betes 中。 g6
+> > > ,
+: 中 各
+a o &
+= i Els e
+BE el gigs
+3 3 4 g eases a:
+a e 2 ¥ g 加 图 国医 名 三
+E 8 3 2 6
+a FF e uw
+8 & 二
+
+ 
+
+ 
+
+ 
+
+ 
+
+Settings Select ID:1 Offline | TX 2534B/RX 84638-41819 ps
+ACTION ["resize", 960, 700]
+ACTION ["controls", {"status": 255}]
+ACTION ["sleep", 0.5]
+ACTION ["shot", "144-final-debug-fault-summary-960"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 128
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+770? =
+gaeeece ha o3 °
+3 "EL,
+tt 于 se 2
+Trgcreraciecbycpraccitcaecic gy 8 a7 5
+本 oa =
+二
+2 _
+OSE
+
+H 11£ ia
+i 时 Bo :
+2 . Ss =
+
+Hees | STI
++t g 8 i Z
+
+1 g a a
+gee EE ag | y 2 EEE
+“PSEC has a aa 8
+2 > > 器 6 ‘
+
+a? 2
+
+3 . 上 5 ale ae
+Boa 8 & 5 2 5°
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Settings Select D:1 Offline | TX 3998 B/RX 12672 B - 45696 ps
+ACTION ["click", 815, 518]
+ACTION ["shot", "145-final-debug-fault-details-960"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 128
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+g 2
+se peed $2
+ESeGE 2 全
+SEB =
+
+$25 es
+本 gaged °
+sa E
+2 3 g
+2 > &
+2 28% - Z
+上 | 回 各
+二
+-14--r-1rH]-h----r-3r 上 号 ge 8
+二 gs 3
+crisper) 8 a
+[ 3 - ?3
+o 3 ¢ i 加
+3 @
+s
+&
+2 ge
+三 一 a =
+< O g .
+. 3 =
+5 g &
+2) oP liad
+3 B 名
+! g es ie 4
+
+人 2 |sle 8
+
+时 -人 8 » 2 ld
+
+& cpap kee gs g 4 |e.
+
+SSeS SE ge. 4 ¢ za 5
+, <
+区 > > g a
+tel El en le 5 ae
+
+L2ee8 gE RS
+
+2 . | 3 Brag I,
+
+和 5 a ma fen bed tes 24
+
+ee 522 g = 2
+
+géoéaéae & 2 与
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Settings Select ID:1 Offline | TX 4782 B/RX 14926B.42665 hs
+ACTION ["key", "Escape"]
+ACTION ["controls", {}]
+ACTION ["click", 365, 32]
+ACTION ["shot", "146-final-programming-en-960"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 124
+‘Com Settings
+
+Com /Aevittys4-v
+BaudR 115200 ¥
+bpaty NONE ¥
+
+TimeOut 100
+
+Close
+
+ 
+
+Servo List
+Search
+
+ 
+
+ID Model
+
+2 STS3040
+3 33(Fr22)
+4 SM29BLMD
+9 scs21s
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language
+English a
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Debug Upgrade
+save Load Online RE Offset
+[Address Memory Value Area RW
+0 Firmare Main Version 3 EPROM RO
+1 Firmware Secondary Version 0 EPROM RO
+3 Servo Main Version 9 EPROM RO
+4 Servo Sub Version 3 EPROM Default
+sD 1 EPROM RW
+6 Baud Rate 4 EPROM RW
+7 Reserved 0 EPROM RW
+8 Status Return Level 1 EPROM RW
+9 Min Position Limit 0 EPROM RW
+11 Max Position Limit 0 EPROM RW
+13 MaxTemperaturelimit 67 EPROM RW
+14 Maxinput Voltage 80 EPROM RW
+15 Mininput Voltage 40 EPROM RW
+16 Max Torque Limit 1000 EPROM RW
+18 Setting Byte 0 EPROM RW
+19 Protection Switch 37 EPROM RW
+20 LED Alarm Condition 37 EPROM RW
+21___ Position P Gain 32____ EPROM RW
+
+ 
+
+ 
+
+Normal (0x00)
+
+Filter
+
+Read parameters
+Edit defaults
+Back up in device
+
+Save
+
+ 
+
+Settings Select ID:1 Offline
+
+TX 6038 B /RX 18537 B- 43248 ys
+ACTION ["click", 465, 32]
+ACTION ["shot", "147-final-upgrade-en-960"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+Com Settings
+Com /dewtbysa v
+BaudR 115200 Y
+bpaiy NONE ¥
+TimeOut 100
+
+Close
+
+ 
+
+Servo List
+Search
+
+ 
+
+ID Model
+
+ 
+
+Debug Programming
+
+ 
+
+‘Communication test
+ID OK Fail = us. Mean ps kbit/s.
+
+‘TX 6038 B /RX 18537 B - Failures O
+
+Test
+
+Clear
+
+ 
+
+2 sTs3040
+
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language
+English a
+
+ 
+
+ 
+
+ 
+
+Firmware update
+
+ 
+
+Online
+
+‘Open
+
+Upgrade
+
+ 
+
+ 
+
+Settings Select ID:1 Offline
+
+‘TX 6038 B /RX 18537 B- 43248 ps

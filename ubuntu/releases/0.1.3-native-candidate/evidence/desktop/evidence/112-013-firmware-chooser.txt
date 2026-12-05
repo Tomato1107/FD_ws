@@ -1,0 +1,43 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 142
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+通信 设置
+/devttys4 了
+5200 ¥
+NONE
+
+00
+
+invalid.hex 17 bytes Text
+Gt Home Firmware.bin 128 bytes unknown
+
+© Desktop
+
+ID 型 号
+= © Documents
+
+ 
+
+1 STS3215
+
+ 
+
+ 
+
+& Downloads
+
+ 
+
+2 STS3040
+J. Music
+
+3-3.3(FT22)
+
+Wsveceimoy §=&) Pictures
+
+9 ScS215
+open files read-only 国 件 文件 ~
+
+在 线 检测 打开 固件 升级 固件
+
+设置 ”通信 统计 已 清除 离线 | TX0B/RX0B.0hs

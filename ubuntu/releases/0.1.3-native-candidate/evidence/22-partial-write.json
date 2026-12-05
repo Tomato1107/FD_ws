@@ -1,0 +1,1 @@
+[["controls",{"drop_write_addresses":[13]}],["mark","partial-write"],["field",375,295,"67"],["sleep",2],["assert_write","partial-write",{"id":1,"address":13,"data":"43"}],["shot","57-partial-write-visible-warning"],["controls",{}],["click",80,227],["sleep",1],["click",248,149],["sleep",1],["shot","58-partial-write-recovered-readback"]]

@@ -1,0 +1,1 @@
+[["sleep",1],["activate"],["resize",1180,820],["click",175,213],["sleep",0.5],["click",174,301],["sleep",4],["click",105,420],["sleep",0.6],["click",446,36],["click",450,94],["sleep",0.8],["assert_dialog","Open"],["shot","81-parented-file-dialog",true],["key","ctrl+l"],["paste","/home/fdtest/原版布局参数.xdat"],["key","Return"],["sleep",0.6],["shot","82-portal-import-confirm"]]

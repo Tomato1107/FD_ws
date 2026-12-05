@@ -1,0 +1,43 @@
+{
+  "source_hashes": {
+    "FD_python/native.py": "355a2b306760a46e346004450f5c83d7d364e3a2dd7933251fd796ac13861406",
+    "FD_python/win32ui.py": "336ae1f9dc486cd8415150c4c7a7ce837c0e1d4b60cc0445e44ec46a5e033abf",
+    "FD_python/graphics.py": "45e6e75e24d1fb2891e935ffb618f1c09f40f9cd1d9909f7cda608f520a08e35",
+    "FD_python/worker.py": "596324f8cf55eec255c5622b2f7c0aadaeb526e775d97af16c9a6928037a6ca3"
+  },
+  "results": [
+    {
+      "case": "bad_local_firmware_keeps_old",
+      "exception": "HEX line 1: invalid record syntax",
+      "firmware_name": "",
+      "retained_bytes": null,
+      "upgrade_enabled": false
+    },
+    {
+      "case": "stop_test_during_busy",
+      "button_was_enabled": true,
+      "testing_after_click": false,
+      "cancel_set": true,
+      "commands_posted": [],
+      "label_after_click": "Test"
+    },
+    {
+      "case": "set_does_not_update_slider",
+      "position_text": "1234",
+      "slider_position": 1234,
+      "posted_target": 1234
+    },
+    {
+      "case": "page_switch_post_failure",
+      "visible_page": 0,
+      "sequence_flag": true,
+      "posted_commands": []
+    },
+    {
+      "case": "record_path_directory_prevents_startup",
+      "error": null,
+      "ready": true
+    }
+  ],
+  "limits": "Hidden Win32 control probes. No human desktop, UART, device or vendor network exercised."
+}

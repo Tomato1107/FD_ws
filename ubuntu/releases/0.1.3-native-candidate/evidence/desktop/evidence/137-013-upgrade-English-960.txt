@@ -1,0 +1,52 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Com Settings Debug Programming Upgrade
+Com /dewtbst Communication test
+BaudR (4520059 ID oOoK Fall 点 Mean us kbit/s
+‘TX 31496 B/RX 95555 B - Failures 1
+bpaty NONE ¥
+Timeout 100
+Close
+Servo List
+‘Search
+ID Model Test Clear
+1 srs3215 |
+Firmware update
+2 STS3040
+3 3.3(FT22)
+9 scs215
+90
+Language Online ‘Open Upgrade
+English 入
+
+ 
+
+ 
+
+Settings Select ID:4 Offline
+
+‘TX 31496 B / RX 95555 B - 46793 ps

@@ -1,0 +1,13 @@
+WORKER FOLLOW-UP COMPLETE — 2026-11-15
+
+Latest change: periodic parameter reads in both Python and Rust use parameters.read_poll and retain a per-device address/value cache. Successful regions merge; failed regions preserve earlier values. DEFAULT-only SC/PWM reads update cache but report Timeout without publishing the table until a principal region succeeds. Modbus status uses retained cached RONLY when available. First-use unread values remain absent. Explicit reads/export/write verification remain strict read_all.
+
+Cache clears on connection/device/configuration context changes and failed mutations; page navigation preserves it. Existing UI parameters events carry the sorted merged complete table, so no native merge change is needed.
+
+Prior online-result work remains complete: exact original four-line success description, exact two-line null response, localized no-firmware/no-test-firmware/no-response errors, firmware_message event without image, exact successful command text, diagnostic-only network cause. Parent owns popup flags/title and stale-candidate clearing.
+
+Changed source owned here: FD_python/worker.py, FD_python/tests/test_worker.py, FD_rust/src/worker.rs. Documentation/evidence: docs/PY_WORKER_API.md, evidence/PY_WORKER_STATUS.txt, evidence/worker-tests.json. No native UI edit in this follow-up.
+
+Latest verification: Python 24/24 worker tests passed; Rust 18/18 worker tests passed, complete native app test target compiled. Existing unused-code warnings only. Exact commands and scope recorded in worker-tests.json.
+
+Parent must rebuild release artifacts after all concurrent source changes and run final integration. No real UART, live network, bootloader transfer, or desktop screenshot checks in this worker subtask. Complete successful regions are cached; lower-level partial overwrite within an originally failed region is still unresolved. No claim of complete device/pixel equivalence.

@@ -1,0 +1,48 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+调试 编程 升级
+woe /devtbs4 了
+波 特 率 115200 ¥ 保存 参数 men 在 线 载 入 恢复 参数 中 位 校准
+校 验 位 IE 了 ht ER 值 ae RS 通信 正常 (0x00)
+超时 。 100 5 1D 1 EPROM it
+关闭
+第 选
+舵 机 搜索 ID
+搜索
+ID 型 号
+2 STS3040
+3 3.3(FT22)
+4 SM29BLMD
+9 SCS215
+语言
+简体 中 文 v
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”设备 内 部 参数 备份 完成 离线 TX 34702 B/RX 103688 B - 42844 ys

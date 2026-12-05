@@ -1,0 +1,75 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 124
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Com Setings Debug Programming Upgrade
+Com Hevittyss ¥
+aoa 115200 save Load Ontine Recovery, Offset
+Dpaity ME 了 ‘Address Memory Value Area RW
+timeout 100 0 Frmare Mainversion 3 EPROM RO
+1 Firmware Secondary Version 0 EPROM RO
+Close
+3 Servo Main Version 9 EPROM RO
+4 Servo Sub Version 3 EPROM Default
+Servo List
+5 1 EPROM RW
+Search
+6 Baud Rate 4 EPROM RW
+7 Reserved 0 EPROM RW
+D Model 8 Status Return Level 1 EPROM RW
+9 Min Position Limit 0 EPROM RW
+TSE 11 MaxPostin imi 0 epROM RW
+2
+STss040 13° MaxTemperaturelimit 6 EPROM RW
+3(FT22
+3 3.3(FT22) 14 Maxinput Voltage 80 EPROM RW
+4 SM29BLMD
+15 Mininput Voltage 40 EPROM RW
+9 scs21
+sats 16 MaxTorque Limit 1000 EPROM RW
+18 Setting Byte 0 EPROM RW
+19 Protection Switch 37 EPROM RW
+20 LED Alarm Condition 37 EPROM RW
+21 Position P Gain 32 EPROM RW
+— 22 Position D Gain 32 EPROM RW
+23 Position | Gain 0 EPROM RW
+English v
+24 Punch 0 EPROM RW
+
+ 
+
+ 
+
+Normal (0x00)
+
+Filter
+
+Read parameters
+Edit defaults
+Back up in device
+
+Save
+
+ 
+
+Settings Select ID:1 Offline
+
+‘TX 34702 B / RX 103688 B - 42844 js

@@ -1,0 +1,49 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ait ‘i HB
+端口 号 jdewtbys4 v
+这 二 115200 了 RP BASE HRA tre
+warty = NONE 了 a a a ee
+fm 100 5 bp 1 EPROM aR
+关闭
+se
+am
+10 ae
+2 STS3040
+3 3.3(FT22)
+4 sM29BLvD
+9 scs215
+as
+fates Y
+
+ 
+
+ 
+
+设置 ”中 位 校准 指 兮 已 发 送 离线
+
+TX 34702 B/RX 103688 B .42844 hs
+
+通信 正常 (0x00)

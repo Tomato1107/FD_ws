@@ -1,0 +1,8 @@
+READY FOLLOW-UP: Native plot now follows original bitmap pipeline. 4/4 tests pass. src/native_plot.rs renders to MM_TEXT compatible bitmap sized by DPtoLP(MM_LOMETRIC), uses Arial, original derived decipoint size, black PS_DASH width1 grid, original TextOutW positions, source widths3/5; HALFTONE StretchBlt to display. Removed prior Tahoma/gray substitution. Fine gray screen appearance comes from downsampling black dashes.
+
+IMPORTANT PARENT FIX NEEDED: native.rs currently initializes1261 range0..100/default0 and1262 range0..100/default0. Original0x404F80 at0x4050C7/0x4050D9:1261 range8..64/default8. At0x4050E6/0x4050F8:1262 range0..2000/default0. API arguments remain direct slider values, oldest-to-newest samples. No native.rs edits by this agent.
+
+Other exact initial defaults from0x404F80:1105 range0..4095/default2047;1259 text2047/maxlength6;1258/1263/1264 text0/maxlength5;1239/1240/1241 checked;1257/1267 unchecked;1224 checked;1225 disabled;1282 text0/max5,1283 text1023/max5,1284 text2500/max5,1286 text4/max4,1294 text20/max4;1288/1289 text0/max5;1290 text0/max5;1292 record.txt;1295 existing record row count. 1242/1243/1244 not explicitly checked by init (resource default unchecked). Plot constructor bitmask7=position/torque/speed.
+
+API unchanged; draw_with_position_scale accepts ninth i32 for left axis only. values[2..] must already include2000+2*v. No desktop UI, screenshots or hardware used. Original first-point bug, missing data safety and huge coordinate clipping retained as documented safety corrections. docs/NATIVE_PLOT.md completed with full evidence table, initial values, API and safety differences. Test result saved in evidence/native-plot-check/result.json.
+

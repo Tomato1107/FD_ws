@@ -1,0 +1,22 @@
+{
+  "date": "2026-11-15",
+  "scope": "worker source tests; periodic partial-region cache and online firmware result parity",
+  "python_worker_tests": {
+    "passed": 24,
+    "failed": 0,
+    "command": "python -m unittest FD_python.tests.test_worker -q"
+  },
+  "rust_worker_tests": {
+    "passed": 18,
+    "failed": 0,
+    "command": "cargo test --manifest-path FD_rust/Cargo.toml --offline worker::tests -- --nocapture"
+  },
+  "hardware": false,
+  "network": false,
+  "screenshots": false,
+  "release_rebuilt_by_worker": false,
+  "remaining_unknowns": [
+    "Original lower-level partial buffer overwrite within a failed region",
+    "First-use unread original buffer values"
+  ]
+}

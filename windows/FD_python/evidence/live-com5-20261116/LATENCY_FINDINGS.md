@@ -1,0 +1,37 @@
+# Motion response latency findings (2026-11-16)
+
+Scope: static original PE/REA handlers and current Rust/Python source; no COM5, no Frida, no desktop automation, no sound measurement. Parent owns live evidence. Original target hash8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a.
+
+## Confirmed timing mismatch
+
+Original manual Set handler0x402560 immediately calls0x401BA0 at0x402751. Original position-slider handler0x403A70 reads TBM_GETPOS, updates1259 and immediately calls0x401BA0 at0x403CB4 for each scroll notification. No fixed33 ms delay/throttle appears in those handlers.0x401BA0 acquires the existing serial lock and invokes normal/sync/deferred motion directly; calls wait behind concurrent serial work, not a separate UI completion timer. Original feedback uses timeSetEvent50 ms at0x404F6E. Sweep/step use their configured Win32 timer periods (0x402974/0x403222), not the feedback timer.
+
+Before the correction, both reconstruction native UIs consumed worker Done only from WM_TIMER every33 ms. While a Move is pending, sliders retain only the latest pending_motion. Even if serial completion is immediate, busy remains true until the next33 ms WM_TIMER, and the pending position cannot enter the worker before then. This imposes a software completion-delivery quantization and approximately30 queued moves/second ceiling during continuous dragging when wire completion is faster than33 ms. It can change motion command cadence. It does not by itself prove the reported acoustic cause.
+
+The worker recv_timeout(5 ms)/Queue.get(timeout=.005) is an idle wait that wakes immediately when a command arrives. It does not add a mandatory5 ms delay to a newly queued Set. Existing active serial transactions and background feedback may still delay a newly arriving motion, as they share one serial owner. Keep this single-owner boundary.
+
+## Confirmed conversion behavior
+
+Original Set0x402560 and slider0x403A70 pass goal position directly; signed speed is sign-magnitude bit15, time/torque negative uses bit10.0x4161A0 emits acceleration, position, time/torque, speed as7 bytes at configured address41. For SCS215 endian1, DEBUG position_scale4 sets slider range4095/4=1023 and initial center511; speed_scale2 is not multiplied into motion. Existing device motion differential evidence covers these original conversions. No confirmed command-scaling mismatch was found; do not change protocol/device scaling based only on the labels.
+
+## Selected minimal correction (reported before edits)
+
+Add a worker completion wakeup that only posts a custom window message. The UI drains queued events on that message immediately, enabling the next pending motion without waiting for33 ms WM_TIMER. Keep the33 ms timer for redraw/status and fallback delivery; keep newest pending position coalescing, existing queue/cancellation, and shutdown-before-destroy. Do not invoke UI methods from the serial worker or use SendMessage; PostMessage avoids synchronous reentry. Clear the notification target before destruction. Validate completion ordering and absence of writes in tests without hardware.
+
+## Initial implementation and focused checks (superseded for Rust dispatch)
+
+Changed only Rust/Python native and worker code plus focused tests. Rust Worker now supports a synchronized optional completion notifier; Python Worker has the corresponding set_wakeup callback under a lock. Each nonquiet Done is enqueued before notification. Worker shutdown sets finished only after the session/bus closes, then notifies. Native installs a callback that only PostMessage(WM_APP+1); it does not execute UI code on the worker. WM_APP+1 enters the existing guarded UI drain path. Native clears the callback before normal window destruction; the callback lock ensures detach waits for an already active PostMessage to return. UI RefCell/dispatching reentry guards remain. A notification lost to a nested modal guard or PostMessage failure is recovered by the unchanged33 ms timer. Pending latest-motion semantics and protocol/device conversion remain unchanged.
+
+Validated without windows/hardware: Rust worker tests19/19; Python worker tests25/25. New tests assert Done is queued before wakeup, shutdown finished is set before wakeup, and notifier detach prevents another callback. Rust native scripted queue test1/1 now also asserts a received Done immediately dispatches latest pending position456. Python native handler test1/1 invokes only the custom-message handler with fake handles and mocked UI setters; it verifies pending-motion dispatch without WM_TIMER and rejects nested reentry. No MessageBox, created native window, desktop automation, serial I/O, original process call, or Frida session was used in these focused checks. The full Rust native application test target compiled.
+
+Commands: `cargo test --manifest-path FD_rust/Cargo.toml --offline worker::tests -- --nocapture`; `python -m unittest FD_python.tests.test_worker -q`; `cargo test --manifest-path FD_rust/Cargo.toml --offline native::tests::action_queue_state_survives_device_clear_and_export_is_silent -- --nocapture`; `python -m pytest FD_python/tests/test_native.py::test_completion_message_drains_pending_motion_without_timer_or_windows -q`.
+
+Additional original defaults confirmed at0x405172/0x405180/0x40518E: acceleration1258, speed1263, time/torque1264 all initialize0. Goal1259 initializes2047 at0x4051E3, then device selection0x403D10 resets it to half of4095/position_scale; SCS215511. Both reconstruction UIs currently do the same. Normal/sync/deferred maps normal0 to0x4161A0, sync1 to0x4162E0, deferred2 to0x416240, matching current WriteMode mapping. No speculative scaling/default change was made.
+
+Remaining: parent must rebuild delivery binaries and perform the authorized real-device comparison. This change removes a confirmed completion-delivery delay, but no acoustic recording, physical response timing, or claim that sound improved was made. Active feedback/read transactions still share the serial owner and can delay motion; worker scheduling5 ms affects timer granularity while idle, not immediate command wakeup. Original direct protocol execution bypasses its UI and cannot measure the removed UI delay by itself.
+
+## Full Rust dispatch verification and release build
+
+The earlier statement that Rust `WM_APP+1` already entered the guarded drain path was incomplete. Full native callback review found that the early `dialog_proc` message whitelist omitted `WORKER_READY`, despite the later match arm. A new actual hidden-window regression failed with `WORKER_READY was filtered before drain` before the fix. Adding `WORKER_READY` to that whitelist fixes the rejected notification. The regression now obtains a real worker completion through the posted custom message and clears `busy` without delivering `WM_TIMER`, for both language dialogs.
+
+The complete Rust release suite passed 101/101, and `build.ps1` produced `FD_rust/target/release/FD_rust.exe`. Exact logs, build hash, source identities, lifecycle review, and scope are in `FD_rust/evidence/slider-build-verification.md` and `slider-build-identity.json`. Unlike the earlier focused tests, this complete suite includes hidden real native windows. No physical serial port, original FD process, or Frida session was used. Delivery binaries were not promoted by this subtask. Real-device and sound claims remain unverified by these tests.

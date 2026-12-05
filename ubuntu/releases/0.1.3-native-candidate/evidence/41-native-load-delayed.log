@@ -1,0 +1,148 @@
+ACTION ["key", "Escape"]
+ACTION ["sleep", 0.5]
+ACTION ["click", 450, 94]
+ACTION ["sleep", 2]
+ACTION ["shot", "86-013-load-dialog", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 144
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+升级
+/devttys4 了
+
+5200 ¥ ELA
+
+ 
+
+ons 地 址 。 内 存 表 值 ce Re 通信 正常 (0x00)
+7 0 RENE 3 EPROM Rit
+1 BERN 0 EPROM Fit
+
+G} Home < Git fdtest 已
+
+© Desktop
+@ Desktop 04:03
+© Documents 04:03
+& Downloads ® Downloads 04:03
+加 B music 04:03
+JI Music ® Pictures 04:03
+2 sTs3040 _ G Public 04:03
+加 Pictures © Templates 04:03
+© videos 04:03
+GB assets 02:55
+
+Documents.
+
+3 3.3(FT22)
+
+a sw298iMB) EI Videos
+
+9 SCS215
+Parameters ~
+
+naa
+LED IRAE
+P 比 例 系数
+D 微分 系数
+
+1 积分 系数
+最 小 后 动力
+
+ 
+
+ 
+
+BERR R
+
+ 
+
+ 
+
+ 
+
+SRM HID WER | 1K 3048 /AX 6138-44176 ps
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/原版布局参数.xdat"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 2]
+ACTION ["shot", "87-013-load-confirm"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 151
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devtbs4 了
+week 115200 下
+位 NONE 了
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID 型 号
+2 STS3040
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+语言
+简体 中 文 a
+
+ 
+
+ 
+
+调试 编程 升级
+men 在 线 载 入
+
+值 区 域 RS
+
+0 固件 主 版 本 号 3 EPROM Rit
+1 固件 次 版 本 号 0 EPROM Rit
+3 SEAS 9 EPROM Rist
+4 舵 机 次 版 本 号 3 EPROM 默认
+5 1 EPROM iRE
+6 ate 4 EPROM ih
+7a 0 EPROM 读 写
+8 应 答 状 态 级 别 1 EPROM it
+9 最 小 角度 限制 0 EPROM it
+11 。。 最大 角度 限制 0 EPROM i
+1300 AL 66 EPROM it
+14 AER 80 EPROM 恋 写
+15 最 低 输入 电压 40 EPROM it
+16 AIRE 1000 EPROM it
+18 。 相位 0 EPROM i
+19 ena 37 EPROM i
+20 LEDS 37 EPROM 恋 写
+21 P 比 例 系数 32 EPROM i=
+22 D 微分 系数 32 EPROM i=
+23 RAR 0 EPROM i
+24 最 小 后 动力 0 EPROM i
+
+ 
+
+ 
+
+ 
+
+通信 正常 (0x00)
+
+编辑 默认 参数
+设备 内 备份
+
+ 
+
+设置 ”选中 D:1 MER | TX 3048 /RX 6138-44176 ys

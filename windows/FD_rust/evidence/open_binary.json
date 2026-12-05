@@ -1,0 +1,26 @@
+{
+  "meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"result\":{\"path\":\"F:\\\\HT_workspace\\\\ida_ws\\\\FD1985-250729\\\\FD.exe\",\"sha256\":\"8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a\",\"kind\":\"executable\",\"format\":\"pe\",\"architecture\":\"x86\"}}",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD.exe",
+      "sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+      "kind": "executable",
+      "format": "pe",
+      "architecture": "x86"
+    }
+  },
+  "isError": false
+}

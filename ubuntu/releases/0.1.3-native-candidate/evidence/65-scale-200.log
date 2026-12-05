@@ -1,0 +1,153 @@
+ACTION ["sleep", 1]
+ACTION ["activate"]
+ACTION ["resize", 1920, 1400]
+ACTION ["sleep", 0.5]
+ACTION ["shot", "148-final-200pct-upgrade", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 241
+Activities HD FD Ubuntu
+
+Dec5 05:28
+
+ 
+
+. | Com Settings
+
+Debug Programming Upgrade
+
+? Com Communication test
+°
+
+ID OK Fail hs Mean us kbit/s
+BaudR TX 6038 B/ RX 18537 B - Failures 0
+
+DPaity
+
+@ TimeOut
+四 lose
+
+Servo List
+
+Search
+
+ 
+
+fo ID Model Test Clear
+1 STS3215
+
+ 
+
+ 
+
+ 
+
+2 STS3040 Firmware update
+3 3.3(FT22)
+4 SM29BLMD
+9 SCS215
+0% - 0/0
+Language
+Open
+English 了
+
+Settings Select |ID:1 Offline | TX 6038 B/RX 18537 B - 43248 us
+ACTION ["click", 730, 64]
+ACTION ["shot", "149-final-200pct-programming", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 241
+Activities HD FD Ubuntu
+
+Dec5 05:28
+
+ 
+
+. | Com Settings
+
+Debug Programming Upgrade
+
+? Com Communication test
+°
+
+ID OK Fail hs Mean us kbit/s
+BaudR TX 6038 B/ RX 18537 B - Failures 0
+
+DPaity
+
+@ TimeOut
+四 lose
+
+Servo List
+
+Search
+
+ 
+
+fo ID Model Test Clear
+1 STS3215
+
+ 
+
+ 
+
+ 
+
+2 STS3040 Firmware update
+3 3.3(FT22)
+4 SM29BLMD
+9 SCS215
+0% - 0/0
+Language
+Open
+English 了
+
+Settings Select |ID:1 Offline | TX 6038 B/RX 18537 B - 43248 us
+ACTION ["click", 530, 64]
+ACTION ["shot", "150-final-200pct-debug", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 241
+Activities HD FD Ubuntu
+
+Dec5 05:28
+
+ 
+
+. | Com Settings
+
+Debug Programming Upgrade
+
+? Com Communication test
+°
+
+ID OK Fail hs Mean us kbit/s
+BaudR TX 6038 B/ RX 18537 B - Failures 0
+
+DPaity
+
+@ TimeOut
+四 lose
+
+Servo List
+
+Search
+
+ 
+
+fo ID Model Test Clear
+1 STS3215
+
+ 
+
+ 
+
+ 
+
+2 STS3040 Firmware update
+3 3.3(FT22)
+4 SM29BLMD
+9 SCS215
+0% - 0/0
+Language
+Open
+English 了
+
+Settings Select |ID:1 Offline | TX 6038 B/RX 18537 B - 43248 us

@@ -1,0 +1,388 @@
+ACTION ["mark", "013-valid-sync"]
+ACTION ["field", 565, 570, "0"]
+ACTION ["sleep", 0.5]
+ACTION ["assert_write", "013-valid-sync", {"id": 1, "address": 41}]
+PASS actual wire write {'id': 1, 'address': 41}
+ACTION ["assert_write", "013-valid-sync", {"id": 2, "address": 41}]
+PASS actual wire write {'id': 2, 'address': 41}
+ACTION ["assert_state", 1, "target", 2490]
+PASS peer state [1, 'target', 2490]
+ACTION ["assert_state", 2, "target", 2490]
+PASS peer state [2, 'target', 2490]
+ACTION ["click", 300, 462]
+ACTION ["click", 49, 418]
+ACTION ["click", 49, 448]
+ACTION ["click", 920, 744]
+ACTION ["key", "ctrl+a"]
+ACTION ["paste", "/home/fdtest/013-data.csv"]
+ACTION ["key", "Tab"]
+ACTION ["field", 885, 700, "1"]
+ACTION ["mark", "013-sequence"]
+ACTION ["click", 700, 700]
+ACTION ["sleep", 0.3]
+ACTION ["click", 700, 700]
+ACTION ["sleep", 0.3]
+ACTION ["assert_write", "013-sequence", {"id": 1, "address": 41}]
+PASS actual wire write {'id': 1, 'address': 41}
+ACTION ["click", 1102, 700]
+ACTION ["sleep", 2]
+ACTION ["assert_csv_timing", "/home/fdtest/013-data.csv", 3, 8, "013-fresh-200ms.csv"]
+PASS fresh timed CSV 5 rows
+ACTION ["assert_no_csv_growth", "/home/fdtest/013-data.csv", 1]
+PASS no CSV growth after duration 1
+ACTION ["shot", "122-013-motion-csv-zh"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 125
+ 
+
+wa-p=-b=-b=-b- tet
+-FF
+
+HITE Tete
+---F--r--r--r-
+
+---F--r--r--r-
+Sob SAL Lobe
+
+工
+
+1
+
+国
+
+L
+
+TFT 站
+-------- 二 -北上
+-HL
+
+1
+
+7
+
+E
+
+1
+
+上
+
+开
+
+国
+
+---FH--h--F--r-
+HITE Tete
+---F--r--r--r-
+
+ 
+
+ 
+
+ 
+
+TFT
+---F--r--r--r-
+
+oon a
+
+TFT
+--r--r--r--r-
+
+ 
+
+123
+
+120V
+
+电压 :
+
+-25
+
+电流 :
+
+1023
+
+位 置 :
+
+36°C
+
+JE:
+
+1023
+
+目标 :
+
+通信 正常 (0x00)
+
+状态 :
+
+ 
+
+bial)
+
+清空
+
+5
+
+文件 行 数 。 /homefdtest
+
+ 
+
+ 
+
+ 
+
+ 
+
+同步 写 Ros 扭矩 输出
+
+。* 普通 写
+
+异步 执行
+
+2490
+
+目标
+
+加 速度
+
+ 
+
+ 
+
+自动 调试
+
+EHH) 2500
+
+0
+
+20
+
+1023 POSEN
+
+结束
+
+ 
+
+ 
+
+关闭
+
+/dewttys4
+115200
+NONE
+
+100
+
+ 
+
+通信 设置
+Os
+波 特 率
+校 验 位
+超时
+
+ 
+
+ 
+
+ID 型 号
+
+2 STS3040
+
+3 33(FT22)
+
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+ 
+
+设置 ”记录 已 停止 ， 可 导出 CSV 离线 | TX 22056B/RX 61443 B .41744 hs
+ACTION ["click", 160, 736]
+ACTION ["sleep", 0.3]
+ACTION ["shot", "123-language-menu"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 124
+ 
+
+-
+eee
+二
+
+四
+二 二 二
+pe
+eee |
+eee
+---L--L--L--L-
+
+co
+oh
+of
+
+eee
+2
+Se
+a--b--b--b de
+
+my
+eee:
+二
+
+|
+2
+de
+
+mt
+ee
+
+~'anae
+
+ 
+
+ 
+
+EEE
+
+ 
+
+123
+
+120V
+
+电压 :
+
+-25
+
+电流 :
+
+1023
+
+位 置 :
+
+36°C
+
+JE:
+
+1023
+
+目标 :
+
+通信 正常 (0x00)
+
+状态 :
+
+导出
+
+1
+
+bial)
+
+清空
+
+5
+
+文件 行 数 。 /homefdtest
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+mos 异步 写
+
+。* 普通 写
+
+异步 执行
+
+2490
+
+目标
+
+加 速度
+
+ 
+
+ 
+
+自动 调试
+
+EHH) 2500
+
+0
+
+20
+
+1023 POSEN
+
+结束
+
+ 
+
+TX 22328 B/RX 62225 B- 41916 ys
+
+ 
+
+关闭
+
+/dewttys4
+115200
+NONE
+
+100
+
+Os
+波 特 率
+校 验 位
+
+超时
+
+ 
+
+ 
+
+ID 型 号
+
+2 STS3040
+
+3 33(FT22)
+
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+English
+
+ 
+
+ 
+
+ 
+
+语言

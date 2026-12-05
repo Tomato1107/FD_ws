@@ -1,0 +1,30 @@
+test_bad_arguments_never_write (FD_python.tests.test_protocol.ProtocolTests.test_bad_arguments_never_write) ... ok
+test_firmware_adapter_and_complete_settings_snapshot (FD_python.tests.test_protocol.ProtocolTests.test_firmware_adapter_and_complete_settings_snapshot) ... ok
+test_fragmented_io_noise_and_counters (FD_python.tests.test_protocol.ProtocolTests.test_fragmented_io_noise_and_counters) ... ok
+test_modbus_streaming_exception_broadcast_echo_and_bulk_single (FD_python.tests.test_protocol.ProtocolTests.test_modbus_streaming_exception_broadcast_echo_and_bulk_single) ... ok
+test_open_configuration_and_cleanup_without_serial_access (FD_python.tests.test_protocol.ProtocolTests.test_open_configuration_and_cleanup_without_serial_access) ... ok
+test_original_modbus_golden_frames (FD_python.tests.test_protocol.ProtocolTests.test_original_modbus_golden_frames) ... ok
+test_original_scservo_golden_frames (FD_python.tests.test_protocol.ProtocolTests.test_original_scservo_golden_frames) ... ok
+test_output_drain_has_deadline_and_restores_write_timeout (FD_python.tests.test_protocol.ProtocolTests.test_output_drain_has_deadline_and_restores_write_timeout) ... ok
+test_restore_attempts_every_setting_after_one_fails (FD_python.tests.test_protocol.ProtocolTests.test_restore_attempts_every_setting_after_one_fails) ... ok
+test_sc_parser_rejects_corruption_and_preserves_nonzero_status (FD_python.tests.test_protocol.ProtocolTests.test_sc_parser_rejects_corruption_and_preserves_nonzero_status) ... ok
+test_timeouts_disconnect_and_restoration (FD_python.tests.test_protocol.ProtocolTests.test_timeouts_disconnect_and_restoration) ... ok
+test_wire_size_limits_and_modbus_exception_crc (FD_python.tests.test_protocol.ProtocolTests.test_wire_size_limits_and_modbus_exception_crc) ... ok
+test_write_ack_broadcast_and_response_disabled (FD_python.tests.test_protocol.ProtocolTests.test_write_ack_broadcast_and_response_disabled) ... ok
+test_bus_nak_increments_sequence_and_restores (FD_python.tests.test_firmware.FirmwareTests.test_bus_nak_increments_sequence_and_restores) ... ok
+test_bus_restores_raw_serial_timeouts_and_lines (FD_python.tests.test_firmware.FirmwareTests.test_bus_restores_raw_serial_timeouts_and_lines) ... ok
+test_cancel_progress_failure_and_restore_failure (FD_python.tests.test_firmware.FirmwareTests.test_cancel_progress_failure_and_restore_failure) ... ok
+test_completed_http_body_does_not_touch_closed_socket (FD_python.tests.test_firmware.FirmwareTests.test_completed_http_body_does_not_touch_closed_socket) ... ok
+test_crc_and_archived_original_machine_code_golden_examples (FD_python.tests.test_firmware.FirmwareTests.test_crc_and_archived_original_machine_code_golden_examples) ... ok
+test_failures_retry_limit_and_missing_ready_restore (FD_python.tests.test_firmware.FirmwareTests.test_failures_retry_limit_and_missing_ready_restore) ... ok
+test_firmware_image_defaults (FD_python.tests.test_firmware.FirmwareTests.test_firmware_image_defaults) ... ok
+test_invalid_input_and_precancel_never_touch_transport (FD_python.tests.test_firmware.FirmwareTests.test_invalid_input_and_precancel_never_touch_transport) ... ok
+test_online_names_body_limits_and_deadlines_without_network (FD_python.tests.test_firmware.FirmwareTests.test_online_names_body_limits_and_deadlines_without_network) ... ok
+test_pwm_handshake_and_open_lines (FD_python.tests.test_firmware.FirmwareTests.test_pwm_handshake_and_open_lines) ... ok
+test_response_deadline_timer_and_header_body_reads_without_network (FD_python.tests.test_firmware.FirmwareTests.test_response_deadline_timer_and_header_body_reads_without_network) ... ok
+test_sequence_wrap_and_original_96_case_summary (FD_python.tests.test_firmware.FirmwareTests.test_sequence_wrap_and_original_96_case_summary) ... ok
+
+----------------------------------------------------------------------
+Ran 25 tests in 0.038s
+
+OK

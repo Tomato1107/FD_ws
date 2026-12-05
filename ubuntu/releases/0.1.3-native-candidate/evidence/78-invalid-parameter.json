@@ -1,0 +1,1 @@
+[["mark","final-invalid-parameter"],["click",450,94],["sleep",1.5],["click",440,295],["key","ctrl+l"],["paste","/home/fdtest/invalid.xdat"],["key","Return"],["sleep",0.6],["assert_no_write","final-invalid-parameter"],["shot","172-final-invalid-parameter"]]

@@ -1,0 +1,75 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 124
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Com Setings Debug Programming Upgrade
+Com Hevittyss ¥
+aoa 115200 save Load Ontine Recovery, Offset
+Dpaity ME 了 ‘Address Memory Value Area RAW
+timeout 100 0 Firmare Main Version NO. 2000 INFO. RO
+1 Firmware Secondary Version NO. 2005 INFO. Default
+Close
+2 Firmware Release Date(Vear) 2026 。 INFO 。 Ro
+3 Firmware Release Date(Month) 12 INFO. RO
+Servo List
+10 4 EPROM RW
+Search
+11 Baud Rate 2 EPROM RW
+12 Return Delay Time 500 EPROM RW
+D Model 1 Min Position Limit 0 EPROM RW
+14 Max Position Limit 0 EPROM RW
+1 srs321
+3 15 Position Offset Value 0 EPROM RW
+2
+STss040 16 WorkMode 0 EPROM RW
+3(FT22
+3 33(FT22) 17 Position P Gain 32 EPROM RW
+| 1 poskonpcan 0 emROM RW
+9 scs21
+Sats 19 Position Gain 0 EPROM RW
+20 Velocity P Gain 32 EPROM RW
+21 Velocity | Gain 0 EPROM RW
+128 Goal Position 0 SRAM — RW
+129 Torque Enable 0 SRAM — RW
+— 130 Goal Acceleration 0 SRAM RW
+131 Goal Velocity 0 SRAM RW
+English v
+132 MaxTorque Limit 1000 SRAM RW
+
+ 
+
+ 
+
+Normal (0x00)
+
+Filter
+
+Read parameters
+Edit defaults
+Back up in device
+
+Save
+
+ 
+
+Settings Select ID:4 Offline
+
+‘TX 31496 B / RX 95555 B - 46793 ps

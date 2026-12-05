@@ -1,0 +1,87 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 151
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ae fate He
+端口 号 jdewtbys4 v
+
+wee 115200 SRE msm HRA
+
+warty = NONE 下 ok era 值 ce Re
+
+100 0 固件 主 版 本 号 3 EPROM Rit
+
+1 mR = «0 EPROM.
+
+a 3 femEHRS «= 9 CEPROM aR
+
+4 == «3 EPROM: BRA
+
+5 ID 1 EPROM 读 写
+
+=a 6 波 特 率 4 EPROM i=
+
+7 预 留 地 址 0 EPROM 读 写
+
+we 8 (ERAN 1 EPROM GRE
+
+a er EPROM 读 写
+
+[ssss] ee a 0。 EpROM 读 写
+
+2 STS3040 13 。。 最 高 浊 度 上 限 。 67 = EPROM RE
+
+Seize 14 RAGE 80 EPROM RE
+
+4 SMZSBLMD. 15 HEAR = 40 EPROM. GR
+
+8 Scs2ts 16 RAHBE 1000 EPROM aR
+
+18 相位 0 EPROM j<&
+
+19 oma 37 EPROM aR
+
+20 。 ED 报警 条 件 37 EPROM aR
+
+21 Pe 32 EPROM RS
+
+22 aos 32. EPROM GR
+
+a 23 1 积分 系数 0 EPROM 恋 写
+
+id = 24 NE 动 力 0 EPROM. aR
+
+ 
+
+ 
+
+通信 正常 (0x00)
+
+编辑 默认 参数
+设备 内 备份
+
+ 
+
+设置 ”记录 已 停 上 ， 可 导出 CSV 离线
+
+ 
+
+‘TX 23832 B /RX 66549 B - 43104 ys

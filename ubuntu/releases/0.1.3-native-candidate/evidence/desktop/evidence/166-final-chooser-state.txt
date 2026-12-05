@@ -1,0 +1,96 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 140
+    
+   
+ 
+  
+
+Activities FD Ubuntu Dec5 05:37
+
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+ 
+  
+ 
+   
+  
+
+oe at ve HB
+/dev/ttyS4 v
+
+    
+
+#08
+
+保存 参数 RASH
+
+   
+ 
+     
+      
+    
+       
+
+ee 5200 ¥
+
+fuer NONE 了 set RE 值 ae
+
+ 
+
+00 yo EPROM
+
+ 
+ 
+
+原版 布局 参数 .xdat Home 51bytes unknown 04:51
+Gt Home 中 文 参数 .xdat Home Stbytes unknown 04:14
+
+       
+  
+ 
+
+ 
+  
+
+iD ms © Desktop
+
+ 
+
+     
+       
+  
+         
+ 
+   
+   
+   
+
+Documents.
+
+ 
+
+ 
+
+1 STS3215
+
+ 
+
+2 sTs3040 & Downloads
+
+ 
+ 
+
+3 3.3(FT22)
+J. Music
+
+4 SM29BLMD.
+
+ 
+
+eae @ Pictures
+
+Open files read-only
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 103688 B .42844 hs
+总 线 已 经 存在 此 ID。 请 选择 其 他 ID。
+* 错误 详情

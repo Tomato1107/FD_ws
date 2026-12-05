@@ -1,0 +1,426 @@
+ACTION ["key", "Return"]
+ACTION ["sleep", 2]
+ACTION ["shot", "14-chinese-file-saved"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 128
+Port
+
+下
+
+/dewttys4
+
+/devttyS4
+
+Refresh
+
+Baud
+
+115200
+
+Y
+
+115200
+
+None
+
+Y
+
+Timeout ms
+
+100
+
+ScServo
+
+Y
+
+Close
+
+English
+
+v
+
+Devices
+
+debug (FSSAEEE) Frmware
+
+ID
+
+1
+
+-
+
+9
+
+Load online
+
+Restore
+
+Calibrate center
+
+Search devices
+
+as ET
+
+stop
+
+Backup in device
+
+Edit default parameters Filter MaxTemperature
+
+Device status Normal (0x00)
+
+‘Address Name
+
+Value
+
+Default
+
+width
+
+» (issas]]
+
+Region
+
+Access Range
+
+v
+
+2 sTs3040
+
+B
+
+Max Temperature limit 65
+
+80
+
+1
+
+EPROM rw
+
+0
+
+100
+
+4 SM29BLMD
+
+9 SCS215
+
+ID 1.STS3215
+
+Firmware 3.0
+
+Model 9.3
+
+Byte order 0
+
+Checked devices receive sync
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+Saved: /home/Fdtest/escaewxdat Offline
+
+‘TX 16138 B /RX 46033 B - 43053 ps
+ACTION ["click", 510, 149]
+ACTION ["sleep", 1]
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/中文参数.xdat"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 1]
+ACTION ["shot", "15-import-confirmation"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 129
+Port
+
+下
+
+/dewtbys4
+
+/dewttys4
+
+Refresh
+
+Baud
+
+115200 v
+
+115200
+
+None
+
+Y
+
+Timeout ms
+
+100 scServo
+
+Y
+
+Close
+
+English
+
+v
+
+Devices
+
+debug (FSSAEEER) Frmware
+
+ID
+
+1
+
+9
+
+Read parameters
+
+Save parameters
+
+Load parameters
+
+Load online
+
+Restore
+
+Calibrate center
+
+Search devices
+
+Stop
+
+Back up in device
+
+Edit default parameters Filter Max Temperature
+
+Device status Normal (0x00)
+
+‘Address Name
+
+Value
+
+Default
+
+Width
+
+Access
+
+Essa]
+
+Region
+
+Range
+
+v
+
+2 sTs3040
+
+B
+
+Max Temperature limit: 65
+
+80
+
+1
+
+EPROM
+
+rw
+
+0
+
+100
+
+4 SM29BLMD
+
+9 SCS215
+
+ID 1.STS3215
+
+Firmware 3.0
+
+Confirm device operation
+
+Model 9.3
+
+homeyfdtest/ 中 文 参数 xdat
+
+Byte order 0
+
+Apply parameters to device - 2 segments
+
+Checked devices receive sync
+
+Cancel
+
+Apply
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+Saved:/home/fdtest/ 中 文 参数 xdat OFffline
+
+‘TX 16138 B /RX 46033 B - 43053 ps
+ACTION ["mark", "cancel-import"]
+ACTION ["key", "Escape"]
+ACTION ["assert_no_write", "cancel-import"]
+PASS no write cancel-import
+ACTION ["click", 510, 149]
+ACTION ["sleep", 1]
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/中文参数.xdat"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 1]
+ACTION ["shot", "16-import-confirmation-again"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 129
+Port
+
+下
+
+/dewtbys4
+
+/dewttys4
+
+Refresh
+
+Baud
+
+115200 v
+
+115200
+
+None
+
+Y
+
+Timeout ms
+
+100 scServo
+
+Y
+
+Close
+
+English
+
+v
+
+Devices
+
+debug (FSSAEEER) Frmware
+
+ID
+
+1
+
+9
+
+Read parameters
+
+Save parameters
+
+Load parameters
+
+Load online
+
+Restore
+
+Calibrate center
+
+Search devices
+
+Stop
+
+Back up in device
+
+Edit default parameters Filter Max Temperature
+
+Device status Normal (0x00)
+
+‘Address Name
+
+Value
+
+Default
+
+Width
+
+Access
+
+Essa]
+
+Region
+
+Range
+
+v
+
+2 sTs3040
+
+B
+
+Max Temperature limit: 65
+
+80
+
+1
+
+EPROM
+
+rw
+
+0
+
+100
+
+4 SM29BLMD
+
+9 SCS215
+
+ID 1.STS3215
+
+Firmware 3.0
+
+Confirm device operation
+
+Model 9.3
+
+homeyfdtest/ 中 文 参数 xdat
+
+Byte order 0
+
+Apply parameters to device - 2 segments
+
+Checked devices receive sync
+
+Cancel
+
+Apply
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+Saved:/home/fdtest/ 中 文 参数 xdat OFffline
+
+‘TX 16138 B /RX 46033 B - 43053 ps

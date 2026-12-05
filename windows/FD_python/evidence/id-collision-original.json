@@ -1,0 +1,21 @@
+{
+  "original_sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "original_function": "0x4054C0",
+  "engine": "Unicorn x86-32",
+  "original_cases": 535,
+  "protocols": [
+    "ScServo",
+    "Pwm",
+    "Modbus"
+  ],
+  "comparisons": 1605,
+  "matched": 1605,
+  "code_substitutions": [],
+  "modelled_inputs": [
+    "Synthetic discovered rows",
+    "Selected row index",
+    "Destination ID low byte"
+  ],
+  "python_source_sha256": "6c9701c1555fa6e93cf2bc6fe4e6b240dc5184b5a9b9d028dd93961c4563400e",
+  "limitations": "Only the complete cached-list helper executes. Parent write entry gates were traced statically and tested separately. No original GUI process, UART, hardware or vendor network executes. Unlisted devices remain unknown."
+}

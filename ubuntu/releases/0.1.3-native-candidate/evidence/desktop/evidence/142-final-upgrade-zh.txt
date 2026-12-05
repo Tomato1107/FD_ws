@@ -1,0 +1,64 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+ 
+
+ 
+
+ 
+
+oe
+
+通信 测试
+
+D RR FRR ATs SHES bins
+‘TX 1158 B/ RX 3034 B - Sem O-
+
+清除
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID we
+2 STS3040
+3 3.3(FT22)
+4 SM29BLMD
+9 scs21s
+语言
+简体 中 文 全
+
+固件 升级
+
+ 
+
+@-of
+
+ 
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+
+ 
+
+设置 ”运动 指令 已 发 送 离线
+
+TX1158B/RX 3034B.45478 hs

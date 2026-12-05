@@ -1,0 +1,8 @@
+{
+  "date": "2026-11-15",
+  "command": "cargo test --manifest-path FD_rust/evidence/native-plot-check/Cargo.toml --offline",
+  "tests_passed": 4,
+  "tests_failed": 0,
+  "scope": "actual GDI offscreen rendering, geometry, color, gaps, clipping, guide lines, caller DC restoration, HALFTONE",
+  "not_tested": ["desktop screenshot comparison", "hardware", "whole-app equivalence"]
+}

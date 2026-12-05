@@ -1,0 +1,69 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+og — /devittyss ¥
+波 特 率 115200
+wan «= «NONE oy
+fay 100
+
+关闭
+
+ 
+
+ 
+
+ID 型 号
+
+1 STS3215
+
+2 STS3040
+
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+保存 参数 RASH
+
+在 线 载 入
+
+恢复 参数
+
+中 位 校准
+
+ 
+
+tht ER 值 ee RS
+
+ 
+
+ 
+
+ 
+
+设置 ”语言 已 切换 ， 请 重新 选择 设备 离线
+
+TX 30774B/RX 92407B. 43523 hs
+
+ 
+
+通信 超时
+
+56
+
+谈 取 参数
+编辑 默认 参数
+
+设备 内 备份

@@ -1,0 +1,1 @@
+[["click",450,90],["sleep",0.8],["assert_dialog","载入参数"],["shot","164-final-parented-load-dialog",true],["click",440,295],["key","Escape"],["sleep",0.5],["assert_no_write","final-id-collision-013"],["shot","165-final-load-cancelled"]]

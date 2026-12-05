@@ -1,0 +1,209 @@
+warning: methods `model_for_endian` and `debug_profile` are never used
+   --> src\catalog.rs:298:12
+    |
+ 96 | impl Catalog {
+    | ------------ methods in this implementation
+...
+298 |     pub fn model_for_endian(&self, major: u16, minor: u16, endian: u8) -> Option<&Model> {
+    |            ^^^^^^^^^^^^^^^^
+...
+305 |     pub fn debug_profile(&self, major: u16, minor: u16) -> Option<&DebugProfile> {
+    |            ^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `probe` is never used
+  --> src\communication.rs:90:8
+   |
+90 | pub fn probe(bus: &mut Bus, device: &Device, stats: &mut Stats) -> Result<(), String> {
+   |        ^^^^^
+
+warning: function `identify_auto` is never used
+   --> src\device.rs:121:8
+    |
+121 | pub fn identify_auto(bus: &mut Bus, id: u8, english: bool) -> Result<(Protocol, Device), String> {
+    |        ^^^^^^^^^^^^^
+
+warning: function `write_value` is never used
+   --> src\parameters.rs:634:8
+    |
+634 | pub fn write_value(bus: &mut Bus, device: &Device, address: u16, value: i32) -> Result<(), String> {
+    |        ^^^^^^^^^^^
+
+warning: variants `ResponseLevel` and `Language` are never constructed
+  --> src\worker.rs:71:5
+   |
+44 | pub enum Command {
+   |          ------- variants in this enum
+...
+71 |     ResponseLevel(bool),
+   |     ^^^^^^^^^^^^^
+72 |     SequenceUpdate(Motion, WriteMode, Vec<u8>),
+73 |     Language(bool),
+   |     ^^^^^^^^
+
+warning: fields `1` and `2` are never read
+  --> src\worker.rs:79:36
+   |
+79 |     CommunicationStats(Vec<Stats>, u64, u64),
+   |     ------------------             ^^^  ^^^
+   |     |
+   |     fields in this variant
+   |
+help: consider changing the fields to be of unit type to suppress this warning while preserving the field numbering, or remove the fields
+   |
+79 -     CommunicationStats(Vec<Stats>, u64, u64),
+79 +     CommunicationStats(Vec<Stats>, (), ()),
+   |
+
+warning: field `1` is never read
+  --> src\worker.rs:84:19
+   |
+84 |     IdChanged(u8, u8),
+   |     ---------     ^^
+   |     |
+   |     field in this variant
+   |
+help: consider changing the field to be of unit type to suppress this warning while preserving the field numbering, or remove the field
+   |
+84 -     IdChanged(u8, u8),
+84 +     IdChanged(u8, ()),
+   |
+
+warning: fields `1`, `2`, and `3` are never read
+  --> src\worker.rs:87:24
+   |
+87 |     Feedback(Feedback, u128, u64, u64),
+   |     --------           ^^^^  ^^^  ^^^
+   |     |
+   |     fields in this variant
+   |
+help: consider changing the fields to be of unit type to suppress this warning while preserving the field numbering, or remove the fields
+   |
+87 -     Feedback(Feedback, u128, u64, u64),
+87 +     Feedback(Feedback, (), (), ()),
+   |
+
+warning: `fd-rust` (bin "FD_rust" test) generated 8 warnings
+    Finished `release` profile [optimized] target(s) in 0.05s
+     Running unittests src\main.rs (FD_rust\target\release\build\fd-rust/dc597a64dfa18cbe\out\FD_rust-dc597a64dfa18cbe.exe)
+
+running 115 tests
+test communication::tests::original_rate_truncation_and_cumulative_failure_count ... ok
+test catalog::tests::bad_configuration_never_becomes_a_partial_catalog ... ok
+test communication::tests::zero_timer_resolution_does_not_panic_or_make_infinite_rate ... ok
+test action_messages::tests::only_original_parameter_actions_route_to_action_completion ... ok
+test config_store::tests::names_match_six_original_files ... ok
+test device::tests::feedback_offsets_signs_and_voltage_units ... ok
+test device::tests::original_goal_speed_and_csv_do_not_use_display_voltage ... ok
+test file_dialog::tests::original_parameter_filters_keep_fixed_xdat_default ... ok
+test config_store::tests::empty_response_does_not_retry_and_all_failures_are_error ... ok
+test firmware::tests::cancellation_after_ack_stops_next_block_and_restores_settings ... ok
+test file_dialog::tests::original_firmware_filters_keep_order_and_fixed_bin_default ... ok
+test firmware::tests::invalid_images_and_precancel_do_not_touch_device ... ok
+test firmware::tests::missing_open_ready_stops_before_firmware_write ... ok
+test firmware::tests::crc_and_frames_match_independent_vectors ... ok
+test file_dialog::tests::cancellation_is_distinct_from_com_failure ... ok
+test firmware::tests::open_toggles_lines_waits_for_c_and_uses_open_handshake ... ok
+test firmware::tests::nak_reuses_payload_increments_sequence_and_restores_settings ... ok
+test firmware::tests::retry_limit_timeout_and_bad_response_restore_settings ... ok
+test catalog::tests::byte_order_disambiguates_overlapping_firmware ... ok
+test action_messages::tests::import_mismatch_strips_only_typed_prefix_and_preserves_detail ... ok
+test firmware::tests::pwm_skips_string_handshake_and_keeps_baud ... ok
+test firmware::tests::restore_failure_is_reported_after_success ... ok
+test action_messages::tests::upgrade_failure_uses_original_message_with_detail_and_success_is_silent ... ok
+test formats::tests::dat_retains_raw_bytes_and_requires_external_address ... ok
+test formats::tests::hex_rejects_corruption_and_original_unsafe_cases ... ok
+test formats::tests::hex_is_sorted_rebased_and_ff_padded ... ok
+test formats::tests::mdat_is_little_endian_even_for_big_endian_devices ... ok
+test formats::tests::online_invalid_content_cannot_become_a_file ... ok
+test formats::tests::firmware_extensions_preserve_bytes_and_select_the_transfer_mode ... ok
+test formats::tests::rejects_parameter_overflow_and_trailing_data ... ok
+test firmware::tests::sequence_wraps_at_256 ... ok
+test formats::tests::xdat_matches_original_save_layout ... ok
+test device::tests::all_identity_formats_and_catalog_resolution ... ok
+test action_messages::tests::duplicate_id_uses_its_distinct_title_without_exposing_marker ... ok
+test formats::tests::online_object_and_nested_json_have_identical_content ... ok
+test catalog::tests::signed_values_and_original_display_conversion ... ok
+test firmware::tests::online_names_and_size_limits ... ok
+test native::tests::original_fault_labels_and_order ... ok
+test native_plot::tests::clipping_retains_crossing_segment_and_rejects_missing_data ... ok
+test catalog::tests::all_six_original_tables_are_complete ... ok
+test action_messages::tests::range_messages_match_evidence_and_accept_boundaries_and_unset_limits ... ok
+test native::tests::action_queue_state_survives_device_clear_and_export_is_silent ... ok
+test native_plot::tests::original_coordinates_font_and_history_window ... ok
+test device::tests::original_motion_packing_and_mode_rules ... ok
+test native_progress::tests::percentage_is_truncated_and_range_is_checked ... ok
+test file_dialog::tests::incompatible_apartment_returns_error_without_uninitializing_caller ... ok
+test parameters::tests::actual_baud_tables_and_little_endian_modbus ... ok
+test parameters::tests::collision_low_byte_comparison_does_not_replace_write_validation ... ok
+test protocol::io_tests::firmware_adapter_emits_original_boot_frames_and_extracts_pwm_byte ... ok
+test protocol::io_tests::fragmented_reads_and_writes_preserve_status_and_counters ... ok
+test parameters::tests::import_preserves_device_id_and_modbus_factory_unlock ... ok
+test parameters::tests::invalid_last_segment_cannot_produce_a_write_plan ... ok
+test protocol::io_tests::modbus_streaming_exception_broadcast_and_echo ... ok
+test parameters::tests::poll_all_failures_do_not_invent_first_read_values ... ok
+test protocol::io_tests::port_unique_usb_preference_and_hotplug_fallback ... ok
+test protocol::io_tests::timeouts_and_bad_arguments_do_not_hang_or_write ... ok
+test parameters::tests::default_only_gate_differs_between_sc_pwm_and_modbus ... ok
+test parameters::tests::default_switch_does_not_bypass_read_only_or_range_checks ... ok
+test protocol::io_tests::write_ack_broadcast_and_response_disabled_behavior ... ok
+test parameters::tests::single_writes_enforce_permissions_limits_and_new_id_for_relock ... ok
+test protocol::tests::modbus_checks_echo_count_crc_function_and_exceptions ... ok
+test parameters::tests::collision_uses_cached_ids_excluding_only_the_selected_row ... ok
+test protocol::tests::original_modbus_golden_frames ... ok
+test parameters::tests::plans_all_protocols_without_hardware ... ok
+test parameters::tests::collision_uses_modbus_address_ten_and_sc_pwm_configured_id_address ... ok
+test protocol::tests::original_scservo_golden_frames ... ok
+test parameters::tests::poll_uses_original_order_and_continues_failed_regions_for_all_protocols ... ok
+test parameters::tests::collision_does_not_filter_cached_devices_by_protocol_or_identity ... ok
+test worker::tests::cancellation_disables_every_background_source_and_rejects_pending_write ... ok
+test parameters::tests::parameter_mismatch_marker_only_classifies_complete_sc_modbus_identities ... ok
+test worker::tests::cancelled_page_updates_destination_without_hardware_then_resumes_correct_page ... ok
+test worker::tests::cancelled_page_change_cannot_restore_pwm_torque_or_restart_polling ... ok
+test action_messages::tests::every_action_result_matches_original_bilingual_evidence ... ok
+test config_store::tests::matching_date_accepts_metadata_without_file_and_needs_one_get ... ok
+test protocol::tests::scservo_rejects_invalid_packets_and_preserves_status ... ok
+test config_store::tests::invalid_payload_and_path_cannot_replace_existing_cache_or_date ... ok
+test worker::tests::failed_selection_clears_previous_device_before_protocol_change ... ok
+test worker::tests::persistent_shutdown_discards_queued_move_and_page_without_cancel ... ok
+test worker::tests::partial_parameter_poll_keeps_old_values_and_sc_default_only_waits ... ok
+test worker::tests::pwm_toggle_failure_does_not_start_parameter_polling ... ok
+test worker::tests::online_firmware_failure_messages_match_original_and_never_emit_image ... ok
+test worker::tests::parameter_timeout_retains_device_and100ms_timer_and_recovers_status ... ok
+test worker::tests::pwm_page_entry_and_exit_write_configured_torque_address_once ... ok
+test worker::tests::online_firmware_success_has_original_message_and_four_line_image_description ... ok
+test worker::tests::parameter_status_uses_packet_flags_except_modbus_named_register ... ok
+test worker::tests::partial_modbus_status_uses_cached_register_and_context_reset_discards_values ... ok
+test worker::tests::scan_mailbox_api_keeps_latest_and_ignores_shutdown_requests ... ok
+test worker::tests::non_pwm_and_absent_torque_register_do_not_write_on_page_changes ... ok
+test worker::tests::scan_has_no_implicit_selection_and_clears_stale_mailbox ... ok
+test worker::tests::sync_targets_must_be_present_and_compatible ... ok
+test worker::tests::shutdown_flag_finishes_without_queue_space_or_shutdown_command ... ok
+test worker::tests::completion_wakeup_follows_done_and_shutdown_and_can_detach ... ok
+test worker::tests::scan_cancel_shutdown_restore_selection_without_poll_or_more_probes ... ok
+test native_plot::tests::output_records_only_the_completed_frame_without_an_intermediate_clear ... ok
+test worker::tests::scan_cached_latest_selection_continues_and_consumes_final_boundary ... ok
+test config_store::tests::null_retains_cache_and_retries_missing_file ... ok
+test recording::tests::append_resume_and_gbk_header ... ok
+test config_store::tests::requests_twice_uses_returned_name_preserves_date_text_and_partial_success ... ok
+test worker::tests::online_firmware_text_preserves_version_identity_and_metadata ... ok
+test worker::tests::shutdown_signals_completion_and_disconnected_sender_also_finishes ... ok
+test worker::tests::normal_select_retains_original_bilingual_status ... ok
+test protocol::io_tests::port_registry_order_labels_and_error_boundaries ... ok
+test config_store::tests::failed_date_write_does_not_fail_stored_catalog ... ok
+test file_dialog::tests::real_com_dialogs_accept_original_settings_without_showing ... ok
+test native_plot::tests::memory_dc_uses_original_grid_colors_and_handles_gaps ... ok
+test native_progress::tests::actual_gdi_colors_text_split_border_and_state ... ok
+test native_plot::tests::output_dc_restored_after_original_halftone_pipeline ... ok
+test native::tests::unchanged_timer_state_does_not_rewrite_controls_but_changes_still_apply ... ok
+test native::tests::last_scan_click_is_not_lost_before_done ... ok
+test native::tests::timer_matrix_preserves_controls_and_paints_on_all_pages_and_active_states ... ok
+test native::tests::event_updates_preserve_feedback_history_and_required_discrete_changes ... ok
+test parameters::tests::collision_matches_original_machine_code_cases ... ok
+test native::tests::repeated_parameter_and_progress_events_skip_writes_but_real_changes_apply ... ok
+test native::tests::both_language_dialogs_create_all_controls_and_accept_native_notifications ... ok
+test native::tests::search_list_and_status_match_original ... ok
+
+test result: ok. 115 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 1.36s
+

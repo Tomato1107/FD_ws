@@ -1,0 +1,108 @@
+ACTION ["click", 514, 452]
+ACTION ["sleep", 3]
+ACTION ["shot", "28-firmware-transfer-result"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 128
+Port
+
+下
+
+/dewttys4
+
+/dewttys4
+
+Refresh
+
+Baud
+
+115200 ¥
+
+115200
+
+None
+
+Y
+
+Timeout ms
+
+100
+
+ScServo
+
+Y
+
+Close
+
+English
+
+v
+
+Devices
+
+Debug
+
+Parameters Enviar)
+
+ID
+
+1
+
+-
+
+9
+
+HEX mode Bus
+
+v
+
+Open Firmware
+
+Check online
+
+Upgrade Firmware
+
+Cancel transfer
+
+Search devices
+
+Stop
+
+1 STS3215
+
+2 sTs3040
+
+Communication test
+
+Clear statistics Max latest duration 0 yss-TX 0B - RX OB - Failures O
+
+4 SM29BLMD
+
+‘Communication test stopped
+
+9 SCS215
+
+ID
+
+ok
+
+Fall
+
+bs
+
+‘Mean ps kbit/s
+
+Checked devices receive sync
+
+Verify the device model and firmware before upgrading. After transfer, search again and verify the version and motion.
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+‘Transfer complete; search and verify version Offline | TXOB/RXOB-Oys

@@ -1,0 +1,30 @@
+{
+  "probe": "probe.exe",
+  "resources": [
+    {
+      "type": 3,
+      "id": 1,
+      "language": 1033,
+      "size": 3240,
+      "sha256": "e1ca7910e7e2c3c0930307a0b6f6cd6c2f108ca7bee820149c5c772494b81e78"
+    },
+    {
+      "type": 14,
+      "id": 187,
+      "language": 1033,
+      "size": 20,
+      "sha256": "f01c223e6cf0e0f5c1d990ad720488af398180adb1b92e61c2144cf11d3130f8"
+    },
+    {
+      "type": 24,
+      "id": 1,
+      "language": 1033,
+      "size": 620,
+      "sha256": "d9e9362080b827810db09aa7091f2a82a4b0b874018a131707f572454649484e"
+    }
+  ],
+  "manifest_byte_equal": true,
+  "icon_payload_byte_equal": true,
+  "dialog_resources_embedded": false,
+  "program_executed": false
+}

@@ -1,0 +1,63 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+ 
+
+ 
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+ID OK Fail 上 由 Mean ps bits.
+‘TX 159982 B /RX 601722 B - Failures O
+
+Test
+
+Clear
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Com Settings:
+cm es
+sour 115200
+bpa NONE
+TimeOut 100
+Servo List.
+Search
+ID Model
+Language
+English 下
+
+ 
+
+Firmware update
+
+ 
+
+@-of
+
+ 
+
+Online
+
+Open
+
+Upgrade
+
+ 
+
+Settings Disconnected Offline
+
+‘TX 159982 B / RX 601722 B - 44987 pss

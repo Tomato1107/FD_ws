@@ -1,0 +1,167 @@
+ACTION ["click", 105, 407]
+ACTION ["click", 321, 36]
+ACTION ["sleep", 0.5]
+ACTION ["field", 885, 700, "1"]
+ACTION ["click", 1104, 744]
+ACTION ["shot", "74-native-csv-clear-confirm"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 127
+Detected 38 diacritics
+VY ti)
+v #7)
+V BER)
+电流 ( 青 )
+温度
+电压 ( 紫 )
+水 平 位 移
+水 平 缩放
+
+ion el
+
+  
+
+0
+
+ 
+
+ 
+
+0
+
+123
+
+120V
+
+电压 :
+
+-25
+
+电流 :
+
+2456
+
+位 置 :
+
+36°C
+
+saa:
+
+2456
+
+目标 :
+
+移动
+
+通信 正常 (0x00)
+
+状态 :
+
+导出
+
+1
+
+bial)
+
+清空
+
+0
+
+文件 行 数 。 /homefdtest
+
+ 
+
+ 
+
+ 
+
+ 
+
+Vhomeyfdtest/FD_datacsv
+取消 。 确认 执行
+
+这 会 清空 文件 ，
+
+ 
+
+ 
+
+---H--H--r--H--r--r--H--r--r--r-
+
+“Peet btas
+
+ 
+
+同步 写
+
+2047 异步 执行
+
+目标
+
+加 速度
+
+ 
+
+ 
+
+自动 调试
+
+EH) 2500
+
+0
+
+20
+
+1023 步 数 延 时
+
+结束
+
+ 
+
+ 
+
+/devttys4 了
+
+115200 了
+关闭
+搜索
+
+NONE
+100
+
+ 
+
+通信 设置
+Oe
+波 特 率
+校 验 位
+超时
+
+ 
+
+ 
+
+ID 型 号
+
+2 STS3040
+
+3 33(FT22)
+
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+1 离线 | TX 10222 B/RX 38601B .46095 hs
+
+设置 ”选中 D:

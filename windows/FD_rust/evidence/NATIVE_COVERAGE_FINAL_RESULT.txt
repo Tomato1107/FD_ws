@@ -1,0 +1,18 @@
+Final read-only coverage review completed, 2026-11-15.
+
+Updated docs/NATIVE_UI_COVERAGE.md: all 109 controls per language (218 resource entries), all 49 MFC map entries, key keyboard paths, popup/file/dialog behavior, packet status and Page semantics. Preserved previous audit as evidence/native-ui-audit-before.md. Source was NOT changed by this review.
+
+Current evidence: 69 tests passed, zero failures. Actual Win32 hidden controls instantiated for both languages (109 each); recorded client 915x688, window 931x727, Tahoma height -13. Tests include defaults, enabled states, tab notifications, EN_CHANGE reentry, checkbox notification, busy-slider latest-value coalescing and clear_device cleanup, and close waiting for worker. Native and original process launches are recorded, not new UI screenshot acceptance. New UI screenshot remains absent; hardware remains unverified. Desktop blocker remains os error 5.
+
+Current executable SHA256: c80aa27bd412808f15360354481a27ce36207a903f38353efc3b35a7f0339432
+Current native.rs SHA256: 52e4beb50bd6dc06a55c08ae1d7a803af7442a21ddc135ec8839f22aa6c2b2d8
+Current worker.rs SHA256: 68f42d671dbc678d907011a33559b79a5b7648af07f2c83ccc49601bf68e8b38
+Launch-record digest matches current executable.
+
+Early review findings addressed by parent and checked: cancel -> Page updates destination without restoring torque or restarting background work; Write and OnlineFirmware success popups added. Regression test operates Session/Page directly, not a complete UI Select sequence. Slider latest-value loss is also fixed: pending_motion coalesces the latest position, is sent after Done, and is cleared on page/device changes. Win32 notification tests validate 123 -> 456 keeps only 456 and clear_device clears it; they do not observe Done -> serial transmission.
+
+No missing ParameterStatus binding found: SC/PWM uses packet last_status; Modbus uses named Hardware Error Status/伺服状态 register low byte. Native consumes this event into 1031. Page entry/exit PWM torque semantics and cancellation have focused tests.
+
+Remaining concrete differences: list rebuilding does not explicitly restore selected-row highlight; rfd filter/default-extension semantics, custom success/error wording/icons, parameter failure backoff and retained values, own cache/language storage, thread scheduling, progress generic custom-text API not implemented (business use unproved). Default HEX now hidden until B/R/M; parameter export filename now blank; these old issues must NOT be repeated.
+
+Verification performed for document: 109 control rows, 49 mapping rows, no known stale defect strings, current source hashes present, launch and executable hashes equal. The generator evidence/finalize_ui_coverage.py contains manual snapshot notes; it must be reviewed again after source changes. Do NOT run historical evidence/build_ui_coverage.py over the final document.

@@ -1,0 +1,82 @@
+ACTION ["click", 446, 36]
+ACTION ["shot", "195-final-disconnected-programming"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 129
+‘Com Settings
+Com
+BaudR
+DPaity
+
+TimeOut.
+
+dewtbs4 了
+115200 了
+
+NONE
+
+Open
+
+Save Load
+
+Upgrade
+
+Online
+
+Recovery
+
+Offset
+
+ 
+
+‘Address Memory Value Area
+
+ 
+
+Servo List
+
+Search
+
+ 
+
+ID Model
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language
+
+English
+
+ 
+
+ 
+
+ 
+
+RW
+
+ 
+
+ 
+
+Settings Disconnected Offline
+
+‘TX 159982 B / RX 601722 B - 44987 pss
+
+Timeout
+
+Filter
+
+Read parameters
+Edit defaults
+
+Back up in device
+
+Save
+ACTION ["key", "alt+F4"]
+ACTION ["sleep", 1]

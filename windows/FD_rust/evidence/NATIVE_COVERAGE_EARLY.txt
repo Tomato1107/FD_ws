@@ -1,0 +1,10 @@
+Native coverage in progress; high-confidence gaps in current native.rs:
+1) Original CBN_DROPDOWN1174 ->0x405d00 enumerates ports every opening; Native only init enumeration.
+2) Original parameter list0x409ab0 has5 columns: Address/Memory/Value/Area/RW widths60,160,80,80,80 (strings174..178). Native has6 widths45,150,65,45,70,60; extraSize and different headings.
+3) Original debug init0x404f80 sets1261 range8..64 pos8;1262 range0..2000 pos0. Native sets both0..100 pos0. native_plot expects original scale8 default.
+4) Original 1105 slider handler0x403a70 emits motion on every scroll event; Native only TB_ENDTRACK.
+5) Native has no UpdateCatalog call/startup config update, no system language fallback when own config absent.
+6) Native success Done only displays nonempty status on firmware page; original restore/calibrate/backup/import/save have result popups; native silently succeeds on parameter page.
+7) Native parameter Save caption1278 does not switch Save/Write by region; original0x40b7c0 does.
+8) Original progress custom painter0x411810 draws percentage text; native ordinary progress bar has no text overlay.
+Screenshots copied byte-exact with Node fs to evidence/ui-reference. Full checklist writing now.

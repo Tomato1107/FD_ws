@@ -1,0 +1,24 @@
+ACTION ["click", 450, 94]
+ACTION ["sleep", 1]
+ACTION ["shot", "94-actual-load-dialog", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 156
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+5 MOH WH | 1X 3048 /RX 6138-44176 ps

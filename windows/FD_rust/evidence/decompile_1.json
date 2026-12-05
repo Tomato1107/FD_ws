@@ -1,0 +1,140 @@
+{
+  "meta": {
+    "provenance": {
+      "untrusted_content": true,
+      "source": "analysis_target"
+    }
+  },
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"evidence_id\":\"ev_15065320cb98297c72599cf3c54ab18ac1ba051f773b3990c0be901380296ba6\",\"subject\":{\"name\":\"FD.exe\",\"digest\":{\"sha256\":\"8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a\"},\"local_path\":\"F:\\\\HT_workspace\\\\ida_ws\\\\FD1985-250729\\\\FD.exe\",\"format\":\"pe\",\"architecture\":\"x86\"},\"provider\":{\"id\":\"rea-workflow\",\"name\":\"REA composed investigation workflow\",\"version\":\"1\"},\"analysis_profile\":{\"provider\":{\"id\":\"rea-workflow\",\"name\":\"REA composed investigation workflow\",\"version\":\"1\"},\"parameters\":{\"upstream_analysis_profile\":{\"provider\":{\"id\":\"ida\",\"name\":\"IDA MCP adapter\",\"version\":\"1\"},\"parameters\":{\"version_scope\":\"rea-ida-adapter\",\"engine_version\":null,\"upstream_distribution_version\":null,\"mode\":\"headless\",\"compatibility_profile\":\"database-supervisor\",\"database_revision\":null,\"cache_policy\":\"live\",\"registration_digest\":\"4183ec96f1f1f1c57a1713ed2e97aebb8a31abeeef067957ae35af6804ac1f90\"},\"digest\":\"7537dbd446151f12037967004258bb3f855c2c67631875bd6a1a7cd5fd182f92\"},\"source_limitations\":\"provider-operation-caveats-v1\",\"workflow_revision\":1},\"digest\":\"f0ba2ad81f2cb94704b8faddbe5cbd7beffb99b43d6bbaf1ce8a6cbcb71215f0\"},\"predicate_type\":\"rea.analysis\",\"operation\":\"decompile_all\",\"parameters\":{\"output_directory\":\"F:\\\\HT_workspace\\\\ida_ws\\\\FD_rust\\\\evidence\\\\application-code\",\"layout\":\"address\",\"resume\":false,\"address_start\":\"0x401000\",\"address_end\":\"0x418000\",\"limit\":160},\"raw_result\":null,\"normalized_result\":{\"output_directory\":\"F:\\\\HT_workspace\\\\ida_ws\\\\FD_rust\\\\evidence\\\\application-code\",\"index_path\":\"F:\\\\HT_workspace\\\\ida_ws\\\\FD_rust\\\\evidence\\\\application-code\\\\decompile-index.json\",\"layout\":\"address\",\"layout_status\":\"address\",\"counts\":{\"selected\":376,\"excluded\":2025,\"requested\":160,\"written\":158,\"failed\":2,\"external\":0,\"skipped\":0,\"remaining\":216},\"failures\":[{\"address\":\"0x4011e0\",\"code\":\"unreadable_output\",\"message\":\"Analysis returned an unreadable result. Run `rea doctor` and review the reported details; repeating the unchanged request is not expected to succeed.\",\"name\":\"sub_4011E0\"},{\"address\":\"0x408010\",\"code\":\"unreadable_output\",\"message\":\"Analysis returned an unreadable result. Run `rea doctor` and review the reported details; repeating the unchanged request is not expected to succeed.\",\"name\":\"sub_408010\"}],\"failures_omitted\":0,\"provider\":{\"id\":\"ida\",\"name\":\"IDA MCP adapter\",\"version\":\"1\"},\"analysis_profile_digest\":\"7537dbd446151f12037967004258bb3f855c2c67631875bd6a1a7cd5fd182f92\",\"target_sha256\":\"8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a\",\"inventory_limitations\":[\"Provider version identifies the REA IDA adapter. IDA engine and upstream distribution versions are unknown unless separately observed; MCP serverInfo is reported independently.\",\"Results describe the current IDA analysis database. Input identity does not prove an unmodified database; patches, annotations, analysis completeness, and database revision remain unknown.\",\"Live results are never replayed from analysis snapshots. Target checks before and after a request do not provide an atomic lock against external GUI changes.\",\"Caller cancellation drains the in-flight MCP request before cleanup; it does not prove that IDA engine work was interrupted.\",\"Headless workers are released through the upstream database lifecycle. Abrupt termination of REA, its proxy, or the supervisor cannot prove worker cleanup; inspect upstream inventory after an interrupted process.\",\"Complete function body ranges, typed references, unresolved indirect calls, referenced data, and basic blocks are unavailable in this adapter. Empty unsupported dossier facets are unknown, not observed absence.\"],\"limitations\":[\"procedure_info is unavailable, so function body ranges are unknown.\"],\"resume\":false},\"confidence\":\"derived\",\"authority\":\"shipped-artifact\",\"environment\":null,\"limitations\":[\"Derived by an REA composed workflow.\",\"IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Caller cancellation drains the in-flight MCP request before cleanup; it does not prove that IDA engine work was interrupted.\",\"IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Complete function body ranges, typed references, unresolved indirect calls, referenced data, and basic blocks are unavailable in this adapter. Empty unsupported dossier facets are unknown, not observed absence.\",\"IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Headless workers are released through the upstream database lifecycle. Abrupt termination of REA, its proxy, or the supervisor cannot prove worker cleanup; inspect upstream inventory after an interrupted process.\",\"IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Live results are never replayed from analysis snapshots. Target checks before and after a request do not provide an atomic lock against external GUI changes.\",\"IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Provider version identifies the REA IDA adapter. IDA engine and upstream distribution versions are unknown unless separately observed; MCP serverInfo is reported independently.\",\"IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Results describe the current IDA analysis database. Input identity does not prove an unmodified database; patches, annotations, analysis completeness, and database revision remain unknown.\"],\"relationship_coverage\":null,\"locations\":[],\"evidence_links\":[]}",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "evidence_id": "ev_15065320cb98297c72599cf3c54ab18ac1ba051f773b3990c0be901380296ba6",
+    "subject": {
+      "name": "FD.exe",
+      "digest": {
+        "sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a"
+      },
+      "local_path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD.exe",
+      "format": "pe",
+      "architecture": "x86"
+    },
+    "provider": {
+      "id": "rea-workflow",
+      "name": "REA composed investigation workflow",
+      "version": "1"
+    },
+    "analysis_profile": {
+      "provider": {
+        "id": "rea-workflow",
+        "name": "REA composed investigation workflow",
+        "version": "1"
+      },
+      "parameters": {
+        "upstream_analysis_profile": {
+          "provider": {
+            "id": "ida",
+            "name": "IDA MCP adapter",
+            "version": "1"
+          },
+          "parameters": {
+            "version_scope": "rea-ida-adapter",
+            "engine_version": null,
+            "upstream_distribution_version": null,
+            "mode": "headless",
+            "compatibility_profile": "database-supervisor",
+            "database_revision": null,
+            "cache_policy": "live",
+            "registration_digest": "4183ec96f1f1f1c57a1713ed2e97aebb8a31abeeef067957ae35af6804ac1f90"
+          },
+          "digest": "7537dbd446151f12037967004258bb3f855c2c67631875bd6a1a7cd5fd182f92"
+        },
+        "source_limitations": "provider-operation-caveats-v1",
+        "workflow_revision": 1
+      },
+      "digest": "f0ba2ad81f2cb94704b8faddbe5cbd7beffb99b43d6bbaf1ce8a6cbcb71215f0"
+    },
+    "predicate_type": "rea.analysis",
+    "operation": "decompile_all",
+    "parameters": {
+      "output_directory": "F:\\HT_workspace\\ida_ws\\FD_rust\\evidence\\application-code",
+      "layout": "address",
+      "resume": false,
+      "address_start": "0x401000",
+      "address_end": "0x418000",
+      "limit": 160
+    },
+    "raw_result": null,
+    "normalized_result": {
+      "output_directory": "F:\\HT_workspace\\ida_ws\\FD_rust\\evidence\\application-code",
+      "index_path": "F:\\HT_workspace\\ida_ws\\FD_rust\\evidence\\application-code\\decompile-index.json",
+      "layout": "address",
+      "layout_status": "address",
+      "counts": {
+        "selected": 376,
+        "excluded": 2025,
+        "requested": 160,
+        "written": 158,
+        "failed": 2,
+        "external": 0,
+        "skipped": 0,
+        "remaining": 216
+      },
+      "failures": [
+        {
+          "address": "0x4011e0",
+          "code": "unreadable_output",
+          "message": "Analysis returned an unreadable result. Run `rea doctor` and review the reported details; repeating the unchanged request is not expected to succeed.",
+          "name": "sub_4011E0"
+        },
+        {
+          "address": "0x408010",
+          "code": "unreadable_output",
+          "message": "Analysis returned an unreadable result. Run `rea doctor` and review the reported details; repeating the unchanged request is not expected to succeed.",
+          "name": "sub_408010"
+        }
+      ],
+      "failures_omitted": 0,
+      "provider": {
+        "id": "ida",
+        "name": "IDA MCP adapter",
+        "version": "1"
+      },
+      "analysis_profile_digest": "7537dbd446151f12037967004258bb3f855c2c67631875bd6a1a7cd5fd182f92",
+      "target_sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+      "inventory_limitations": [
+        "Provider version identifies the REA IDA adapter. IDA engine and upstream distribution versions are unknown unless separately observed; MCP serverInfo is reported independently.",
+        "Results describe the current IDA analysis database. Input identity does not prove an unmodified database; patches, annotations, analysis completeness, and database revision remain unknown.",
+        "Live results are never replayed from analysis snapshots. Target checks before and after a request do not provide an atomic lock against external GUI changes.",
+        "Caller cancellation drains the in-flight MCP request before cleanup; it does not prove that IDA engine work was interrupted.",
+        "Headless workers are released through the upstream database lifecycle. Abrupt termination of REA, its proxy, or the supervisor cannot prove worker cleanup; inspect upstream inventory after an interrupted process.",
+        "Complete function body ranges, typed references, unresolved indirect calls, referenced data, and basic blocks are unavailable in this adapter. Empty unsupported dossier facets are unknown, not observed absence."
+      ],
+      "limitations": [
+        "procedure_info is unavailable, so function body ranges are unknown."
+      ],
+      "resume": false
+    },
+    "confidence": "derived",
+    "authority": "shipped-artifact",
+    "environment": null,
+    "limitations": [
+      "Derived by an REA composed workflow.",
+      "IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Caller cancellation drains the in-flight MCP request before cleanup; it does not prove that IDA engine work was interrupted.",
+      "IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Complete function body ranges, typed references, unresolved indirect calls, referenced data, and basic blocks are unavailable in this adapter. Empty unsupported dossier facets are unknown, not observed absence.",
+      "IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Headless workers are released through the upstream database lifecycle. Abrupt termination of REA, its proxy, or the supervisor cannot prove worker cleanup; inspect upstream inventory after an interrupted process.",
+      "IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Live results are never replayed from analysis snapshots. Target checks before and after a request do not provide an atomic lock against external GUI changes.",
+      "IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Provider version identifies the REA IDA adapter. IDA engine and upstream distribution versions are unknown unless separately observed; MCP serverInfo is reported independently.",
+      "IDA MCP adapter (ida 1) list_procedures, procedure_pseudo_code: Results describe the current IDA analysis database. Input identity does not prove an unmodified database; patches, annotations, analysis completeness, and database revision remain unknown."
+    ],
+    "relationship_coverage": null,
+    "locations": [],
+    "evidence_links": []
+  },
+  "isError": false
+}

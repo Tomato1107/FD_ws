@@ -1,0 +1,165 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 132
+    
+ 
+
+Activities FD Ubuntu Dec5 06:06
+
+ 
+ 
+  
+
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+  
+ 
+ 
+
+Com Setings Debug Programming Upgrade
+
+ 
+   
+
+/devttys4 了
+
+  
+
+Com
+
+   
+
+Communication test
+ID Ok
+
+        
+
+        
+
+Fall is Mean us kbit/s
+
+   
+
+BaudR 5200 ¥
+
+ 
+ 
+
+TXOB/RXOB
+
+ 
+
+res0
+
+  
+    
+
+DPaity NONE ¥
+
+  
+    
+
+TimeOut 100
+
+  
+ 
+
+cancel Open Firmware Q
+
+    
+ 
+       
+
+Servo List ®D Recent
+
+    
+     
+     
+   
+ 
+
+| native-cancel.bin Home 32.8kB unknown 05:15
+} Gi Home invalid.hex Home 17 bytes Text 04:16
+Firmware.bin Home 128 bytes unknown 04:15
+© Desktop
+Updated softwa 了 clear
+
+   
+
+ID Model
+
+     
+
+released. Do yot Documents
+
+ 
+   
+ 
+
+ 
+
+  
+ 
+
+ 
+
+1 STS3215
+
+ 
+
+ 
+
+ 
+
+> Details of updates & Downloads
+
+ 
+ 
+
+2 sTs3040
+
+    
+
+MB will be downloal
+You may not be able to cf 3 3.3(FT22)
+
+   
+
+J. Music
+
+ 
+   
+ 
+ 
+
+4 SM29BLMD.
+
+ 
+ 
+
+9 SCs215
+
+  
+   
+
+Open files read-only Firmware ~
+
+ 
+ 
+
+Language
+cae Online Open Upgrade
+
+    
+    
+
+English
+
+       
+
+   
+
+Select ID:1 Offline
+
+ 
+
+Settings TKOB/RXOB-Ops

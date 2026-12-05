@@ -1,0 +1,19 @@
+ACTION ["sleep", 1]
+ACTION ["activate"]
+ACTION ["resize", 1180, 820]
+ACTION ["click", 175, 213]
+ACTION ["sleep", 0.5]
+ACTION ["click", 174, 301]
+ACTION ["sleep", 4]
+ACTION ["click", 105, 420]
+ACTION ["sleep", 0.6]
+ACTION ["click", 446, 36]
+ACTION ["click", 450, 94]
+ACTION ["sleep", 0.8]
+ACTION ["assert_dialog", "Open"]
+Traceback (most recent call last):
+  File "/home/fdtest/ui_ctl.py", line 110, in <module>
+    print('ACTION',json.dumps(a,ensure_ascii=False),flush=True);action(a)
+  File "/home/fdtest/ui_ctl.py", line 99, in action
+    assert a[1] in title,(a,title)
+AssertionError: (['assert_dialog', 'Open'], '')

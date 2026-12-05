@@ -1,0 +1,45 @@
+{
+  "kind": "packaged own hidden controls + real serial scan",
+  "port": "COM5",
+  "baud": 1000000,
+  "parity": "NONE",
+  "timeout_ms": 25,
+  "desktop_verified": false,
+  "errors": [],
+  "default_port": "COM5",
+  "control_settings": {
+    "1174": "COM5",
+    "1173": "1000000",
+    "1177": "NONE",
+    "1298": "25"
+  },
+  "search_list_enabled": true,
+  "scan_seconds": 15.407000000000153,
+  "devices": [
+    {
+      "id": 1,
+      "name": "STS3215"
+    },
+    {
+      "id": 9,
+      "name": "SCS215"
+    }
+  ],
+  "native_rows": [
+    [
+      "1",
+      "STS3215"
+    ],
+    [
+      "9",
+      "SCS215"
+    ]
+  ],
+  "status": "停止",
+  "search_button": "搜索",
+  "selected_status": "选中ID:1",
+  "selected_id": 1,
+  "success": true,
+  "worker_stopped": true,
+  "callback_errors": []
+}

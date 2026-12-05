@@ -1,0 +1,3 @@
+Coverage audit complete: docs/NATIVE_UI_COVERAGE.md. Static snapshot native.rs, SHA recorded in report. All 109 controls per language (218 raw records), all49 MFC explicit entries, all10 RT_DIALOG inventory, runtime defaults/list columns/popup categories documented. No Rust source edits. Screenshots copied with Node fs and byte equality verified; copies.json stores source/hash.
+Further P1 native integration checks: Event::IdChanged deletes old list row but Event::Device never inserts new; online ParameterFile manually resets busy and enqueues Import, then preceding OnlineParameters Done can mark UI idle while Import runs. See final section.
+Early verified gaps remain in NATIVE_COVERAGE_EARLY.txt. No GUI/hardware acceptance performed.

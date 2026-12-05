@@ -1,0 +1,59 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 140
+Activities FD Ubuntu
+
+通信 设置
+
+#08
+
+ID
+
+ 
+
+1 STS3215
+
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+编 各 FR
+/devttys4 了
+
+5200 ¥ 载 入 参数 在 线 载 入
+NONE =]
+00 5 EPROM
+
+原版 布局 参数 .xdat
+
+Gi Home 中 文 参数 xdat
+
+口 pesktop
+
+Documents
+
+ 
+
+& Downloads
+
+2 sTs3040
+
+J. Music
+
+3 33(FT22)
+
+加 馈 Pictures
+
+9 SCs215
+
+Open files read-only
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 103688 B .42844 hs
+
+Dec 5 05:40
+
+51bytes
+51bytes
+
+unknown
+unknown
+
+04:51
+04:14

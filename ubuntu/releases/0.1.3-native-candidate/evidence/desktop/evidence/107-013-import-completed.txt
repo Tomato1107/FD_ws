@@ -1,0 +1,61 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 155
+Os
+
+超时
+
+/dewtbys4 ¥
+115200 ¥
+NONE ¥
+
+100
+
+关闭
+
+ 
+
+ 
+
+ 
+
+ID 型 号
+
+ 
+
+9 SCS215
+
+1 STS3215
+2 STS3040
+3 33(FT22)
+
+4 SM29BLMD
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+调试 编程 升级
+保存 参数 载 入 参数 在 线 载 入 恢复 参数 中 位 校准
+ht ER 值 ee RS
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”参数 已 载 入 ; 设备 重 后 后 重新 接 索 离线 | TX336B/RX705B.45856 hs
+
+读 取 参数
+编辑 默认 参数
+设备 内 备份
+
+通信 超时

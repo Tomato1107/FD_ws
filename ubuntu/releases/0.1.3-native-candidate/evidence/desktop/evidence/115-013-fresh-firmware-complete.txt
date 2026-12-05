@@ -1,0 +1,56 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+ 
+
+ 
+
+ 
+
+调试 编程 升级
+通信 测试
+
+ID ah FR WARE os 平均 hs kbits
+TX0B/RX0B- 失 败 0
+
+测试 清除
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID we
+1 SrS3215
+2 STS3040
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+语言
+简体 中 文 a
+
+ 
+
+固件 升级
+
+ 
+
+在 线 检测 打开 固件 升级 固件
+
+ 
+
+ 
+
+ 
+
+设置 ”传输 完成 ; 重新 搜索 并 核验 设备 版 本 离线 | TXOB/RXOB-Ops

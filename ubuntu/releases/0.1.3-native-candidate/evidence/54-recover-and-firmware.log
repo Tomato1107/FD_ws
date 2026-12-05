@@ -1,0 +1,241 @@
+ACTION ["click", 105, 392]
+ACTION ["sleep", 0.5]
+ACTION ["shot", "109-partial-recovered"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+week 115200 下
+want «= NONE 下
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID 型 号
+2 STS3040
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+语言
+简体 中 文 全
+
+调试 编程 升级
+保存 参数 载 入 参数 在 线 载 入 恢复 参数
+地 址 内存 表 值 ae RS
+13 ”最 高 温度 上 限 67 EPROM 恋 写
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”选中 D:1 离线 | TX 336B/RX705B.45856 hs
+
+通信 正常 (0x00)
+
+B
+
+编辑 默认 参数
+设备 内 备份
+ACTION ["click", 571, 36]
+ACTION ["controls", {"drop_every": 3}]
+ACTION ["click", 984, 375]
+ACTION ["sleep", 2]
+ACTION ["click", 984, 375]
+ACTION ["controls", {}]
+ACTION ["shot", "110-013-mixed-statistics"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 145
+ 
+
+ 
+
+ 
+
+ 
+
+调试 编程
+通信 测试
+ID ah RAK MAR US 平均 15 kbit/s
+1 106 521464 52815.0 169.40
+2 104 53112377 53533.1 0.00
+
+‘TX 36505 B /RX 139080 B - SER 105,
+
+清除
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID we
+2 STS3040
+3 3.3(FT22)
+4 SM29BLMD
+9 scs21s
+语言
+简体 中 文 全
+
+固件 升级
+
+ 
+
+@-of
+
+ 
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+
+ 
+
+设置 ”通信 测试 已 停止 离线 | TX 36505 B/RX 139080B .112377 hs
+ACTION ["click", 1070, 375]
+ACTION ["shot", "111-013-statistics-cleared"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+ 
+
+ 
+
+ 
+
+调试 编程
+通信 测试
+
+ 
+
+ID ah FR WARE os 平均 hs kbits
+TX0B/RX0B- 失 败 0
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID we
+2 STS3040
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+语言
+简体 中 文 a
+
+ 
+
+固件 升级
+
+ 
+
+© -op
+
+ 
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+
+ 
+
+设 秆 ”通信 统计 已 清除 离线 | TX 0B/RX0B.0hs
+ACTION ["click", 925, 711]
+ACTION ["sleep", 1]
+ACTION ["shot", "112-013-firmware-chooser", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 142
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+通信 设置
+/devttys4 了
+5200 ¥
+NONE
+
+00
+
+invalid.hex 17 bytes Text
+Gt Home Firmware.bin 128 bytes unknown
+
+© Desktop
+
+ID 型 号
+= © Documents
+
+ 
+
+1 STS3215
+
+ 
+
+ 
+
+& Downloads
+
+ 
+
+2 STS3040
+J. Music
+
+3-3.3(FT22)
+
+Wsveceimoy §=&) Pictures
+
+9 ScS215
+open files read-only 国 件 文件 ~
+
+在 线 检测 打开 固件 升级 固件
+
+设置 ”通信 统计 已 清除 离线 | TX0B/RX0B.0hs

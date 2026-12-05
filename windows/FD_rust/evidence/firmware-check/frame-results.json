@@ -1,0 +1,81 @@
+{
+  "source": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD.exe",
+  "sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "original_functions_executed": [
+    "0x411D50",
+    "0x411D10",
+    "0x411C50",
+    "0x40E930"
+  ],
+  "engine": "Unicorn 2.1.4 x86-32",
+  "rust_module": "FD_rust/src/firmware.rs",
+  "cases": 288,
+  "matched": 288,
+  "bytes_compared": 20160,
+  "dimensions": {
+    "open": [
+      false,
+      true
+    ],
+    "binary": [
+      false,
+      true
+    ],
+    "sequence": [
+      0,
+      1,
+      2,
+      127,
+      254,
+      255
+    ],
+    "payload_length": [
+      1,
+      2,
+      61,
+      62,
+      63,
+      64
+    ],
+    "last": [
+      false,
+      true
+    ],
+    "block_index": "1 through 7"
+  },
+  "limits": "Pure original machine-code routines only; no original GUI, UART, device, or vendor HTTP execution.",
+  "examples": [
+    {
+      "payload": "6c",
+      "sequence": 0,
+      "binary": 0,
+      "open": 0,
+      "last": 0,
+      "frame": "00ff006cffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7eaa06"
+    },
+    {
+      "payload": "930246cf07de56d380267f79f0590848896fe5d20f531cbee10c18804fa66631bd2840c04f02fa2317b543fe4c3d8502ab65cd96dadd2778f536c2b2052ebc9a",
+      "sequence": 255,
+      "binary": 1,
+      "open": 0,
+      "last": 1,
+      "frame": "ff0001930246cf07de56d380267f79f0590848896fe5d20f531cbee10c18804fa66631bd2840c04f02fa2317b543fe4c3d8502ab65cd96dadd2778f536c2b2052ebc9a120d04"
+    },
+    {
+      "payload": "e9",
+      "sequence": 0,
+      "binary": 0,
+      "open": 1,
+      "last": 0,
+      "frame": "00ff00e9fffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff6ad06"
+    },
+    {
+      "payload": "fdb112bcb0f9832bed6786d99c973bbd6e2af833139e7ad1c5bce786957e6a3cac0db0bcab754a886be126072c69f3670b9a4338830f5d5aa2216994b3f63d97",
+      "sequence": 255,
+      "binary": 1,
+      "open": 1,
+      "last": 1,
+      "frame": "ff0001fdb112bcb0f9832bed6786d99c973bbd6e2af833139e7ad1c5bce786957e6a3cac0db0bcab754a886be126072c69f3670b9a4338830f5d5aa2216994b3f63d97ff9c04"
+    }
+  ]
+}

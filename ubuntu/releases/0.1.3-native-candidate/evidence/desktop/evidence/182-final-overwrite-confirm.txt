@@ -1,0 +1,64 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 146
+    
+   
+ 
+   
+        
+    
+
+Activities il FD Ubuntu Dec5 05:45
+
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+通信 设置
+
+Cancel Name /home/fdtest/final-013-export.xdat Q
+
+    
+   
+
+G} Home < Gtfdtest >
+
+ 
+
+    
+  
+     
+ 
+     
+   
+   
+
+D Desk Modified
+
+Bdow A file named “final-013-export.xdat” already exists. Do you want to oe
+replace it? oe
+
+ 
+
+aco The file already exists in “fdtest". Replacing it will overwrite its contents.
+
+04:03
+
+ 
+
+ 
+
+ 
+
+J Musi
+
+Cancel Replace
+
+  
+   
+   
+  
+
+@& Pictu
+
+sM29BLMD| [i Videos
+B assets
+
+置 ”已 保存 : /home/fdtest/finaL013-exportxdat Bie | TX 34702 B /RX 103688 B - 42844 ps

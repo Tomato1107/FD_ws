@@ -1,0 +1,2202 @@
+{
+  "content": [
+    {
+      "type": "text",
+      "text": "{\n  \"schema\": \"rust-anything/analyze@1\",\n  \"language\": \"python\",\n  \"summary\": {\n    \"packages\": 1,\n    \"source_files\": 28,\n    \"test_files\": 11,\n    \"ui_files\": 0,\n    \"loc\": 3947,\n    \"units\": 23,\n    \"ready\": 19,\n    \"caution\": 4,\n    \"blocked\": 0,\n    \"keep\": 0,\n    \"parse_errors\": 0\n  },\n  \"packages\": [\n    {\n      \"name\": \"FD_python\",\n      \"dir\": \"\",\n      \"order\": 1,\n      \"runtime\": \"portable\",\n      \"workspace_deps\": [],\n      \"test_files\": 11,\n      \"units\": [\n        \"__init__.py\",\n        \"__main__.py\",\n        \"action_messages.py\",\n        \"catalog.py\",\n        \"communication.py\",\n        \"config_store.py\",\n        \"device.py\",\n        \"evidence/\",\n        \"evidence/firmware-check/\",\n        \"evidence/live-com5-20261116/\",\n        \"evidence/protocol-check/\",\n        \"file_dialog.py\",\n        \"firmware.py\",\n        \"formats.py\",\n        \"graphics.py\",\n        \"launcher.py\",\n        \"native.py\",\n        \"parameters.py\",\n        \"protocol.py\",\n        \"recording.py\",\n        \"validation.py\",\n        \"win32ui.py\",\n        \"worker.py\"\n      ]\n    }\n  ],\n  \"units\": [\n    {\n      \"id\": \"__init__.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"__init__.py\"\n      ],\n      \"loc\": 1,\n      \"wave\": 0,\n      \"readiness\": 100,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [],\n      \"internal_deps\": [],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 0,\n      \"density\": 0.0,\n      \"priority\": 58,\n      \"exports\": 0,\n      \"bridgeable\": 0,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Leaf: imports no other unit.\"\n      ]\n    },\n    {\n      \"id\": \"__main__.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"__main__.py\"\n      ],\n      \"loc\": 2,\n      \"wave\": 7,\n      \"readiness\": 100,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [],\n      \"internal_deps\": [\n        \"native.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 0,\n      \"density\": 0.0,\n      \"priority\": 58,\n      \"exports\": 0,\n      \"bridgeable\": 0,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Imports `native.py`: port it first, or port them together.\"\n      ]\n    },\n    {\n      \"id\": \"action_messages.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"action_messages.py\"\n      ],\n      \"loc\": 23,\n      \"wave\": 0,\n      \"readiness\": 95,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 2,\n          \"samples\": [\n            \"action_messages.py:9\",\n            \"action_messages.py:14\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 1,\n          \"samples\": [\n            \"action_messages.py:12\"\n          ]\n        }\n      ],\n      \"internal_deps\": [],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 2,\n      \"density\": 0.0,\n      \"priority\": 58,\n      \"exports\": 2,\n      \"bridgeable\": 1,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Leaf: imports no other unit.\"\n      ]\n    },\n    {\n      \"id\": \"catalog.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"catalog.py\"\n      ],\n      \"loc\": 198,\n      \"wave\": 2,\n      \"readiness\": 65,\n      \"status\": \"caution\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 4,\n          \"samples\": [\n            \"catalog.py:177\",\n            \"catalog.py:184\",\n            \"catalog.py:187\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 18,\n          \"samples\": [\n            \"catalog.py:7\",\n            \"catalog.py:16\",\n            \"catalog.py:48\"\n          ]\n        },\n        {\n          \"risk\": \"integer-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 9,\n          \"samples\": [\n            \"catalog.py:17\",\n            \"catalog.py:18\",\n            \"catalog.py:54\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 22,\n          \"samples\": [\n            \"catalog.py:9\",\n            \"catalog.py:12\",\n            \"catalog.py:60\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 12,\n          \"samples\": [\n            \"catalog.py:17\",\n            \"catalog.py:18\",\n            \"catalog.py:35\"\n          ]\n        }\n      ],\n      \"internal_deps\": [\n        \"protocol.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 2,\n      \"density\": 6.1,\n      \"priority\": 58,\n      \"exports\": 5,\n      \"bridgeable\": 0,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.\",\n        \"Imports `protocol.py`: port it first, or port them together.\"\n      ]\n    },\n    {\n      \"id\": \"communication.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"communication.py\"\n      ],\n      \"loc\": 41,\n      \"wave\": 2,\n      \"readiness\": 88,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 5,\n          \"samples\": [\n            \"communication.py:16\",\n            \"communication.py:27\",\n            \"communication.py:31\"\n          ]\n        },\n        {\n          \"risk\": \"integer-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 2,\n          \"samples\": [\n            \"communication.py:19\",\n            \"communication.py:21\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 2,\n          \"samples\": [\n            \"communication.py:24\",\n            \"communication.py:48\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 3,\n          \"samples\": [\n            \"communication.py:34\",\n            \"communication.py:40\",\n            \"communication.py:44\"\n          ]\n        }\n      ],\n      \"internal_deps\": [\n        \"protocol.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 1,\n      \"density\": 2.4,\n      \"priority\": 61,\n      \"exports\": 5,\n      \"bridgeable\": 2,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Imports `protocol.py`: port it first, or port them together.\"\n      ]\n    },\n    {\n      \"id\": \"config_store.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"config_store.py\"\n      ],\n      \"loc\": 150,\n      \"wave\": 3,\n      \"readiness\": 83,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 19,\n          \"samples\": [\n            \"config_store.py:27\",\n            \"config_store.py:42\",\n            \"config_store.py:54\"\n          ]\n        },\n        {\n          \"risk\": \"class-inheritance\",\n          \"severity\": \"medium\",\n          \"count\": 1,\n          \"samples\": [\n            \"config_store.py:13\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 15,\n          \"samples\": [\n            \"config_store.py:37\",\n            \"config_store.py:46\",\n            \"config_store.py:71\"\n          ]\n        }\n      ],\n      \"internal_deps\": [\n        \"catalog.py\",\n        \"firmware.py\",\n        \"formats.py\",\n        \"protocol.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 2,\n      \"density\": 3.3,\n      \"priority\": 66,\n      \"exports\": 9,\n      \"bridgeable\": 4,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Imports `catalog.py`, `firmware.py`, `formats.py`, `protocol.py`: port them first, or port them together.\"\n      ]\n    },\n    {\n      \"id\": \"device.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"device.py\"\n      ],\n      \"loc\": 209,\n      \"wave\": 3,\n      \"readiness\": 58,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 6,\n          \"samples\": [\n            \"device.py:40\",\n            \"device.py:95\",\n            \"device.py:99\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 28,\n          \"samples\": [\n            \"device.py:34\",\n            \"device.py:47\",\n            \"device.py:51\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 6,\n          \"samples\": [\n            \"device.py:41\",\n            \"device.py:43\"\n          ]\n        },\n        {\n          \"risk\": \"integer-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 3,\n          \"samples\": [\n            \"device.py:108\",\n            \"device.py:154\",\n            \"device.py:156\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 23,\n          \"samples\": [\n            \"device.py:42\",\n            \"device.py:44\",\n            \"device.py:55\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 4,\n          \"samples\": [\n            \"device.py:109\",\n            \"device.py:156\",\n            \"device.py:162\"\n          ]\n        }\n      ],\n      \"internal_deps\": [\n        \"catalog.py\",\n        \"protocol.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 3,\n      \"density\": 7.2,\n      \"priority\": 55,\n      \"exports\": 20,\n      \"bridgeable\": 14,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Imports `catalog.py`, `protocol.py`: port them first, or port them together.\"\n      ]\n    },\n    {\n      \"id\": \"evidence/\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"evidence/id_collision_original.py\",\n        \"evidence/review_native.py\"\n      ],\n      \"loc\": 127,\n      \"wave\": 0,\n      \"readiness\": 78,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 2,\n          \"samples\": [\n            \"evidence/id_collision_original.py:29\",\n            \"evidence/review_native.py:42\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 5,\n          \"samples\": [\n            \"evidence/id_collision_original.py:58\",\n            \"evidence/review_native.py:17\",\n            \"evidence/review_native.py:22\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 2,\n          \"samples\": [\n            \"evidence/id_collision_original.py:24\",\n            \"evidence/id_collision_original.py:34\"\n          ]\n        },\n        {\n          \"risk\": \"clock-and-random\",\n          \"severity\": \"low\",\n          \"count\": 1,\n          \"samples\": [\n            \"evidence/id_collision_original.py:44\"\n          ]\n        }\n      ],\n      \"internal_deps\": [],\n      \"workspace_deps\": [],\n      \"external_deps\": [\n        \"fd-python\",\n        \"pefile\",\n        \"unicorn\",\n        \"win32gui\"\n      ],\n      \"direct_tests\": 0,\n      \"fan_in\": 0,\n      \"density\": 8.7,\n      \"priority\": 74,\n      \"exports\": 1,\n      \"bridgeable\": 1,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"4 PyPI dependencies not in the crate table: check them by hand.\",\n        \"Leaf: imports no other unit.\"\n      ]\n    },\n    {\n      \"id\": \"evidence/firmware-check/\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"evidence/firmware-check/compare.py\",\n        \"evidence/firmware-check/compare_loop.py\"\n      ],\n      \"loc\": 129,\n      \"wave\": 0,\n      \"readiness\": 68,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 2,\n          \"samples\": [\n            \"evidence/firmware-check/compare_loop.py:68\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 7,\n          \"samples\": [\n            \"evidence/firmware-check/compare.py:21\",\n            \"evidence/firmware-check/compare_loop.py:12\",\n            \"evidence/firmware-check/compare_loop.py:14\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 4,\n          \"samples\": [\n            \"evidence/firmware-check/compare.py:44\",\n            \"evidence/firmware-check/compare_loop.py:52\",\n            \"evidence/firmware-check/compare_loop.py:60\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 3,\n          \"samples\": [\n            \"evidence/firmware-check/compare.py:15\",\n            \"evidence/firmware-check/compare_loop.py:28\",\n            \"evidence/firmware-check/compare_loop.py:32\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 2,\n          \"samples\": [\n            \"evidence/firmware-check/compare_loop.py:23\",\n            \"evidence/firmware-check/compare_loop.py:63\"\n          ]\n        },\n        {\n          \"risk\": \"clock-and-random\",\n          \"severity\": \"low\",\n          \"count\": 1,\n          \"samples\": [\n            \"evidence/firmware-check/compare.py:34\"\n          ]\n        }\n      ],\n      \"internal_deps\": [],\n      \"workspace_deps\": [],\n      \"external_deps\": [\n        \"fd-python\",\n        \"pefile\",\n        \"unicorn\"\n      ],\n      \"direct_tests\": 0,\n      \"fan_in\": 0,\n      \"density\": 12.4,\n      \"priority\": 73,\n      \"exports\": 5,\n      \"bridgeable\": 1,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"3 PyPI dependencies not in the crate table: check them by hand.\",\n        \"Leaf: imports no other unit.\"\n      ]\n    },\n    {\n      \"id\": \"evidence/live-com5-20261116/\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"evidence/live-com5-20261116/python_live.py\",\n        \"evidence/live-com5-20261116/python_native_scan.py\",\n        \"evidence/live-com5-20261116/python_scan.py\"\n      ],\n      \"loc\": 150,\n      \"wave\": 0,\n      \"readiness\": 75,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 4,\n          \"samples\": [\n            \"evidence/live-com5-20261116/python_live.py:21\",\n            \"evidence/live-com5-20261116/python_live.py:45\",\n            \"evidence/live-com5-20261116/python_scan.py:21\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 4,\n          \"samples\": [\n            \"evidence/live-com5-20261116/python_live.py:18\",\n            \"evidence/live-com5-20261116/python_live.py:19\",\n            \"evidence/live-com5-20261116/python_live.py:24\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 4,\n          \"samples\": [\n            \"evidence/live-com5-20261116/python_live.py:22\",\n            \"evidence/live-com5-20261116/python_live.py:33\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 6,\n          \"samples\": [\n            \"evidence/live-com5-20261116/python_live.py:14\",\n            \"evidence/live-com5-20261116/python_live.py:39\",\n            \"evidence/live-com5-20261116/python_live.py:65\"\n          ]\n        }\n      ],\n      \"internal_deps\": [],\n      \"workspace_deps\": [],\n      \"external_deps\": [\n        \"fd-python\"\n      ],\n      \"direct_tests\": 0,\n      \"fan_in\": 0,\n      \"density\": 13.3,\n      \"priority\": 76,\n      \"exports\": 2,\n      \"bridgeable\": 1,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"1 PyPI dependency not in the crate table: check it by hand.\",\n        \"Leaf: imports no other unit.\"\n      ]\n    },\n    {\n      \"id\": \"evidence/protocol-check/\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"evidence/protocol-check/compare_device.py\",\n        \"evidence/protocol-check/compare_original.py\"\n      ],\n      \"loc\": 156,\n      \"wave\": 0,\n      \"readiness\": 66,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 5,\n          \"samples\": [\n            \"evidence/protocol-check/compare_device.py:19\",\n            \"evidence/protocol-check/compare_device.py:43\",\n            \"evidence/protocol-check/compare_original.py:64\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 8,\n          \"samples\": [\n            \"evidence/protocol-check/compare_device.py:13\",\n            \"evidence/protocol-check/compare_device.py:30\",\n            \"evidence/protocol-check/compare_device.py:32\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 9,\n          \"samples\": [\n            \"evidence/protocol-check/compare_device.py:26\",\n            \"evidence/protocol-check/compare_device.py:31\",\n            \"evidence/protocol-check/compare_device.py:39\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 3,\n          \"samples\": [\n            \"evidence/protocol-check/compare_device.py:49\",\n            \"evidence/protocol-check/compare_device.py:51\",\n            \"evidence/protocol-check/compare_original.py:67\"\n          ]\n        },\n        {\n          \"risk\": \"clock-and-random\",\n          \"severity\": \"low\",\n          \"count\": 2,\n          \"samples\": [\n            \"evidence/protocol-check/compare_device.py:72\",\n            \"evidence/protocol-check/compare_original.py:36\"\n          ]\n        }\n      ],\n      \"internal_deps\": [],\n      \"workspace_deps\": [],\n      \"external_deps\": [\n        \"fd-python\",\n        \"pefile\",\n        \"unicorn\"\n      ],\n      \"direct_tests\": 0,\n      \"fan_in\": 0,\n      \"density\": 23.1,\n      \"priority\": 75,\n      \"exports\": 9,\n      \"bridgeable\": 3,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"3 PyPI dependencies not in the crate table: check them by hand.\",\n        \"Leaf: imports no other unit.\"\n      ]\n    },\n    {\n      \"id\": \"file_dialog.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"file_dialog.py\"\n      ],\n      \"loc\": 84,\n      \"wave\": 2,\n      \"readiness\": 72,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"monkeypatching\",\n          \"severity\": \"high\",\n          \"count\": 7,\n          \"samples\": [\n            \"file_dialog.py:13\",\n            \"file_dialog.py:14\",\n            \"file_dialog.py:15\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 6,\n          \"samples\": [\n            \"file_dialog.py:29\",\n            \"file_dialog.py:41\",\n            \"file_dialog.py:46\"\n          ]\n        },\n        {\n          \"risk\": \"generators\",\n          \"severity\": \"medium\",\n          \"count\": 2,\n          \"samples\": [\n            \"file_dialog.py:64\"\n          ]\n        },\n        {\n          \"risk\": \"class-inheritance\",\n          \"severity\": \"medium\",\n          \"count\": 1,\n          \"samples\": [\n            \"file_dialog.py:26\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 4,\n          \"samples\": [\n            \"file_dialog.py:48\",\n            \"file_dialog.py:54\",\n            \"file_dialog.py:79\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 4,\n          \"samples\": [\n            \"file_dialog.py:23\",\n            \"file_dialog.py:52\",\n            \"file_dialog.py:82\"\n          ]\n        }\n      ],\n      \"internal_deps\": [\n        \"firmware.py\",\n        \"protocol.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 2,\n      \"density\": 2.4,\n      \"priority\": 58,\n      \"exports\": 5,\n      \"bridgeable\": 3,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Imports `firmware.py`, `protocol.py`: port them first, or port them together.\"\n      ]\n    },\n    {\n      \"id\": \"firmware.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"firmware.py\"\n      ],\n      \"loc\": 237,\n      \"wave\": 0,\n      \"readiness\": 56,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 6,\n          \"samples\": [\n            \"firmware.py:59\",\n            \"firmware.py:60\",\n            \"firmware.py:61\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 24,\n          \"samples\": [\n            \"firmware.py:48\",\n            \"firmware.py:52\",\n            \"firmware.py:56\"\n          ]\n        },\n        {\n          \"risk\": \"class-inheritance\",\n          \"severity\": \"medium\",\n          \"count\": 5,\n          \"samples\": [\n            \"firmware.py:22\",\n            \"firmware.py:44\",\n            \"firmware.py:187\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 1,\n          \"samples\": [\n            \"firmware.py:125\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 30,\n          \"samples\": [\n            \"firmware.py:55\",\n            \"firmware.py:57\",\n            \"firmware.py:69\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 2,\n          \"samples\": [\n            \"firmware.py:59\",\n            \"firmware.py:140\"\n          ]\n        }\n      ],\n      \"internal_deps\": [],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 6,\n      \"density\": 4.6,\n      \"priority\": 50,\n      \"exports\": 11,\n      \"bridgeable\": 6,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Leaf: imports no other unit.\"\n      ]\n    },\n    {\n      \"id\": \"formats.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"formats.py\"\n      ],\n      \"loc\": 191,\n      \"wave\": 1,\n      \"readiness\": 54,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 8,\n          \"samples\": [\n            \"formats.py:42\",\n            \"formats.py:43\",\n            \"formats.py:46\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 16,\n          \"samples\": [\n            \"formats.py:17\",\n            \"formats.py:34\",\n            \"formats.py:77\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 9,\n          \"samples\": [\n            \"formats.py:40\",\n            \"formats.py:44\",\n            \"formats.py:156\"\n          ]\n        },\n        {\n          \"risk\": \"integer-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 2,\n          \"samples\": [\n            \"formats.py:212\"\n          ]\n        },\n        {\n          \"risk\": \"class-inheritance\",\n          \"severity\": \"medium\",\n          \"count\": 1,\n          \"samples\": [\n            \"formats.py:71\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 32,\n          \"samples\": [\n            \"formats.py:22\",\n            \"formats.py:26\",\n            \"formats.py:30\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 3,\n          \"samples\": [\n            \"formats.py:165\",\n            \"formats.py:166\",\n            \"formats.py:167\"\n          ]\n        }\n      ],\n      \"internal_deps\": [\n        \"firmware.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 4,\n      \"density\": 9.4,\n      \"priority\": 55,\n      \"exports\": 7,\n      \"bridgeable\": 2,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Imports `firmware.py`: port it first, or port them together.\"\n      ]\n    },\n    {\n      \"id\": \"graphics.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"graphics.py\"\n      ],\n      \"loc\": 123,\n      \"wave\": 0,\n      \"readiness\": 71,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"monkeypatching\",\n          \"severity\": \"high\",\n          \"count\": 6,\n          \"samples\": [\n            \"graphics.py:7\",\n            \"graphics.py:8\",\n            \"graphics.py:9\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 10,\n          \"samples\": [\n            \"graphics.py:13\",\n            \"graphics.py:17\",\n            \"graphics.py:27\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 3,\n          \"samples\": [\n            \"graphics.py:56\",\n            \"graphics.py:69\",\n            \"graphics.py:82\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 4,\n          \"samples\": [\n            \"graphics.py:46\",\n            \"graphics.py:63\",\n            \"graphics.py:65\"\n          ]\n        }\n      ],\n      \"internal_deps\": [],\n      \"workspace_deps\": [],\n      \"external_deps\": [\n        \"win32gui\"\n      ],\n      \"direct_tests\": 0,\n      \"fan_in\": 1,\n      \"density\": 7.3,\n      \"priority\": 67,\n      \"exports\": 6,\n      \"bridgeable\": 2,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"1 PyPI dependency not in the crate table: check it by hand.\",\n        \"Leaf: imports no other unit.\"\n      ]\n    },\n    {\n      \"id\": \"launcher.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"launcher.py\"\n      ],\n      \"loc\": 15,\n      \"wave\": 0,\n      \"readiness\": 92,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 1,\n          \"samples\": [\n            \"launcher.py:4\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 2,\n          \"samples\": [\n            \"launcher.py:7\",\n            \"launcher.py:15\"\n          ]\n        }\n      ],\n      \"internal_deps\": [],\n      \"workspace_deps\": [],\n      \"external_deps\": [\n        \"fd-python\",\n        \"win32gui\"\n      ],\n      \"direct_tests\": 0,\n      \"fan_in\": 0,\n      \"density\": 0.0,\n      \"priority\": 56,\n      \"exports\": 0,\n      \"bridgeable\": 0,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"2 PyPI dependencies not in the crate table: check them by hand.\",\n        \"Leaf: imports no other unit.\"\n      ]\n    },\n    {\n      \"id\": \"native.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"native.py\"\n      ],\n      \"loc\": 553,\n      \"wave\": 6,\n      \"readiness\": 54,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 2,\n          \"samples\": [\n            \"native.py:312\",\n            \"native.py:321\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 21,\n          \"samples\": [\n            \"native.py:34\",\n            \"native.py:57\",\n            \"native.py:58\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 3,\n          \"samples\": [\n            \"native.py:357\",\n            \"native.py:358\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 18,\n          \"samples\": [\n            \"native.py:28\",\n            \"native.py:97\",\n            \"native.py:170\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 10,\n          \"samples\": [\n            \"native.py:35\",\n            \"native.py:59\",\n            \"native.py:66\"\n          ]\n        }\n      ],\n      \"internal_deps\": [\n        \"action_messages.py\",\n        \"config_store.py\",\n        \"device.py\",\n        \"file_dialog.py\",\n        \"firmware.py\",\n        \"formats.py\",\n        \"graphics.py\",\n        \"parameters.py\",\n        \"protocol.py\",\n        \"recording.py\",\n        \"validation.py\",\n        \"win32ui.py\",\n        \"worker.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [\n        \"win32con\",\n        \"win32gui\"\n      ],\n      \"direct_tests\": 0,\n      \"fan_in\": 2,\n      \"density\": 7.1,\n      \"priority\": 58,\n      \"exports\": 4,\n      \"bridgeable\": 2,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"2 PyPI dependencies not in the crate table: check them by hand.\",\n        \"1 import uses aliases or virtual modules and was not followed.\",\n        \"Import cycle with validation.py: port them together.\",\n        \"Imports `action_messages.py`, `config_store.py`, `device.py`, `file_dialog.py`, `firmware.py`, `formats.py`, `graphics.py`, `parameters.py`, `protocol.py`, `recording.py`, `validation.py`, `win32ui.py`, `worker.py`: port them first, or port them together.\"\n      ]\n    },\n    {\n      \"id\": \"parameters.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"parameters.py\"\n      ],\n      \"loc\": 287,\n      \"wave\": 4,\n      \"readiness\": 57,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 5,\n          \"samples\": [\n            \"parameters.py:71\",\n            \"parameters.py:134\",\n            \"parameters.py:162\"\n          ]\n        },\n        {\n          \"risk\": \"unordered-iteration\",\n          \"severity\": \"high\",\n          \"count\": 3,\n          \"samples\": [\n            \"parameters.py:36\",\n            \"parameters.py:102\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 28,\n          \"samples\": [\n            \"parameters.py:9\",\n            \"parameters.py:13\",\n            \"parameters.py:17\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 1,\n          \"samples\": [\n            \"parameters.py:159\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 24,\n          \"samples\": [\n            \"parameters.py:31\",\n            \"parameters.py:43\",\n            \"parameters.py:53\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 6,\n          \"samples\": [\n            \"parameters.py:29\",\n            \"parameters.py:30\",\n            \"parameters.py:32\"\n          ]\n        }\n      ],\n      \"internal_deps\": [\n        \"device.py\",\n        \"formats.py\",\n        \"protocol.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 2,\n      \"density\": 7.3,\n      \"priority\": 57,\n      \"exports\": 28,\n      \"bridgeable\": 20,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Imports `device.py`, `formats.py`, `protocol.py`: port them first, or port them together.\"\n      ]\n    },\n    {\n      \"id\": \"protocol.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"protocol.py\"\n      ],\n      \"loc\": 401,\n      \"wave\": 1,\n      \"readiness\": 24,\n      \"status\": \"caution\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 16,\n          \"samples\": [\n            \"protocol.py:48\",\n            \"protocol.py:83\",\n            \"protocol.py:89\"\n          ]\n        },\n        {\n          \"risk\": \"unordered-iteration\",\n          \"severity\": \"high\",\n          \"count\": 3,\n          \"samples\": [\n            \"protocol.py:72\",\n            \"protocol.py:168\",\n            \"protocol.py:205\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 51,\n          \"samples\": [\n            \"protocol.py:21\",\n            \"protocol.py:22\",\n            \"protocol.py:26\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 5,\n          \"samples\": [\n            \"protocol.py:70\",\n            \"protocol.py:126\",\n            \"protocol.py:128\"\n          ]\n        },\n        {\n          \"risk\": \"class-inheritance\",\n          \"severity\": \"medium\",\n          \"count\": 2,\n          \"samples\": [\n            \"protocol.py:9\",\n            \"protocol.py:15\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 52,\n          \"samples\": [\n            \"protocol.py:23\",\n            \"protocol.py:38\",\n            \"protocol.py:46\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 8,\n          \"samples\": [\n            \"protocol.py:48\",\n            \"protocol.py:89\",\n            \"protocol.py:97\"\n          ]\n        }\n      ],\n      \"internal_deps\": [\n        \"firmware.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [\n        \"serial\"\n      ],\n      \"direct_tests\": 0,\n      \"fan_in\": 9,\n      \"density\": 7.0,\n      \"priority\": 36,\n      \"exports\": 15,\n      \"bridgeable\": 11,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"1 PyPI dependency not in the crate table: check it by hand.\",\n        \"Imports `firmware.py`: port it first, or port them together.\"\n      ]\n    },\n    {\n      \"id\": \"recording.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"recording.py\"\n      ],\n      \"loc\": 33,\n      \"wave\": 0,\n      \"readiness\": 95,\n      \"status\": \"caution\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 4,\n          \"samples\": [\n            \"recording.py:6\",\n            \"recording.py:10\",\n            \"recording.py:25\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 3,\n          \"samples\": [\n            \"recording.py:12\",\n            \"recording.py:23\",\n            \"recording.py:27\"\n          ]\n        }\n      ],\n      \"internal_deps\": [],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 1,\n      \"density\": 6.1,\n      \"priority\": 72,\n      \"exports\": 1,\n      \"bridgeable\": 0,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.\",\n        \"Leaf: imports no other unit.\"\n      ]\n    },\n    {\n      \"id\": \"validation.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"validation.py\"\n      ],\n      \"loc\": 121,\n      \"wave\": 6,\n      \"readiness\": 81,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 1,\n          \"samples\": [\n            \"validation.py:81\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 2,\n          \"samples\": [\n            \"validation.py:12\",\n            \"validation.py:56\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 9,\n          \"samples\": [\n            \"validation.py:16\",\n            \"validation.py:60\",\n            \"validation.py:71\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 1,\n          \"samples\": [\n            \"validation.py:31\"\n          ]\n        }\n      ],\n      \"internal_deps\": [\n        \"action_messages.py\",\n        \"file_dialog.py\",\n        \"native.py\",\n        \"protocol.py\",\n        \"win32ui.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [\n        \"win32con\",\n        \"win32gui\"\n      ],\n      \"direct_tests\": 0,\n      \"fan_in\": 1,\n      \"density\": 10.7,\n      \"priority\": 78,\n      \"exports\": 2,\n      \"bridgeable\": 1,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"2 PyPI dependencies not in the crate table: check them by hand.\",\n        \"1 import uses aliases or virtual modules and was not followed.\",\n        \"Import cycle with native.py: port them together.\",\n        \"Imports `action_messages.py`, `file_dialog.py`, `native.py`, `protocol.py`, `win32ui.py`: port them first, or port them together.\"\n      ]\n    },\n    {\n      \"id\": \"win32ui.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"win32ui.py\"\n      ],\n      \"loc\": 100,\n      \"wave\": 0,\n      \"readiness\": 49,\n      \"status\": \"caution\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"monkeypatching\",\n          \"severity\": \"high\",\n          \"count\": 16,\n          \"samples\": [\n            \"win32ui.py:14\",\n            \"win32ui.py:15\",\n            \"win32ui.py:16\"\n          ]\n        },\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 1,\n          \"samples\": [\n            \"win32ui.py:103\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 16,\n          \"samples\": [\n            \"win32ui.py:57\",\n            \"win32ui.py:65\",\n            \"win32ui.py:66\"\n          ]\n        },\n        {\n          \"risk\": \"class-inheritance\",\n          \"severity\": \"medium\",\n          \"count\": 6,\n          \"samples\": [\n            \"win32ui.py:31\",\n            \"win32ui.py:33\",\n            \"win32ui.py:36\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 2,\n          \"samples\": [\n            \"win32ui.py:59\",\n            \"win32ui.py:94\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 3,\n          \"samples\": [\n            \"win32ui.py:52\",\n            \"win32ui.py:55\",\n            \"win32ui.py:62\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 2,\n          \"samples\": [\n            \"win32ui.py:86\"\n          ]\n        }\n      ],\n      \"internal_deps\": [],\n      \"workspace_deps\": [],\n      \"external_deps\": [\n        \"win32con\",\n        \"win32gui\"\n      ],\n      \"direct_tests\": 0,\n      \"fan_in\": 2,\n      \"density\": 4.0,\n      \"priority\": 48,\n      \"exports\": 22,\n      \"bridgeable\": 7,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"2 PyPI dependencies not in the crate table: check them by hand.\",\n        \"Leaf: imports no other unit.\"\n      ]\n    },\n    {\n      \"id\": \"worker.py\",\n      \"package\": \"FD_python\",\n      \"files\": [\n        \"worker.py\"\n      ],\n      \"loc\": 616,\n      \"wave\": 5,\n      \"readiness\": 64,\n      \"status\": \"ready\",\n      \"bridge\": \"pyo3\",\n      \"platforms\": [],\n      \"risks\": [\n        {\n          \"risk\": \"string-offsets\",\n          \"severity\": \"high\",\n          \"count\": 1,\n          \"samples\": [\n            \"worker.py:269\"\n          ]\n        },\n        {\n          \"risk\": \"dynamic-typing\",\n          \"severity\": \"medium\",\n          \"count\": 16,\n          \"samples\": [\n            \"worker.py:50\",\n            \"worker.py:65\",\n            \"worker.py:75\"\n          ]\n        },\n        {\n          \"risk\": \"division-semantics\",\n          \"severity\": \"medium\",\n          \"count\": 3,\n          \"samples\": [\n            \"worker.py:77\",\n            \"worker.py:541\",\n            \"worker.py:572\"\n          ]\n        },\n        {\n          \"risk\": \"concurrency\",\n          \"severity\": \"medium\",\n          \"count\": 1,\n          \"samples\": [\n            \"worker.py:581\"\n          ]\n        },\n        {\n          \"risk\": \"exceptions\",\n          \"severity\": \"low\",\n          \"count\": 47,\n          \"samples\": [\n            \"worker.py:76\",\n            \"worker.py:149\",\n            \"worker.py:151\"\n          ]\n        },\n        {\n          \"risk\": \"number-semantics\",\n          \"severity\": \"low\",\n          \"count\": 1,\n          \"samples\": [\n            \"worker.py:72\"\n          ]\n        }\n      ],\n      \"internal_deps\": [\n        \"communication.py\",\n        \"config_store.py\",\n        \"device.py\",\n        \"firmware.py\",\n        \"formats.py\",\n        \"parameters.py\",\n        \"protocol.py\"\n      ],\n      \"workspace_deps\": [],\n      \"external_deps\": [],\n      \"direct_tests\": 0,\n      \"fan_in\": 1,\n      \"density\": 1.6,\n      \"priority\": 47,\n      \"exports\": 8,\n      \"bridgeable\": 3,\n      \"parse_errors\": 0,\n      \"notes\": [\n        \"1 import uses aliases or virtual modules and was not followed.\",\n        \"Imports `communication.py`, `config_store.py`, `device.py`, `firmware.py`, `formats.py`, `parameters.py`, `protocol.py`: port them first, or port them together.\"\n      ]\n    }\n  ],\n  \"start_here\": [\n    \"validation.py\",\n    \"evidence/live-com5-20261116/\",\n    \"evidence/protocol-check/\",\n    \"evidence/\",\n    \"evidence/firmware-check/\",\n    \"graphics.py\",\n    \"config_store.py\",\n    \"communication.py\",\n    \"action_messages.py\",\n    \"file_dialog.py\"\n  ],\n  \"dependencies\": [\n    {\n      \"name\": \"win32gui\",\n      \"used_by\": 6,\n      \"crates\": null,\n      \"fit\": \"unknown\",\n      \"note\": \"\"\n    },\n    {\n      \"name\": \"fd-python\",\n      \"used_by\": 5,\n      \"crates\": null,\n      \"fit\": \"unknown\",\n      \"note\": \"\"\n    },\n    {\n      \"name\": \"pefile\",\n      \"used_by\": 3,\n      \"crates\": null,\n      \"fit\": \"unknown\",\n      \"note\": \"\"\n    },\n    {\n      \"name\": \"unicorn\",\n      \"used_by\": 3,\n      \"crates\": null,\n      \"fit\": \"unknown\",\n      \"note\": \"\"\n    },\n    {\n      \"name\": \"win32con\",\n      \"used_by\": 3,\n      \"crates\": null,\n      \"fit\": \"unknown\",\n      \"note\": \"\"\n    },\n    {\n      \"name\": \"serial\",\n      \"used_by\": 1,\n      \"crates\": null,\n      \"fit\": \"unknown\",\n      \"note\": \"\"\n    }\n  ],\n  \"whole_app\": {\n    \"shape\": \"server\",\n    \"entry_points\": [\n      {\n        \"kind\": \"cli\",\n        \"path\": \"launcher.py\",\n        \"evidence\": \"`if __name__ == '__main__'` at launcher.py:6\"\n      },\n      {\n        \"kind\": \"server\",\n        \"path\": \"native.py\",\n        \"evidence\": \"`app.run(` at native.py:561\"\n      }\n    ],\n    \"dependencies\": [\n      {\n        \"name\": \"pytest\",\n        \"names\": [\n          \"pytest\"\n        ],\n        \"declared\": true,\n        \"used_by\": 0,\n        \"crates\": \"-\",\n        \"fit\": \"none\",\n        \"note\": \"Tooling, not runtime.\"\n      },\n      {\n        \"name\": \"win32gui\",\n        \"names\": [\n          \"win32gui\"\n        ],\n        \"declared\": false,\n        \"used_by\": 6,\n        \"crates\": null,\n        \"fit\": \"unknown\",\n        \"note\": \"\"\n      },\n      {\n        \"name\": \"fd-python\",\n        \"names\": [\n          \"fd-python\"\n        ],\n        \"declared\": false,\n        \"used_by\": 5,\n        \"crates\": null,\n        \"fit\": \"unknown\",\n        \"note\": \"\"\n      },\n      {\n        \"name\": \"pefile\",\n        \"names\": [\n          \"pefile\"\n        ],\n        \"declared\": false,\n        \"used_by\": 3,\n        \"crates\": null,\n        \"fit\": \"unknown\",\n        \"note\": \"\"\n      },\n      {\n        \"name\": \"unicorn\",\n        \"names\": [\n          \"unicorn\"\n        ],\n        \"declared\": false,\n        \"used_by\": 3,\n        \"crates\": null,\n        \"fit\": \"unknown\",\n        \"note\": \"\"\n      },\n      {\n        \"name\": \"win32con\",\n        \"names\": [\n          \"win32con\"\n        ],\n        \"declared\": false,\n        \"used_by\": 3,\n        \"crates\": null,\n        \"fit\": \"unknown\",\n        \"note\": \"\"\n      },\n      {\n        \"name\": \"serial\",\n        \"names\": [\n          \"serial\"\n        ],\n        \"declared\": false,\n        \"used_by\": 1,\n        \"crates\": null,\n        \"fit\": \"unknown\",\n        \"note\": \"\"\n      },\n      {\n        \"name\": \"pyinstaller\",\n        \"names\": [\n          \"pyinstaller\"\n        ],\n        \"declared\": true,\n        \"used_by\": 0,\n        \"crates\": null,\n        \"fit\": \"unknown\",\n        \"note\": \"\"\n      },\n      {\n        \"name\": \"pyserial\",\n        \"names\": [\n          \"pyserial\"\n        ],\n        \"declared\": true,\n        \"used_by\": 0,\n        \"crates\": null,\n        \"fit\": \"unknown\",\n        \"note\": \"\"\n      },\n      {\n        \"name\": \"pywin32\",\n        \"names\": [\n          \"pywin32\"\n        ],\n        \"declared\": true,\n        \"used_by\": 0,\n        \"crates\": null,\n        \"fit\": \"unknown\",\n        \"note\": \"\"\n      }\n    ],\n    \"pieces\": [\n      {\n        \"wave\": 0,\n        \"units\": [\n          \"__init__.py\"\n        ],\n        \"loc\": 1,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 0,\n        \"units\": [\n          \"action_messages.py\"\n        ],\n        \"loc\": 23,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 0,\n        \"units\": [\n          \"evidence/\"\n        ],\n        \"loc\": 127,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 0,\n        \"units\": [\n          \"evidence/firmware-check/\"\n        ],\n        \"loc\": 129,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 0,\n        \"units\": [\n          \"evidence/live-com5-20261116/\"\n        ],\n        \"loc\": 150,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 0,\n        \"units\": [\n          \"evidence/protocol-check/\"\n        ],\n        \"loc\": 156,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 0,\n        \"units\": [\n          \"firmware.py\"\n        ],\n        \"loc\": 237,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 0,\n        \"units\": [\n          \"graphics.py\"\n        ],\n        \"loc\": 123,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 0,\n        \"units\": [\n          \"launcher.py\"\n        ],\n        \"loc\": 15,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 0,\n        \"units\": [\n          \"recording.py\"\n        ],\n        \"loc\": 33,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 0,\n        \"units\": [\n          \"win32ui.py\"\n        ],\n        \"loc\": 100,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 1,\n        \"units\": [\n          \"formats.py\"\n        ],\n        \"loc\": 191,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 1,\n        \"units\": [\n          \"protocol.py\"\n        ],\n        \"loc\": 401,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 2,\n        \"units\": [\n          \"catalog.py\"\n        ],\n        \"loc\": 198,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 2,\n        \"units\": [\n          \"communication.py\"\n        ],\n        \"loc\": 41,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 2,\n        \"units\": [\n          \"file_dialog.py\"\n        ],\n        \"loc\": 84,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 3,\n        \"units\": [\n          \"config_store.py\"\n        ],\n        \"loc\": 150,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 3,\n        \"units\": [\n          \"device.py\"\n        ],\n        \"loc\": 209,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 4,\n        \"units\": [\n          \"parameters.py\"\n        ],\n        \"loc\": 287,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 5,\n        \"units\": [\n          \"worker.py\"\n        ],\n        \"loc\": 616,\n        \"tangled\": false\n      },\n      {\n        \"wave\": 6,\n        \"units\": [\n          \"native.py\",\n          \"validation.py\"\n        ],\n        \"loc\": 674,\n        \"tangled\": true\n      },\n      {\n        \"wave\": 7,\n        \"units\": [\n          \"__main__.py\"\n        ],\n        \"loc\": 2,\n        \"tangled\": false\n      }\n    ],\n    \"decisions\": [\n      {\n        \"id\": \"D1\",\n        \"topic\": \"shape\",\n        \"question\": \"The app is a server, entered through launcher.py, native.py. Port every entry point, in that shape?\",\n        \"recommendation\": \"Yes: an axum front door (`app front-door`) takes the server over first\"\n      },\n      {\n        \"id\": \"D2\",\n        \"topic\": \"dependency pytest\",\n        \"question\": \"No crate does what pytest does (declared, no unit imports it; Tooling, not runtime). Reimplement what the app uses, or drop the feature?\",\n        \"recommendation\": \"Reimplement only the part the app uses, proved by its recorded cases\"\n      },\n      {\n        \"id\": \"D3\",\n        \"topic\": \"dependency win32gui\",\n        \"question\": \"Which crate replaces win32gui (used by 6 units)?\",\n        \"recommendation\": \"Research it against primary sources into rust/research/win32gui.md before porting what uses it\"\n      },\n      {\n        \"id\": \"D4\",\n        \"topic\": \"dependency fd-python\",\n        \"question\": \"Which crate replaces fd-python (used by 5 units)?\",\n        \"recommendation\": \"Research it against primary sources into rust/research/fd-python.md before porting what uses it\"\n      },\n      {\n        \"id\": \"D5\",\n        \"topic\": \"dependency pefile\",\n        \"question\": \"Which crate replaces pefile (used by 3 units)?\",\n        \"recommendation\": \"Research it against primary sources into rust/research/pefile.md before porting what uses it\"\n      },\n      {\n        \"id\": \"D6\",\n        \"topic\": \"dependency unicorn\",\n        \"question\": \"Which crate replaces unicorn (used by 3 units)?\",\n        \"recommendation\": \"Research it against primary sources into rust/research/unicorn.md before porting what uses it\"\n      },\n      {\n        \"id\": \"D7\",\n        \"topic\": \"dependency win32con\",\n        \"question\": \"Which crate replaces win32con (used by 3 units)?\",\n        \"recommendation\": \"Research it against primary sources into rust/research/win32con.md before porting what uses it\"\n      },\n      {\n        \"id\": \"D8\",\n        \"topic\": \"dependency serial\",\n        \"question\": \"Which crate replaces serial (used by 1 unit)?\",\n        \"recommendation\": \"Research it against primary sources into rust/research/serial.md before porting what uses it\"\n      },\n      {\n        \"id\": \"D9\",\n        \"topic\": \"dependency pyinstaller\",\n        \"question\": \"Which crate replaces pyinstaller (declared, no unit imports it)?\",\n        \"recommendation\": \"Research it against primary sources into rust/research/pyinstaller.md before porting what uses it\"\n      },\n      {\n        \"id\": \"D10\",\n        \"topic\": \"dependency pyserial\",\n        \"question\": \"Which crate replaces pyserial (declared, no unit imports it)?\",\n        \"recommendation\": \"Research it against primary sources into rust/research/pyserial.md before porting what uses it\"\n      },\n      {\n        \"id\": \"D11\",\n        \"topic\": \"dependency pywin32\",\n        \"question\": \"Which crate replaces pywin32 (declared, no unit imports it)?\",\n        \"recommendation\": \"Research it against primary sources into rust/research/pywin32.md before porting what uses it\"\n      },\n      {\n        \"id\": \"D12\",\n        \"topic\": \"tangled units\",\n        \"question\": \"native.py, validation.py import each other (674 lines). Port them as one piece?\",\n        \"recommendation\": \"Yes: one piece in wave 6, no glue between its parts\"\n      }\n    ]\n  }\n}"
+    }
+  ],
+  "structuredContent": {
+    "schema": "rust-anything/analyze@1",
+    "language": "python",
+    "summary": {
+      "packages": 1,
+      "source_files": 28,
+      "test_files": 11,
+      "ui_files": 0,
+      "loc": 3947,
+      "units": 23,
+      "ready": 19,
+      "caution": 4,
+      "blocked": 0,
+      "keep": 0,
+      "parse_errors": 0
+    },
+    "packages": [
+      {
+        "name": "FD_python",
+        "dir": "",
+        "order": 1,
+        "runtime": "portable",
+        "workspace_deps": [],
+        "test_files": 11,
+        "units": [
+          "__init__.py",
+          "__main__.py",
+          "action_messages.py",
+          "catalog.py",
+          "communication.py",
+          "config_store.py",
+          "device.py",
+          "evidence/",
+          "evidence/firmware-check/",
+          "evidence/live-com5-20261116/",
+          "evidence/protocol-check/",
+          "file_dialog.py",
+          "firmware.py",
+          "formats.py",
+          "graphics.py",
+          "launcher.py",
+          "native.py",
+          "parameters.py",
+          "protocol.py",
+          "recording.py",
+          "validation.py",
+          "win32ui.py",
+          "worker.py"
+        ]
+      }
+    ],
+    "units": [
+      {
+        "id": "__init__.py",
+        "package": "FD_python",
+        "files": [
+          "__init__.py"
+        ],
+        "loc": 1,
+        "wave": 0,
+        "readiness": 100,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [],
+        "internal_deps": [],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 0,
+        "density": 0,
+        "priority": 58,
+        "exports": 0,
+        "bridgeable": 0,
+        "parse_errors": 0,
+        "notes": [
+          "Leaf: imports no other unit."
+        ]
+      },
+      {
+        "id": "__main__.py",
+        "package": "FD_python",
+        "files": [
+          "__main__.py"
+        ],
+        "loc": 2,
+        "wave": 7,
+        "readiness": 100,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [],
+        "internal_deps": [
+          "native.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 0,
+        "density": 0,
+        "priority": 58,
+        "exports": 0,
+        "bridgeable": 0,
+        "parse_errors": 0,
+        "notes": [
+          "Imports `native.py`: port it first, or port them together."
+        ]
+      },
+      {
+        "id": "action_messages.py",
+        "package": "FD_python",
+        "files": [
+          "action_messages.py"
+        ],
+        "loc": 23,
+        "wave": 0,
+        "readiness": 95,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 2,
+            "samples": [
+              "action_messages.py:9",
+              "action_messages.py:14"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 1,
+            "samples": [
+              "action_messages.py:12"
+            ]
+          }
+        ],
+        "internal_deps": [],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 2,
+        "density": 0,
+        "priority": 58,
+        "exports": 2,
+        "bridgeable": 1,
+        "parse_errors": 0,
+        "notes": [
+          "Leaf: imports no other unit."
+        ]
+      },
+      {
+        "id": "catalog.py",
+        "package": "FD_python",
+        "files": [
+          "catalog.py"
+        ],
+        "loc": 198,
+        "wave": 2,
+        "readiness": 65,
+        "status": "caution",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 4,
+            "samples": [
+              "catalog.py:177",
+              "catalog.py:184",
+              "catalog.py:187"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 18,
+            "samples": [
+              "catalog.py:7",
+              "catalog.py:16",
+              "catalog.py:48"
+            ]
+          },
+          {
+            "risk": "integer-semantics",
+            "severity": "medium",
+            "count": 9,
+            "samples": [
+              "catalog.py:17",
+              "catalog.py:18",
+              "catalog.py:54"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 22,
+            "samples": [
+              "catalog.py:9",
+              "catalog.py:12",
+              "catalog.py:60"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 12,
+            "samples": [
+              "catalog.py:17",
+              "catalog.py:18",
+              "catalog.py:35"
+            ]
+          }
+        ],
+        "internal_deps": [
+          "protocol.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 2,
+        "density": 6.1,
+        "priority": 58,
+        "exports": 5,
+        "bridgeable": 0,
+        "parse_errors": 0,
+        "notes": [
+          "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+          "Imports `protocol.py`: port it first, or port them together."
+        ]
+      },
+      {
+        "id": "communication.py",
+        "package": "FD_python",
+        "files": [
+          "communication.py"
+        ],
+        "loc": 41,
+        "wave": 2,
+        "readiness": 88,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 5,
+            "samples": [
+              "communication.py:16",
+              "communication.py:27",
+              "communication.py:31"
+            ]
+          },
+          {
+            "risk": "integer-semantics",
+            "severity": "medium",
+            "count": 2,
+            "samples": [
+              "communication.py:19",
+              "communication.py:21"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 2,
+            "samples": [
+              "communication.py:24",
+              "communication.py:48"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 3,
+            "samples": [
+              "communication.py:34",
+              "communication.py:40",
+              "communication.py:44"
+            ]
+          }
+        ],
+        "internal_deps": [
+          "protocol.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 1,
+        "density": 2.4,
+        "priority": 61,
+        "exports": 5,
+        "bridgeable": 2,
+        "parse_errors": 0,
+        "notes": [
+          "Imports `protocol.py`: port it first, or port them together."
+        ]
+      },
+      {
+        "id": "config_store.py",
+        "package": "FD_python",
+        "files": [
+          "config_store.py"
+        ],
+        "loc": 150,
+        "wave": 3,
+        "readiness": 83,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 19,
+            "samples": [
+              "config_store.py:27",
+              "config_store.py:42",
+              "config_store.py:54"
+            ]
+          },
+          {
+            "risk": "class-inheritance",
+            "severity": "medium",
+            "count": 1,
+            "samples": [
+              "config_store.py:13"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 15,
+            "samples": [
+              "config_store.py:37",
+              "config_store.py:46",
+              "config_store.py:71"
+            ]
+          }
+        ],
+        "internal_deps": [
+          "catalog.py",
+          "firmware.py",
+          "formats.py",
+          "protocol.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 2,
+        "density": 3.3,
+        "priority": 66,
+        "exports": 9,
+        "bridgeable": 4,
+        "parse_errors": 0,
+        "notes": [
+          "Imports `catalog.py`, `firmware.py`, `formats.py`, `protocol.py`: port them first, or port them together."
+        ]
+      },
+      {
+        "id": "device.py",
+        "package": "FD_python",
+        "files": [
+          "device.py"
+        ],
+        "loc": 209,
+        "wave": 3,
+        "readiness": 58,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 6,
+            "samples": [
+              "device.py:40",
+              "device.py:95",
+              "device.py:99"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 28,
+            "samples": [
+              "device.py:34",
+              "device.py:47",
+              "device.py:51"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 6,
+            "samples": [
+              "device.py:41",
+              "device.py:43"
+            ]
+          },
+          {
+            "risk": "integer-semantics",
+            "severity": "medium",
+            "count": 3,
+            "samples": [
+              "device.py:108",
+              "device.py:154",
+              "device.py:156"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 23,
+            "samples": [
+              "device.py:42",
+              "device.py:44",
+              "device.py:55"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 4,
+            "samples": [
+              "device.py:109",
+              "device.py:156",
+              "device.py:162"
+            ]
+          }
+        ],
+        "internal_deps": [
+          "catalog.py",
+          "protocol.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 3,
+        "density": 7.2,
+        "priority": 55,
+        "exports": 20,
+        "bridgeable": 14,
+        "parse_errors": 0,
+        "notes": [
+          "Imports `catalog.py`, `protocol.py`: port them first, or port them together."
+        ]
+      },
+      {
+        "id": "evidence/",
+        "package": "FD_python",
+        "files": [
+          "evidence/id_collision_original.py",
+          "evidence/review_native.py"
+        ],
+        "loc": 127,
+        "wave": 0,
+        "readiness": 78,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 2,
+            "samples": [
+              "evidence/id_collision_original.py:29",
+              "evidence/review_native.py:42"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 5,
+            "samples": [
+              "evidence/id_collision_original.py:58",
+              "evidence/review_native.py:17",
+              "evidence/review_native.py:22"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 2,
+            "samples": [
+              "evidence/id_collision_original.py:24",
+              "evidence/id_collision_original.py:34"
+            ]
+          },
+          {
+            "risk": "clock-and-random",
+            "severity": "low",
+            "count": 1,
+            "samples": [
+              "evidence/id_collision_original.py:44"
+            ]
+          }
+        ],
+        "internal_deps": [],
+        "workspace_deps": [],
+        "external_deps": [
+          "fd-python",
+          "pefile",
+          "unicorn",
+          "win32gui"
+        ],
+        "direct_tests": 0,
+        "fan_in": 0,
+        "density": 8.7,
+        "priority": 74,
+        "exports": 1,
+        "bridgeable": 1,
+        "parse_errors": 0,
+        "notes": [
+          "4 PyPI dependencies not in the crate table: check them by hand.",
+          "Leaf: imports no other unit."
+        ]
+      },
+      {
+        "id": "evidence/firmware-check/",
+        "package": "FD_python",
+        "files": [
+          "evidence/firmware-check/compare.py",
+          "evidence/firmware-check/compare_loop.py"
+        ],
+        "loc": 129,
+        "wave": 0,
+        "readiness": 68,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 2,
+            "samples": [
+              "evidence/firmware-check/compare_loop.py:68"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 7,
+            "samples": [
+              "evidence/firmware-check/compare.py:21",
+              "evidence/firmware-check/compare_loop.py:12",
+              "evidence/firmware-check/compare_loop.py:14"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 4,
+            "samples": [
+              "evidence/firmware-check/compare.py:44",
+              "evidence/firmware-check/compare_loop.py:52",
+              "evidence/firmware-check/compare_loop.py:60"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 3,
+            "samples": [
+              "evidence/firmware-check/compare.py:15",
+              "evidence/firmware-check/compare_loop.py:28",
+              "evidence/firmware-check/compare_loop.py:32"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 2,
+            "samples": [
+              "evidence/firmware-check/compare_loop.py:23",
+              "evidence/firmware-check/compare_loop.py:63"
+            ]
+          },
+          {
+            "risk": "clock-and-random",
+            "severity": "low",
+            "count": 1,
+            "samples": [
+              "evidence/firmware-check/compare.py:34"
+            ]
+          }
+        ],
+        "internal_deps": [],
+        "workspace_deps": [],
+        "external_deps": [
+          "fd-python",
+          "pefile",
+          "unicorn"
+        ],
+        "direct_tests": 0,
+        "fan_in": 0,
+        "density": 12.4,
+        "priority": 73,
+        "exports": 5,
+        "bridgeable": 1,
+        "parse_errors": 0,
+        "notes": [
+          "3 PyPI dependencies not in the crate table: check them by hand.",
+          "Leaf: imports no other unit."
+        ]
+      },
+      {
+        "id": "evidence/live-com5-20261116/",
+        "package": "FD_python",
+        "files": [
+          "evidence/live-com5-20261116/python_live.py",
+          "evidence/live-com5-20261116/python_native_scan.py",
+          "evidence/live-com5-20261116/python_scan.py"
+        ],
+        "loc": 150,
+        "wave": 0,
+        "readiness": 75,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 4,
+            "samples": [
+              "evidence/live-com5-20261116/python_live.py:21",
+              "evidence/live-com5-20261116/python_live.py:45",
+              "evidence/live-com5-20261116/python_scan.py:21"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 4,
+            "samples": [
+              "evidence/live-com5-20261116/python_live.py:18",
+              "evidence/live-com5-20261116/python_live.py:19",
+              "evidence/live-com5-20261116/python_live.py:24"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 4,
+            "samples": [
+              "evidence/live-com5-20261116/python_live.py:22",
+              "evidence/live-com5-20261116/python_live.py:33"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 6,
+            "samples": [
+              "evidence/live-com5-20261116/python_live.py:14",
+              "evidence/live-com5-20261116/python_live.py:39",
+              "evidence/live-com5-20261116/python_live.py:65"
+            ]
+          }
+        ],
+        "internal_deps": [],
+        "workspace_deps": [],
+        "external_deps": [
+          "fd-python"
+        ],
+        "direct_tests": 0,
+        "fan_in": 0,
+        "density": 13.3,
+        "priority": 76,
+        "exports": 2,
+        "bridgeable": 1,
+        "parse_errors": 0,
+        "notes": [
+          "1 PyPI dependency not in the crate table: check it by hand.",
+          "Leaf: imports no other unit."
+        ]
+      },
+      {
+        "id": "evidence/protocol-check/",
+        "package": "FD_python",
+        "files": [
+          "evidence/protocol-check/compare_device.py",
+          "evidence/protocol-check/compare_original.py"
+        ],
+        "loc": 156,
+        "wave": 0,
+        "readiness": 66,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 5,
+            "samples": [
+              "evidence/protocol-check/compare_device.py:19",
+              "evidence/protocol-check/compare_device.py:43",
+              "evidence/protocol-check/compare_original.py:64"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 8,
+            "samples": [
+              "evidence/protocol-check/compare_device.py:13",
+              "evidence/protocol-check/compare_device.py:30",
+              "evidence/protocol-check/compare_device.py:32"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 9,
+            "samples": [
+              "evidence/protocol-check/compare_device.py:26",
+              "evidence/protocol-check/compare_device.py:31",
+              "evidence/protocol-check/compare_device.py:39"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 3,
+            "samples": [
+              "evidence/protocol-check/compare_device.py:49",
+              "evidence/protocol-check/compare_device.py:51",
+              "evidence/protocol-check/compare_original.py:67"
+            ]
+          },
+          {
+            "risk": "clock-and-random",
+            "severity": "low",
+            "count": 2,
+            "samples": [
+              "evidence/protocol-check/compare_device.py:72",
+              "evidence/protocol-check/compare_original.py:36"
+            ]
+          }
+        ],
+        "internal_deps": [],
+        "workspace_deps": [],
+        "external_deps": [
+          "fd-python",
+          "pefile",
+          "unicorn"
+        ],
+        "direct_tests": 0,
+        "fan_in": 0,
+        "density": 23.1,
+        "priority": 75,
+        "exports": 9,
+        "bridgeable": 3,
+        "parse_errors": 0,
+        "notes": [
+          "3 PyPI dependencies not in the crate table: check them by hand.",
+          "Leaf: imports no other unit."
+        ]
+      },
+      {
+        "id": "file_dialog.py",
+        "package": "FD_python",
+        "files": [
+          "file_dialog.py"
+        ],
+        "loc": 84,
+        "wave": 2,
+        "readiness": 72,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "monkeypatching",
+            "severity": "high",
+            "count": 7,
+            "samples": [
+              "file_dialog.py:13",
+              "file_dialog.py:14",
+              "file_dialog.py:15"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 6,
+            "samples": [
+              "file_dialog.py:29",
+              "file_dialog.py:41",
+              "file_dialog.py:46"
+            ]
+          },
+          {
+            "risk": "generators",
+            "severity": "medium",
+            "count": 2,
+            "samples": [
+              "file_dialog.py:64"
+            ]
+          },
+          {
+            "risk": "class-inheritance",
+            "severity": "medium",
+            "count": 1,
+            "samples": [
+              "file_dialog.py:26"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 4,
+            "samples": [
+              "file_dialog.py:48",
+              "file_dialog.py:54",
+              "file_dialog.py:79"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 4,
+            "samples": [
+              "file_dialog.py:23",
+              "file_dialog.py:52",
+              "file_dialog.py:82"
+            ]
+          }
+        ],
+        "internal_deps": [
+          "firmware.py",
+          "protocol.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 2,
+        "density": 2.4,
+        "priority": 58,
+        "exports": 5,
+        "bridgeable": 3,
+        "parse_errors": 0,
+        "notes": [
+          "Imports `firmware.py`, `protocol.py`: port them first, or port them together."
+        ]
+      },
+      {
+        "id": "firmware.py",
+        "package": "FD_python",
+        "files": [
+          "firmware.py"
+        ],
+        "loc": 237,
+        "wave": 0,
+        "readiness": 56,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 6,
+            "samples": [
+              "firmware.py:59",
+              "firmware.py:60",
+              "firmware.py:61"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 24,
+            "samples": [
+              "firmware.py:48",
+              "firmware.py:52",
+              "firmware.py:56"
+            ]
+          },
+          {
+            "risk": "class-inheritance",
+            "severity": "medium",
+            "count": 5,
+            "samples": [
+              "firmware.py:22",
+              "firmware.py:44",
+              "firmware.py:187"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 1,
+            "samples": [
+              "firmware.py:125"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 30,
+            "samples": [
+              "firmware.py:55",
+              "firmware.py:57",
+              "firmware.py:69"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 2,
+            "samples": [
+              "firmware.py:59",
+              "firmware.py:140"
+            ]
+          }
+        ],
+        "internal_deps": [],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 6,
+        "density": 4.6,
+        "priority": 50,
+        "exports": 11,
+        "bridgeable": 6,
+        "parse_errors": 0,
+        "notes": [
+          "Leaf: imports no other unit."
+        ]
+      },
+      {
+        "id": "formats.py",
+        "package": "FD_python",
+        "files": [
+          "formats.py"
+        ],
+        "loc": 191,
+        "wave": 1,
+        "readiness": 54,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 8,
+            "samples": [
+              "formats.py:42",
+              "formats.py:43",
+              "formats.py:46"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 16,
+            "samples": [
+              "formats.py:17",
+              "formats.py:34",
+              "formats.py:77"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 9,
+            "samples": [
+              "formats.py:40",
+              "formats.py:44",
+              "formats.py:156"
+            ]
+          },
+          {
+            "risk": "integer-semantics",
+            "severity": "medium",
+            "count": 2,
+            "samples": [
+              "formats.py:212"
+            ]
+          },
+          {
+            "risk": "class-inheritance",
+            "severity": "medium",
+            "count": 1,
+            "samples": [
+              "formats.py:71"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 32,
+            "samples": [
+              "formats.py:22",
+              "formats.py:26",
+              "formats.py:30"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 3,
+            "samples": [
+              "formats.py:165",
+              "formats.py:166",
+              "formats.py:167"
+            ]
+          }
+        ],
+        "internal_deps": [
+          "firmware.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 4,
+        "density": 9.4,
+        "priority": 55,
+        "exports": 7,
+        "bridgeable": 2,
+        "parse_errors": 0,
+        "notes": [
+          "Imports `firmware.py`: port it first, or port them together."
+        ]
+      },
+      {
+        "id": "graphics.py",
+        "package": "FD_python",
+        "files": [
+          "graphics.py"
+        ],
+        "loc": 123,
+        "wave": 0,
+        "readiness": 71,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "monkeypatching",
+            "severity": "high",
+            "count": 6,
+            "samples": [
+              "graphics.py:7",
+              "graphics.py:8",
+              "graphics.py:9"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 10,
+            "samples": [
+              "graphics.py:13",
+              "graphics.py:17",
+              "graphics.py:27"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 3,
+            "samples": [
+              "graphics.py:56",
+              "graphics.py:69",
+              "graphics.py:82"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 4,
+            "samples": [
+              "graphics.py:46",
+              "graphics.py:63",
+              "graphics.py:65"
+            ]
+          }
+        ],
+        "internal_deps": [],
+        "workspace_deps": [],
+        "external_deps": [
+          "win32gui"
+        ],
+        "direct_tests": 0,
+        "fan_in": 1,
+        "density": 7.3,
+        "priority": 67,
+        "exports": 6,
+        "bridgeable": 2,
+        "parse_errors": 0,
+        "notes": [
+          "1 PyPI dependency not in the crate table: check it by hand.",
+          "Leaf: imports no other unit."
+        ]
+      },
+      {
+        "id": "launcher.py",
+        "package": "FD_python",
+        "files": [
+          "launcher.py"
+        ],
+        "loc": 15,
+        "wave": 0,
+        "readiness": 92,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 1,
+            "samples": [
+              "launcher.py:4"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 2,
+            "samples": [
+              "launcher.py:7",
+              "launcher.py:15"
+            ]
+          }
+        ],
+        "internal_deps": [],
+        "workspace_deps": [],
+        "external_deps": [
+          "fd-python",
+          "win32gui"
+        ],
+        "direct_tests": 0,
+        "fan_in": 0,
+        "density": 0,
+        "priority": 56,
+        "exports": 0,
+        "bridgeable": 0,
+        "parse_errors": 0,
+        "notes": [
+          "2 PyPI dependencies not in the crate table: check them by hand.",
+          "Leaf: imports no other unit."
+        ]
+      },
+      {
+        "id": "native.py",
+        "package": "FD_python",
+        "files": [
+          "native.py"
+        ],
+        "loc": 553,
+        "wave": 6,
+        "readiness": 54,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 2,
+            "samples": [
+              "native.py:312",
+              "native.py:321"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 21,
+            "samples": [
+              "native.py:34",
+              "native.py:57",
+              "native.py:58"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 3,
+            "samples": [
+              "native.py:357",
+              "native.py:358"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 18,
+            "samples": [
+              "native.py:28",
+              "native.py:97",
+              "native.py:170"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 10,
+            "samples": [
+              "native.py:35",
+              "native.py:59",
+              "native.py:66"
+            ]
+          }
+        ],
+        "internal_deps": [
+          "action_messages.py",
+          "config_store.py",
+          "device.py",
+          "file_dialog.py",
+          "firmware.py",
+          "formats.py",
+          "graphics.py",
+          "parameters.py",
+          "protocol.py",
+          "recording.py",
+          "validation.py",
+          "win32ui.py",
+          "worker.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [
+          "win32con",
+          "win32gui"
+        ],
+        "direct_tests": 0,
+        "fan_in": 2,
+        "density": 7.1,
+        "priority": 58,
+        "exports": 4,
+        "bridgeable": 2,
+        "parse_errors": 0,
+        "notes": [
+          "2 PyPI dependencies not in the crate table: check them by hand.",
+          "1 import uses aliases or virtual modules and was not followed.",
+          "Import cycle with validation.py: port them together.",
+          "Imports `action_messages.py`, `config_store.py`, `device.py`, `file_dialog.py`, `firmware.py`, `formats.py`, `graphics.py`, `parameters.py`, `protocol.py`, `recording.py`, `validation.py`, `win32ui.py`, `worker.py`: port them first, or port them together."
+        ]
+      },
+      {
+        "id": "parameters.py",
+        "package": "FD_python",
+        "files": [
+          "parameters.py"
+        ],
+        "loc": 287,
+        "wave": 4,
+        "readiness": 57,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 5,
+            "samples": [
+              "parameters.py:71",
+              "parameters.py:134",
+              "parameters.py:162"
+            ]
+          },
+          {
+            "risk": "unordered-iteration",
+            "severity": "high",
+            "count": 3,
+            "samples": [
+              "parameters.py:36",
+              "parameters.py:102"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 28,
+            "samples": [
+              "parameters.py:9",
+              "parameters.py:13",
+              "parameters.py:17"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 1,
+            "samples": [
+              "parameters.py:159"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 24,
+            "samples": [
+              "parameters.py:31",
+              "parameters.py:43",
+              "parameters.py:53"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 6,
+            "samples": [
+              "parameters.py:29",
+              "parameters.py:30",
+              "parameters.py:32"
+            ]
+          }
+        ],
+        "internal_deps": [
+          "device.py",
+          "formats.py",
+          "protocol.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 2,
+        "density": 7.3,
+        "priority": 57,
+        "exports": 28,
+        "bridgeable": 20,
+        "parse_errors": 0,
+        "notes": [
+          "Imports `device.py`, `formats.py`, `protocol.py`: port them first, or port them together."
+        ]
+      },
+      {
+        "id": "protocol.py",
+        "package": "FD_python",
+        "files": [
+          "protocol.py"
+        ],
+        "loc": 401,
+        "wave": 1,
+        "readiness": 24,
+        "status": "caution",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 16,
+            "samples": [
+              "protocol.py:48",
+              "protocol.py:83",
+              "protocol.py:89"
+            ]
+          },
+          {
+            "risk": "unordered-iteration",
+            "severity": "high",
+            "count": 3,
+            "samples": [
+              "protocol.py:72",
+              "protocol.py:168",
+              "protocol.py:205"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 51,
+            "samples": [
+              "protocol.py:21",
+              "protocol.py:22",
+              "protocol.py:26"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 5,
+            "samples": [
+              "protocol.py:70",
+              "protocol.py:126",
+              "protocol.py:128"
+            ]
+          },
+          {
+            "risk": "class-inheritance",
+            "severity": "medium",
+            "count": 2,
+            "samples": [
+              "protocol.py:9",
+              "protocol.py:15"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 52,
+            "samples": [
+              "protocol.py:23",
+              "protocol.py:38",
+              "protocol.py:46"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 8,
+            "samples": [
+              "protocol.py:48",
+              "protocol.py:89",
+              "protocol.py:97"
+            ]
+          }
+        ],
+        "internal_deps": [
+          "firmware.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [
+          "serial"
+        ],
+        "direct_tests": 0,
+        "fan_in": 9,
+        "density": 7,
+        "priority": 36,
+        "exports": 15,
+        "bridgeable": 11,
+        "parse_errors": 0,
+        "notes": [
+          "1 PyPI dependency not in the crate table: check it by hand.",
+          "Imports `firmware.py`: port it first, or port them together."
+        ]
+      },
+      {
+        "id": "recording.py",
+        "package": "FD_python",
+        "files": [
+          "recording.py"
+        ],
+        "loc": 33,
+        "wave": 0,
+        "readiness": 95,
+        "status": "caution",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 4,
+            "samples": [
+              "recording.py:6",
+              "recording.py:10",
+              "recording.py:25"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 3,
+            "samples": [
+              "recording.py:12",
+              "recording.py:23",
+              "recording.py:27"
+            ]
+          }
+        ],
+        "internal_deps": [],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 1,
+        "density": 6.1,
+        "priority": 72,
+        "exports": 1,
+        "bridgeable": 0,
+        "parse_errors": 0,
+        "notes": [
+          "Every export is JS-shaped (functions, plugin objects, iterators): porting the logic means adding a data-only function, an API change.",
+          "Leaf: imports no other unit."
+        ]
+      },
+      {
+        "id": "validation.py",
+        "package": "FD_python",
+        "files": [
+          "validation.py"
+        ],
+        "loc": 121,
+        "wave": 6,
+        "readiness": 81,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 1,
+            "samples": [
+              "validation.py:81"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 2,
+            "samples": [
+              "validation.py:12",
+              "validation.py:56"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 9,
+            "samples": [
+              "validation.py:16",
+              "validation.py:60",
+              "validation.py:71"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 1,
+            "samples": [
+              "validation.py:31"
+            ]
+          }
+        ],
+        "internal_deps": [
+          "action_messages.py",
+          "file_dialog.py",
+          "native.py",
+          "protocol.py",
+          "win32ui.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [
+          "win32con",
+          "win32gui"
+        ],
+        "direct_tests": 0,
+        "fan_in": 1,
+        "density": 10.7,
+        "priority": 78,
+        "exports": 2,
+        "bridgeable": 1,
+        "parse_errors": 0,
+        "notes": [
+          "2 PyPI dependencies not in the crate table: check them by hand.",
+          "1 import uses aliases or virtual modules and was not followed.",
+          "Import cycle with native.py: port them together.",
+          "Imports `action_messages.py`, `file_dialog.py`, `native.py`, `protocol.py`, `win32ui.py`: port them first, or port them together."
+        ]
+      },
+      {
+        "id": "win32ui.py",
+        "package": "FD_python",
+        "files": [
+          "win32ui.py"
+        ],
+        "loc": 100,
+        "wave": 0,
+        "readiness": 49,
+        "status": "caution",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "monkeypatching",
+            "severity": "high",
+            "count": 16,
+            "samples": [
+              "win32ui.py:14",
+              "win32ui.py:15",
+              "win32ui.py:16"
+            ]
+          },
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 1,
+            "samples": [
+              "win32ui.py:103"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 16,
+            "samples": [
+              "win32ui.py:57",
+              "win32ui.py:65",
+              "win32ui.py:66"
+            ]
+          },
+          {
+            "risk": "class-inheritance",
+            "severity": "medium",
+            "count": 6,
+            "samples": [
+              "win32ui.py:31",
+              "win32ui.py:33",
+              "win32ui.py:36"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 2,
+            "samples": [
+              "win32ui.py:59",
+              "win32ui.py:94"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 3,
+            "samples": [
+              "win32ui.py:52",
+              "win32ui.py:55",
+              "win32ui.py:62"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 2,
+            "samples": [
+              "win32ui.py:86"
+            ]
+          }
+        ],
+        "internal_deps": [],
+        "workspace_deps": [],
+        "external_deps": [
+          "win32con",
+          "win32gui"
+        ],
+        "direct_tests": 0,
+        "fan_in": 2,
+        "density": 4,
+        "priority": 48,
+        "exports": 22,
+        "bridgeable": 7,
+        "parse_errors": 0,
+        "notes": [
+          "2 PyPI dependencies not in the crate table: check them by hand.",
+          "Leaf: imports no other unit."
+        ]
+      },
+      {
+        "id": "worker.py",
+        "package": "FD_python",
+        "files": [
+          "worker.py"
+        ],
+        "loc": 616,
+        "wave": 5,
+        "readiness": 64,
+        "status": "ready",
+        "bridge": "pyo3",
+        "platforms": [],
+        "risks": [
+          {
+            "risk": "string-offsets",
+            "severity": "high",
+            "count": 1,
+            "samples": [
+              "worker.py:269"
+            ]
+          },
+          {
+            "risk": "dynamic-typing",
+            "severity": "medium",
+            "count": 16,
+            "samples": [
+              "worker.py:50",
+              "worker.py:65",
+              "worker.py:75"
+            ]
+          },
+          {
+            "risk": "division-semantics",
+            "severity": "medium",
+            "count": 3,
+            "samples": [
+              "worker.py:77",
+              "worker.py:541",
+              "worker.py:572"
+            ]
+          },
+          {
+            "risk": "concurrency",
+            "severity": "medium",
+            "count": 1,
+            "samples": [
+              "worker.py:581"
+            ]
+          },
+          {
+            "risk": "exceptions",
+            "severity": "low",
+            "count": 47,
+            "samples": [
+              "worker.py:76",
+              "worker.py:149",
+              "worker.py:151"
+            ]
+          },
+          {
+            "risk": "number-semantics",
+            "severity": "low",
+            "count": 1,
+            "samples": [
+              "worker.py:72"
+            ]
+          }
+        ],
+        "internal_deps": [
+          "communication.py",
+          "config_store.py",
+          "device.py",
+          "firmware.py",
+          "formats.py",
+          "parameters.py",
+          "protocol.py"
+        ],
+        "workspace_deps": [],
+        "external_deps": [],
+        "direct_tests": 0,
+        "fan_in": 1,
+        "density": 1.6,
+        "priority": 47,
+        "exports": 8,
+        "bridgeable": 3,
+        "parse_errors": 0,
+        "notes": [
+          "1 import uses aliases or virtual modules and was not followed.",
+          "Imports `communication.py`, `config_store.py`, `device.py`, `firmware.py`, `formats.py`, `parameters.py`, `protocol.py`: port them first, or port them together."
+        ]
+      }
+    ],
+    "start_here": [
+      "validation.py",
+      "evidence/live-com5-20261116/",
+      "evidence/protocol-check/",
+      "evidence/",
+      "evidence/firmware-check/",
+      "graphics.py",
+      "config_store.py",
+      "communication.py",
+      "action_messages.py",
+      "file_dialog.py"
+    ],
+    "dependencies": [
+      {
+        "name": "win32gui",
+        "used_by": 6,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "fd-python",
+        "used_by": 5,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "pefile",
+        "used_by": 3,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "unicorn",
+        "used_by": 3,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "win32con",
+        "used_by": 3,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      },
+      {
+        "name": "serial",
+        "used_by": 1,
+        "crates": null,
+        "fit": "unknown",
+        "note": ""
+      }
+    ],
+    "whole_app": {
+      "shape": "server",
+      "entry_points": [
+        {
+          "kind": "cli",
+          "path": "launcher.py",
+          "evidence": "`if __name__ == '__main__'` at launcher.py:6"
+        },
+        {
+          "kind": "server",
+          "path": "native.py",
+          "evidence": "`app.run(` at native.py:561"
+        }
+      ],
+      "dependencies": [
+        {
+          "name": "pytest",
+          "names": [
+            "pytest"
+          ],
+          "declared": true,
+          "used_by": 0,
+          "crates": "-",
+          "fit": "none",
+          "note": "Tooling, not runtime."
+        },
+        {
+          "name": "win32gui",
+          "names": [
+            "win32gui"
+          ],
+          "declared": false,
+          "used_by": 6,
+          "crates": null,
+          "fit": "unknown",
+          "note": ""
+        },
+        {
+          "name": "fd-python",
+          "names": [
+            "fd-python"
+          ],
+          "declared": false,
+          "used_by": 5,
+          "crates": null,
+          "fit": "unknown",
+          "note": ""
+        },
+        {
+          "name": "pefile",
+          "names": [
+            "pefile"
+          ],
+          "declared": false,
+          "used_by": 3,
+          "crates": null,
+          "fit": "unknown",
+          "note": ""
+        },
+        {
+          "name": "unicorn",
+          "names": [
+            "unicorn"
+          ],
+          "declared": false,
+          "used_by": 3,
+          "crates": null,
+          "fit": "unknown",
+          "note": ""
+        },
+        {
+          "name": "win32con",
+          "names": [
+            "win32con"
+          ],
+          "declared": false,
+          "used_by": 3,
+          "crates": null,
+          "fit": "unknown",
+          "note": ""
+        },
+        {
+          "name": "serial",
+          "names": [
+            "serial"
+          ],
+          "declared": false,
+          "used_by": 1,
+          "crates": null,
+          "fit": "unknown",
+          "note": ""
+        },
+        {
+          "name": "pyinstaller",
+          "names": [
+            "pyinstaller"
+          ],
+          "declared": true,
+          "used_by": 0,
+          "crates": null,
+          "fit": "unknown",
+          "note": ""
+        },
+        {
+          "name": "pyserial",
+          "names": [
+            "pyserial"
+          ],
+          "declared": true,
+          "used_by": 0,
+          "crates": null,
+          "fit": "unknown",
+          "note": ""
+        },
+        {
+          "name": "pywin32",
+          "names": [
+            "pywin32"
+          ],
+          "declared": true,
+          "used_by": 0,
+          "crates": null,
+          "fit": "unknown",
+          "note": ""
+        }
+      ],
+      "pieces": [
+        {
+          "wave": 0,
+          "units": [
+            "__init__.py"
+          ],
+          "loc": 1,
+          "tangled": false
+        },
+        {
+          "wave": 0,
+          "units": [
+            "action_messages.py"
+          ],
+          "loc": 23,
+          "tangled": false
+        },
+        {
+          "wave": 0,
+          "units": [
+            "evidence/"
+          ],
+          "loc": 127,
+          "tangled": false
+        },
+        {
+          "wave": 0,
+          "units": [
+            "evidence/firmware-check/"
+          ],
+          "loc": 129,
+          "tangled": false
+        },
+        {
+          "wave": 0,
+          "units": [
+            "evidence/live-com5-20261116/"
+          ],
+          "loc": 150,
+          "tangled": false
+        },
+        {
+          "wave": 0,
+          "units": [
+            "evidence/protocol-check/"
+          ],
+          "loc": 156,
+          "tangled": false
+        },
+        {
+          "wave": 0,
+          "units": [
+            "firmware.py"
+          ],
+          "loc": 237,
+          "tangled": false
+        },
+        {
+          "wave": 0,
+          "units": [
+            "graphics.py"
+          ],
+          "loc": 123,
+          "tangled": false
+        },
+        {
+          "wave": 0,
+          "units": [
+            "launcher.py"
+          ],
+          "loc": 15,
+          "tangled": false
+        },
+        {
+          "wave": 0,
+          "units": [
+            "recording.py"
+          ],
+          "loc": 33,
+          "tangled": false
+        },
+        {
+          "wave": 0,
+          "units": [
+            "win32ui.py"
+          ],
+          "loc": 100,
+          "tangled": false
+        },
+        {
+          "wave": 1,
+          "units": [
+            "formats.py"
+          ],
+          "loc": 191,
+          "tangled": false
+        },
+        {
+          "wave": 1,
+          "units": [
+            "protocol.py"
+          ],
+          "loc": 401,
+          "tangled": false
+        },
+        {
+          "wave": 2,
+          "units": [
+            "catalog.py"
+          ],
+          "loc": 198,
+          "tangled": false
+        },
+        {
+          "wave": 2,
+          "units": [
+            "communication.py"
+          ],
+          "loc": 41,
+          "tangled": false
+        },
+        {
+          "wave": 2,
+          "units": [
+            "file_dialog.py"
+          ],
+          "loc": 84,
+          "tangled": false
+        },
+        {
+          "wave": 3,
+          "units": [
+            "config_store.py"
+          ],
+          "loc": 150,
+          "tangled": false
+        },
+        {
+          "wave": 3,
+          "units": [
+            "device.py"
+          ],
+          "loc": 209,
+          "tangled": false
+        },
+        {
+          "wave": 4,
+          "units": [
+            "parameters.py"
+          ],
+          "loc": 287,
+          "tangled": false
+        },
+        {
+          "wave": 5,
+          "units": [
+            "worker.py"
+          ],
+          "loc": 616,
+          "tangled": false
+        },
+        {
+          "wave": 6,
+          "units": [
+            "native.py",
+            "validation.py"
+          ],
+          "loc": 674,
+          "tangled": true
+        },
+        {
+          "wave": 7,
+          "units": [
+            "__main__.py"
+          ],
+          "loc": 2,
+          "tangled": false
+        }
+      ],
+      "decisions": [
+        {
+          "id": "D1",
+          "topic": "shape",
+          "question": "The app is a server, entered through launcher.py, native.py. Port every entry point, in that shape?",
+          "recommendation": "Yes: an axum front door (`app front-door`) takes the server over first"
+        },
+        {
+          "id": "D2",
+          "topic": "dependency pytest",
+          "question": "No crate does what pytest does (declared, no unit imports it; Tooling, not runtime). Reimplement what the app uses, or drop the feature?",
+          "recommendation": "Reimplement only the part the app uses, proved by its recorded cases"
+        },
+        {
+          "id": "D3",
+          "topic": "dependency win32gui",
+          "question": "Which crate replaces win32gui (used by 6 units)?",
+          "recommendation": "Research it against primary sources into rust/research/win32gui.md before porting what uses it"
+        },
+        {
+          "id": "D4",
+          "topic": "dependency fd-python",
+          "question": "Which crate replaces fd-python (used by 5 units)?",
+          "recommendation": "Research it against primary sources into rust/research/fd-python.md before porting what uses it"
+        },
+        {
+          "id": "D5",
+          "topic": "dependency pefile",
+          "question": "Which crate replaces pefile (used by 3 units)?",
+          "recommendation": "Research it against primary sources into rust/research/pefile.md before porting what uses it"
+        },
+        {
+          "id": "D6",
+          "topic": "dependency unicorn",
+          "question": "Which crate replaces unicorn (used by 3 units)?",
+          "recommendation": "Research it against primary sources into rust/research/unicorn.md before porting what uses it"
+        },
+        {
+          "id": "D7",
+          "topic": "dependency win32con",
+          "question": "Which crate replaces win32con (used by 3 units)?",
+          "recommendation": "Research it against primary sources into rust/research/win32con.md before porting what uses it"
+        },
+        {
+          "id": "D8",
+          "topic": "dependency serial",
+          "question": "Which crate replaces serial (used by 1 unit)?",
+          "recommendation": "Research it against primary sources into rust/research/serial.md before porting what uses it"
+        },
+        {
+          "id": "D9",
+          "topic": "dependency pyinstaller",
+          "question": "Which crate replaces pyinstaller (declared, no unit imports it)?",
+          "recommendation": "Research it against primary sources into rust/research/pyinstaller.md before porting what uses it"
+        },
+        {
+          "id": "D10",
+          "topic": "dependency pyserial",
+          "question": "Which crate replaces pyserial (declared, no unit imports it)?",
+          "recommendation": "Research it against primary sources into rust/research/pyserial.md before porting what uses it"
+        },
+        {
+          "id": "D11",
+          "topic": "dependency pywin32",
+          "question": "Which crate replaces pywin32 (declared, no unit imports it)?",
+          "recommendation": "Research it against primary sources into rust/research/pywin32.md before porting what uses it"
+        },
+        {
+          "id": "D12",
+          "topic": "tangled units",
+          "question": "native.py, validation.py import each other (674 lines). Port them as one piece?",
+          "recommendation": "Yes: one piece in wave 6, no glue between its parts"
+        }
+      ]
+    }
+  },
+  "isError": false
+}

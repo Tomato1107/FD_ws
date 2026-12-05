@@ -1,0 +1,71 @@
+149 INFO: PyInstaller: 6.21.0, contrib hooks: 2026.6
+149 INFO: Python: 3.11.9
+158 INFO: Platform: Windows-10-10.0.26300-SP0
+158 INFO: Python environment: C:\Users\xuxio\AppData\Local\Programs\Python\Python311
+158 INFO: wrote F:\HT_workspace\ida_ws\FD_python\FD_python.spec
+162 INFO: Removing temporary files and cleaning cache in C:\Users\xuxio\AppData\Local\pyinstaller
+165 INFO: Module search paths (PYTHONPATH):
+['F:\\HT_workspace\\ida_ws',
+ 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\python311.zip',
+ 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\DLLs',
+ 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib',
+ 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311',
+ 'C:\\Users\\xuxio\\AppData\\Roaming\\Python\\Python311\\site-packages',
+ 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages',
+ '__editable__.sw2d_workbench-0.2.1.finder.__path_hook__',
+ 'D:\\workspace\\video-kb\\tools\\OpenKB',
+ 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\win32',
+ 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\win32\\lib',
+ 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\pythonwin',
+ 'F:\\HT_workspace\\ida_ws']
+2438 INFO: Appending 'datas' from .spec
+2439 INFO: checking Analysis
+2439 INFO: Building Analysis because Analysis-00.toc is non existent
+2439 INFO: Looking for Python shared library...
+2439 INFO: Using Python shared library: C:\Users\xuxio\AppData\Local\Programs\Python\Python311\python311.dll
+2439 INFO: Running Analysis Analysis-00.toc
+2439 INFO: Target bytecode optimization level: 0
+2439 INFO: Initializing module dependency graph...
+2441 INFO: Initializing module graph hook caches...
+2489 INFO: Analyzing modules for base_library.zip ...
+3381 INFO: Processing standard module hook 'hook-heapq.py' from 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks'
+3468 INFO: Processing standard module hook 'hook-encodings.py' from 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks'
+4824 INFO: Processing standard module hook 'hook-math.py' from 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks'
+4915 INFO: Processing standard module hook 'hook-pickle.py' from 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks'
+7373 INFO: Caching module dependency graph...
+7404 INFO: Analyzing F:\HT_workspace\ida_ws\FD_python\launcher.py
+7455 INFO: Processing standard module hook 'hook-_ctypes.py' from 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks'
+8343 INFO: Processing standard module hook 'hook-platform.py' from 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks'
+8397 INFO: Processing module hooks (post-graph stage)...
+8400 INFO: Performing binary vs. data reclassification (18 entries)
+8409 INFO: Looking for ctypes DLLs
+8440 WARNING: Ignoring /System/Library/Frameworks/CoreFoundation.framework/CoreFoundation imported from C:\Users\xuxio\AppData\Local\Programs\Python\Python311\Lib\site-packages\serial\tools\list_ports_osx.py - only basenames are supported with ctypes imports!
+8440 WARNING: Ignoring /System/Library/Frameworks/IOKit.framework/IOKit imported from C:\Users\xuxio\AppData\Local\Programs\Python\Python311\Lib\site-packages\serial\tools\list_ports_osx.py - only basenames are supported with ctypes imports!
+8448 INFO: Analyzing run-time hooks ...
+8449 INFO: Including run-time hook 'pyi_rth_inspect.py' from 'C:\\Users\\xuxio\\AppData\\Local\\Programs\\Python\\Python311\\Lib\\site-packages\\PyInstaller\\hooks\\rthooks'
+8459 INFO: Creating base_library.zip...
+8469 INFO: Looking for dynamic libraries
+8593 INFO: Extra DLL search directories (AddDllDirectory): []
+8594 INFO: Extra DLL search directories (PATH): []
+8828 INFO: Warnings written to F:\HT_workspace\ida_ws\FD_python\build\FD_python\warn-FD_python.txt
+8839 INFO: Graph cross-reference written to F:\HT_workspace\ida_ws\FD_python\build\FD_python\xref-FD_python.html
+8883 INFO: checking PYZ
+8883 INFO: Building PYZ because PYZ-00.toc is non existent
+8883 INFO: Building PYZ (ZlibArchive) F:\HT_workspace\ida_ws\FD_python\build\FD_python\PYZ-00.pyz
+8995 INFO: Building PYZ (ZlibArchive) F:\HT_workspace\ida_ws\FD_python\build\FD_python\PYZ-00.pyz completed successfully.
+8998 INFO: checking PKG
+8999 INFO: Building PKG because PKG-00.toc is non existent
+8999 INFO: Building PKG (CArchive) FD_python.pkg
+10374 INFO: Building PKG (CArchive) FD_python.pkg completed successfully.
+10375 INFO: Bootloader C:\Users\xuxio\AppData\Local\Programs\Python\Python311\Lib\site-packages\PyInstaller\bootloader\Windows-64bit-intel\runw.exe
+10375 INFO: checking EXE
+10376 INFO: Building EXE because EXE-00.toc is non existent
+10376 INFO: Building EXE from EXE-00.toc
+10376 INFO: Copying bootloader EXE to F:\HT_workspace\ida_ws\FD_python\dist\FD_python.exe
+10489 INFO: Copying icon to EXE
+10524 INFO: Copying 0 resources to EXE
+10525 INFO: Embedding manifest in EXE
+10566 INFO: Appending PKG archive to EXE
+10591 INFO: Fixing EXE headers
+10760 INFO: Building EXE from EXE-00.toc completed successfully.
+10761 INFO: Build complete! The results are available in: F:\HT_workspace\ida_ws\FD_python\dist

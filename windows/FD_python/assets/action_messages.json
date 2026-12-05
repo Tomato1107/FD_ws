@@ -1,0 +1,167 @@
+{
+  "parameter_write_below_minimum": {
+    "flags": 16,
+    "zh": [
+      "%s不能少于%d",
+      "参数错误"
+    ],
+    "en": [
+      "%s Cannot less than %d",
+      "Parameter error"
+    ]
+  },
+  "parameter_write_above_maximum": {
+    "flags": 16,
+    "zh": [
+      "%s不能大于%d",
+      "参数错误"
+    ],
+    "en": [
+      "%s Cannot be greater than %d",
+      "Parameter error"
+    ]
+  },
+  "parameter_write_success": {
+    "flags": 48,
+    "zh": [
+      "参数保存成功",
+      "参数保存"
+    ],
+    "en": [
+      "Parameters saved successfully",
+      "Parameter saving"
+    ]
+  },
+  "parameter_write_failure": {
+    "flags": 16,
+    "zh": [
+      "参数保存失败",
+      "参数保存"
+    ],
+    "en": [
+      "Parameter save failed",
+      "Parameter saving"
+    ]
+  },
+  "parameter_write_duplicate_id": {
+    "flags": 16,
+    "zh": [
+      "总线已经存在当前ID舵机",
+      "参数保存"
+    ],
+    "en": [
+      "The current ID servo already exists in the bus",
+      "Parameter save"
+    ]
+  },
+  "parameter_import_success": {
+    "flags": 48,
+    "zh": [
+      "参数载入成功",
+      "参数载入"
+    ],
+    "en": [
+      "Parameters loaded successfully",
+      "Parameter loading"
+    ]
+  },
+  "parameter_import_failure": {
+    "flags": 16,
+    "zh": [
+      "参数载入失败",
+      "参数载入"
+    ],
+    "en": [
+      "Parameter loading failed",
+      "Parameter loading"
+    ]
+  },
+  "parameter_import_mismatch": {
+    "flags": 16,
+    "zh": [
+      "参数不适配当前舵机请更换参数文件",
+      "参数载入"
+    ],
+    "en": [
+      "The parameter does not fit this servo. Please replace the parameter file",
+      "Parameter loading"
+    ]
+  },
+  "restore_failure": {
+    "flags": 16,
+    "zh": [
+      "参数恢复失败",
+      "参数恢复"
+    ],
+    "en": [
+      "Parameter recovery failed",
+      "Parameter recovery"
+    ]
+  },
+  "restore_success": {
+    "flags": 48,
+    "zh": [
+      "参数恢复成功",
+      "参数恢复"
+    ],
+    "en": [
+      "Parameters recovered successfully",
+      "Parameter recovery"
+    ]
+  },
+  "backup_failure": {
+    "flags": 16,
+    "zh": [
+      "参数备份失败",
+      "参数备份"
+    ],
+    "en": [
+      "Parameter backup failed",
+      "Parameter backup"
+    ]
+  },
+  "backup_success": {
+    "flags": 48,
+    "zh": [
+      "参数备份成功",
+      "参数备份"
+    ],
+    "en": [
+      "Parameter backup successful",
+      "Parameter backup"
+    ]
+  },
+  "calibration_failure": {
+    "flags": 16,
+    "zh": [
+      "中位校准失败",
+      "中位校准"
+    ],
+    "en": [
+      "Median calibration failed",
+      "Median calibration"
+    ]
+  },
+  "calibration_success": {
+    "flags": 48,
+    "zh": [
+      "中位校准成功",
+      "中位校准"
+    ],
+    "en": [
+      "Median calibration successfully",
+      "Median calibration"
+    ]
+  },
+  "firmware_upgrade_failure": {
+    "flags": 16,
+    "zh": [
+      "固件升级失败",
+      "固件升级"
+    ],
+    "en": [
+      "Firmware upgrade failed",
+      "Firmware upgrade"
+    ]
+  }
+}

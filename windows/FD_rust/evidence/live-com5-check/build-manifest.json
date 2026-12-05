@@ -1,0 +1,23 @@
+{
+  "built_offline": true,
+  "hardware_run": false,
+  "runner_tests_passed": 4,
+  "files": {
+    "main.rs": {
+      "sha256": "c191a8aa533f96d4f1e57b77a02c15f1f4e12a6ba8379272cc3fde6656e509d7",
+      "bytes": 30868
+    },
+    "Cargo.toml": {
+      "sha256": "360606299cda2d3f5c21c988125e6b21d4c3cfa9f1b75cb583c8b96606e3e2c4",
+      "bytes": 320
+    },
+    "Cargo.lock": {
+      "sha256": "6cac8b350af632b1258d796f915e976f2d8aa9723dea7695f21495ec53e019df",
+      "bytes": 17913
+    },
+    "target/debug/fd-live-com5-check.exe": {
+      "sha256": "9eb21688541020aaf0926c733aaa75f5ec6965feda67ffe97ef58c75cdd93d50",
+      "bytes": 1494016
+    }
+  }
+}

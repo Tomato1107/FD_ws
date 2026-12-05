@@ -1,0 +1,4216 @@
+{
+  "source": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD.exe",
+  "sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "evidence_type": "static PE resource extraction",
+  "dialogs": [
+    {
+      "id": 103,
+      "language": 1033,
+      "file": "assets\\dialog_103_1033.bin",
+      "pe_offset": 431764,
+      "rva": 458388,
+      "length": 464,
+      "sha256": "b3da9ee5f8eefadab026175de0d8faec7029577e4fa4b3cc304b421678f15e39",
+      "byte_equal": true,
+      "extended": true,
+      "help_id": 0,
+      "style": "0x40000040",
+      "exstyle": "0x00000000",
+      "rect_dlu": [
+        0,
+        0,
+        400,
+        315
+      ],
+      "control_count": 10,
+      "menu": "",
+      "window_class": "",
+      "title": "",
+      "font": {
+        "point_size": 10,
+        "weight": 400,
+        "italic": 0,
+        "charset": 0,
+        "face": "Tahoma"
+      },
+      "controls": [
+        {
+          "id": 1070,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Save",
+          "rect_dlu": [
+            18,
+            8,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 52,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1067,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Load",
+          "rect_dlu": [
+            66,
+            8,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 92,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1068,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Recovery",
+          "rect_dlu": [
+            162,
+            8,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 132,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1031,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            280,
+            2,
+            120,
+            69
+          ],
+          "style": "0x50811844",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 180,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1276,
+          "window_class": "SysListView32",
+          "text": "",
+          "rect_dlu": [
+            0,
+            31,
+            274,
+            282
+          ],
+          "style": "0x50810809",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 212,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1277,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            287,
+            292,
+            51,
+            14
+          ],
+          "style": "0x58810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 268,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1278,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Save",
+          "rect_dlu": [
+            353,
+            292,
+            35,
+            13
+          ],
+          "style": "0x58010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 300,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1280,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "--",
+          "rect_dlu": [
+            287,
+            273,
+            89,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 340,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1069,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Online",
+          "rect_dlu": [
+            114,
+            8,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 376,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1321,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Offset",
+          "rect_dlu": [
+            210,
+            8,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 420,
+          "extra_bytes": ""
+        }
+      ],
+      "trailing_padding_bytes": 0
+    },
+    {
+      "id": 103,
+      "language": 2052,
+      "file": "assets\\dialog_103_2052.bin",
+      "pe_offset": 432228,
+      "rva": 458852,
+      "length": 444,
+      "sha256": "1da92c0610962319d0f5402920caec0a97653d9d476a4b567757ab87cae74b31",
+      "byte_equal": true,
+      "extended": true,
+      "help_id": 0,
+      "style": "0x40000040",
+      "exstyle": "0x00000000",
+      "rect_dlu": [
+        0,
+        0,
+        400,
+        315
+      ],
+      "control_count": 10,
+      "menu": "",
+      "window_class": "",
+      "title": "",
+      "font": {
+        "point_size": 10,
+        "weight": 400,
+        "italic": 0,
+        "charset": 0,
+        "face": "Tahoma"
+      },
+      "controls": [
+        {
+          "id": 1070,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "保存参数",
+          "rect_dlu": [
+            18,
+            8,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 52,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1067,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "载入参数",
+          "rect_dlu": [
+            66,
+            8,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 92,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1068,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "恢复参数",
+          "rect_dlu": [
+            162,
+            8,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 132,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1031,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            280,
+            2,
+            120,
+            69
+          ],
+          "style": "0x50811844",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 172,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1276,
+          "window_class": "SysListView32",
+          "text": "",
+          "rect_dlu": [
+            0,
+            31,
+            274,
+            282
+          ],
+          "style": "0x50810809",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 204,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1277,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            287,
+            292,
+            51,
+            14
+          ],
+          "style": "0x58810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 260,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1278,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "保存",
+          "rect_dlu": [
+            353,
+            292,
+            35,
+            13
+          ],
+          "style": "0x58010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 292,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1280,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "--",
+          "rect_dlu": [
+            287,
+            273,
+            89,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 328,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1069,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "在线载入",
+          "rect_dlu": [
+            114,
+            8,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 364,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1321,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "中位校准",
+          "rect_dlu": [
+            210,
+            8,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 404,
+          "extra_bytes": ""
+        }
+      ],
+      "trailing_padding_bytes": 0
+    },
+    {
+      "id": 129,
+      "language": 1033,
+      "file": "assets\\dialog_129_1033.bin",
+      "pe_offset": 432672,
+      "rva": 459296,
+      "length": 528,
+      "sha256": "c96aec2e5cd913902f7643694d295d065a0d48d4b8b31856ef89fd44e16e486a",
+      "byte_equal": true,
+      "extended": true,
+      "help_id": 0,
+      "style": "0x40080044",
+      "exstyle": "0x00000000",
+      "rect_dlu": [
+        0,
+        0,
+        400,
+        313
+      ],
+      "control_count": 10,
+      "menu": "",
+      "window_class": "",
+      "title": "",
+      "font": {
+        "point_size": 10,
+        "weight": 400,
+        "italic": 0,
+        "charset": 0,
+        "face": "Tahoma"
+      },
+      "controls": [
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Firmware update",
+          "rect_dlu": [
+            0,
+            164,
+            400,
+            149
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 52,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1121,
+          "window_class": "msctls_progress32",
+          "text": "",
+          "rect_dlu": [
+            7,
+            259,
+            386,
+            12
+          ],
+          "style": "0x50000000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 116,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1122,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Open",
+          "rect_dlu": [
+            274,
+            281,
+            49,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 180,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1123,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Upgrade",
+          "rect_dlu": [
+            336,
+            281,
+            49,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 220,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Communication test",
+          "rect_dlu": [
+            0,
+            1,
+            396,
+            153
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 268,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1263,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            6,
+            10,
+            286,
+            137
+          ],
+          "style": "0x50810844",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 336,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1260,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Test",
+          "rect_dlu": [
+            307,
+            133,
+            34,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 368,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1264,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Clear",
+          "rect_dlu": [
+            346,
+            133,
+            34,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 408,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1124,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Online",
+          "rect_dlu": [
+            212,
+            281,
+            49,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 452,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1266,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            6,
+            186,
+            389,
+            63
+          ],
+          "style": "0x50810844",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 496,
+          "extra_bytes": ""
+        }
+      ],
+      "trailing_padding_bytes": 0
+    },
+    {
+      "id": 129,
+      "language": 2052,
+      "file": "assets\\dialog_129_2052.bin",
+      "pe_offset": 433200,
+      "rva": 459824,
+      "length": 452,
+      "sha256": "c07f2805ab53afc135a4dab2ca42b3622e9c050b3584f7d9d0c0c94c38a870d0",
+      "byte_equal": true,
+      "extended": true,
+      "help_id": 0,
+      "style": "0x40080044",
+      "exstyle": "0x00000000",
+      "rect_dlu": [
+        0,
+        0,
+        400,
+        313
+      ],
+      "control_count": 10,
+      "menu": "",
+      "window_class": "",
+      "title": "",
+      "font": {
+        "point_size": 10,
+        "weight": 400,
+        "italic": 0,
+        "charset": 0,
+        "face": "Tahoma"
+      },
+      "controls": [
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "固件升级",
+          "rect_dlu": [
+            0,
+            164,
+            400,
+            149
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 52,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1121,
+          "window_class": "msctls_progress32",
+          "text": "",
+          "rect_dlu": [
+            7,
+            259,
+            386,
+            12
+          ],
+          "style": "0x50000000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 92,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1122,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "打开固件",
+          "rect_dlu": [
+            274,
+            281,
+            49,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 156,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1123,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "升级固件",
+          "rect_dlu": [
+            336,
+            281,
+            49,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 196,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "通信测试",
+          "rect_dlu": [
+            0,
+            1,
+            396,
+            153
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 236,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1263,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            6,
+            10,
+            286,
+            137
+          ],
+          "style": "0x50810844",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 276,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1260,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "测试",
+          "rect_dlu": [
+            307,
+            133,
+            34,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 308,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1264,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "清除",
+          "rect_dlu": [
+            346,
+            133,
+            34,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 344,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1124,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "在线检测",
+          "rect_dlu": [
+            212,
+            281,
+            49,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 380,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1266,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            6,
+            186,
+            389,
+            63
+          ],
+          "style": "0x50810844",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 420,
+          "extra_bytes": ""
+        }
+      ],
+      "trailing_padding_bytes": 0
+    },
+    {
+      "id": 130,
+      "language": 1033,
+      "file": "assets\\dialog_130_1033.bin",
+      "pe_offset": 433652,
+      "rva": 460276,
+      "length": 776,
+      "sha256": "789cda0e79374a4e39a51e32101f8774768dfb9a12342d8c96694e2af11ee277",
+      "byte_equal": true,
+      "extended": true,
+      "help_id": 0,
+      "style": "0x90CA00C4",
+      "exstyle": "0x00000000",
+      "rect_dlu": [
+        0,
+        0,
+        523,
+        344
+      ],
+      "control_count": 17,
+      "menu": "",
+      "window_class": "",
+      "title": "",
+      "font": {
+        "point_size": 10,
+        "weight": 400,
+        "italic": 0,
+        "charset": 0,
+        "face": "Tahoma"
+      },
+      "controls": [
+        {
+          "id": 1010,
+          "window_class": "SysTabControl32",
+          "text": "",
+          "rect_dlu": [
+            114,
+            7,
+            402,
+            332
+          ],
+          "style": "0x50000500",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 52,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1172,
+          "window_class": "SysListView32",
+          "text": "",
+          "rect_dlu": [
+            14,
+            159,
+            87,
+            131
+          ],
+          "style": "0x50810809",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 112,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Com Settings",
+          "rect_dlu": [
+            7,
+            7,
+            101,
+            97
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 168,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Servo List",
+          "rect_dlu": [
+            7,
+            113,
+            101,
+            184
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 224,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Com",
+          "rect_dlu": [
+            14,
+            23,
+            16,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 276,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "BaudR",
+          "rect_dlu": [
+            14,
+            39,
+            22,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 316,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1173,
+          "window_class": {
+            "ordinal": 133
+          },
+          "text": "",
+          "rect_dlu": [
+            48,
+            36,
+            48,
+            30
+          ],
+          "style": "0x50210103",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 360,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1175,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Open",
+          "rect_dlu": [
+            58,
+            84,
+            38,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 392,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1176,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Search",
+          "rect_dlu": [
+            57,
+            123,
+            38,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 432,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1178,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            14,
+            142,
+            87,
+            12
+          ],
+          "style": "0x508108C4",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 476,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1174,
+          "window_class": {
+            "ordinal": 133
+          },
+          "text": "",
+          "rect_dlu": [
+            48,
+            20,
+            48,
+            30
+          ],
+          "style": "0x50210102",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 508,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "DPaity",
+          "rect_dlu": [
+            14,
+            55,
+            21,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 540,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1177,
+          "window_class": {
+            "ordinal": 133
+          },
+          "text": "",
+          "rect_dlu": [
+            48,
+            52,
+            48,
+            30
+          ],
+          "style": "0x50210103",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 584,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1298,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            48,
+            68,
+            48,
+            12
+          ],
+          "style": "0x50812080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 616,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "TimeOut",
+          "rect_dlu": [
+            14,
+            71,
+            29,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 648,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1180,
+          "window_class": {
+            "ordinal": 133
+          },
+          "text": "",
+          "rect_dlu": [
+            14,
+            317,
+            87,
+            30
+          ],
+          "style": "0x50210103",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 696,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Language",
+          "rect_dlu": [
+            7,
+            303,
+            101,
+            33
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 728,
+          "extra_bytes": ""
+        }
+      ],
+      "trailing_padding_bytes": 0
+    },
+    {
+      "id": 130,
+      "language": 2052,
+      "file": "assets\\dialog_130_2052.bin",
+      "pe_offset": 434428,
+      "rva": 461052,
+      "length": 704,
+      "sha256": "236bc3231a9cb94f26981568bb19ee226f020cd55308eecfbd444dfa6548a816",
+      "byte_equal": true,
+      "extended": true,
+      "help_id": 0,
+      "style": "0x90CA00C4",
+      "exstyle": "0x00000000",
+      "rect_dlu": [
+        0,
+        0,
+        523,
+        344
+      ],
+      "control_count": 17,
+      "menu": "",
+      "window_class": "",
+      "title": "",
+      "font": {
+        "point_size": 10,
+        "weight": 400,
+        "italic": 0,
+        "charset": 0,
+        "face": "Tahoma"
+      },
+      "controls": [
+        {
+          "id": 1010,
+          "window_class": "SysTabControl32",
+          "text": "",
+          "rect_dlu": [
+            114,
+            7,
+            402,
+            332
+          ],
+          "style": "0x50000500",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 52,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1172,
+          "window_class": "SysListView32",
+          "text": "",
+          "rect_dlu": [
+            14,
+            159,
+            87,
+            133
+          ],
+          "style": "0x50810809",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 112,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "通信设置",
+          "rect_dlu": [
+            7,
+            7,
+            101,
+            97
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 168,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "舵机搜索",
+          "rect_dlu": [
+            7,
+            113,
+            101,
+            185
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 208,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "端口号",
+          "rect_dlu": [
+            14,
+            23,
+            27,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 248,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "波特率",
+          "rect_dlu": [
+            14,
+            39,
+            27,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 288,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1173,
+          "window_class": {
+            "ordinal": 133
+          },
+          "text": "",
+          "rect_dlu": [
+            48,
+            36,
+            48,
+            30
+          ],
+          "style": "0x50210103",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 328,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1175,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "打开",
+          "rect_dlu": [
+            58,
+            84,
+            38,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 360,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1176,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "搜索",
+          "rect_dlu": [
+            57,
+            123,
+            38,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 396,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1178,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            14,
+            142,
+            87,
+            12
+          ],
+          "style": "0x508108C4",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 432,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1174,
+          "window_class": {
+            "ordinal": 133
+          },
+          "text": "",
+          "rect_dlu": [
+            48,
+            20,
+            48,
+            30
+          ],
+          "style": "0x50210102",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 464,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "校验位",
+          "rect_dlu": [
+            14,
+            55,
+            27,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 496,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1177,
+          "window_class": {
+            "ordinal": 133
+          },
+          "text": "",
+          "rect_dlu": [
+            48,
+            52,
+            48,
+            30
+          ],
+          "style": "0x50210103",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 536,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1298,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            48,
+            68,
+            48,
+            12
+          ],
+          "style": "0x50812080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 568,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "超时",
+          "rect_dlu": [
+            23,
+            71,
+            18,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 600,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1180,
+          "window_class": {
+            "ordinal": 133
+          },
+          "text": "",
+          "rect_dlu": [
+            14,
+            317,
+            87,
+            30
+          ],
+          "style": "0x50210103",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 636,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "语言",
+          "rect_dlu": [
+            7,
+            304,
+            101,
+            33
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 668,
+          "extra_bytes": ""
+        }
+      ],
+      "trailing_padding_bytes": 0
+    },
+    {
+      "id": 131,
+      "language": 1033,
+      "file": "assets\\dialog_131_1033.bin",
+      "pe_offset": 435132,
+      "rva": 461756,
+      "length": 3236,
+      "sha256": "5f57e915fcde8ab415b26d901e1f83c92b0bcd8511e866fd0b78f6d0f3f9aab3",
+      "byte_equal": true,
+      "extended": true,
+      "help_id": 0,
+      "style": "0x40080040",
+      "exstyle": "0x00000000",
+      "rect_dlu": [
+        0,
+        0,
+        399,
+        315
+      ],
+      "control_count": 72,
+      "menu": "",
+      "window_class": "",
+      "title": "",
+      "font": {
+        "point_size": 10,
+        "weight": 400,
+        "italic": 0,
+        "charset": 0,
+        "face": "Tahoma"
+      },
+      "controls": [
+        {
+          "id": 1224,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Write",
+          "rect_dlu": [
+            7,
+            174,
+            34,
+            10
+          ],
+          "style": "0x50020009",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 52,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1223,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Sync Write",
+          "rect_dlu": [
+            44,
+            174,
+            51,
+            10
+          ],
+          "style": "0x50000009",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 96,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1222,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Reg Write",
+          "rect_dlu": [
+            98,
+            174,
+            49,
+            10
+          ],
+          "style": "0x50000009",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 148,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1239,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Postiton",
+          "rect_dlu": [
+            346,
+            26,
+            42,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 200,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1240,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Torque",
+          "rect_dlu": [
+            346,
+            37,
+            39,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 248,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1241,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Speed",
+          "rect_dlu": [
+            346,
+            48,
+            37,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 292,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1257,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Goal",
+          "rect_dlu": [
+            346,
+            15,
+            30,
+            10
+          ],
+          "style": "0x40010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 336,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1105,
+          "window_class": "msctls_trackbar32",
+          "text": "",
+          "rect_dlu": [
+            16,
+            192,
+            188,
+            14
+          ],
+          "style": "0x50010018",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 376,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Goal",
+          "rect_dlu": [
+            89,
+            217,
+            15,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 440,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Servo Control",
+          "rect_dlu": [
+            0,
+            158,
+            221,
+            103
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 480,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Torque:",
+          "rect_dlu": [
+            324,
+            179,
+            27,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 540,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Acc",
+          "rect_dlu": [
+            18,
+            217,
+            12,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 588,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Position:",
+          "rect_dlu": [
+            322,
+            209,
+            29,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 628,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Tmp:",
+          "rect_dlu": [
+            256,
+            209,
+            19,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 680,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Voltage:",
+          "rect_dlu": [
+            247,
+            179,
+            28,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 720,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Speed:",
+          "rect_dlu": [
+            329,
+            194,
+            22,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 768,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Servo Feedback",
+          "rect_dlu": [
+            228,
+            158,
+            171,
+            103
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 812,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1165,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "25",
+          "rect_dlu": [
+            280,
+            209,
+            20,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 872,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1166,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "7.4V",
+          "rect_dlu": [
+            280,
+            179,
+            20,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 908,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1167,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "-1023",
+          "rect_dlu": [
+            357,
+            179,
+            20,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 948,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1168,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "4096",
+          "rect_dlu": [
+            357,
+            209,
+            20,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 992,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1077,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "-1023",
+          "rect_dlu": [
+            357,
+            194,
+            20,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1032,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1169,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Torque Enable",
+          "rect_dlu": [
+            152,
+            174,
+            63,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1076,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1225,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Action",
+          "rect_dlu": [
+            167,
+            213,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1136,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Goal:",
+          "rect_dlu": [
+            333,
+            224,
+            18,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1180,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1247,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "-2047",
+          "rect_dlu": [
+            357,
+            224,
+            20,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1224,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1250,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "",
+          "rect_dlu": [
+            0,
+            0,
+            340,
+            152
+          ],
+          "style": "0x50000009",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1268,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "ZoomX",
+          "rect_dlu": [
+            353,
+            113,
+            24,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1300,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1258,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            46,
+            215,
+            33,
+            14
+          ],
+          "style": "0x50812080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1344,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1259,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            119,
+            215,
+            33,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1376,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1260,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Set",
+          "rect_dlu": [
+            167,
+            236,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1408,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1261,
+          "window_class": "msctls_trackbar32",
+          "text": "",
+          "rect_dlu": [
+            341,
+            121,
+            58,
+            10
+          ],
+          "style": "0x50010018",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1448,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Horizontal",
+          "rect_dlu": [
+            353,
+            95,
+            34,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1512,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1262,
+          "window_class": "msctls_trackbar32",
+          "text": "",
+          "rect_dlu": [
+            341,
+            103,
+            58,
+            10
+          ],
+          "style": "0x50010018",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1564,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Speed",
+          "rect_dlu": [
+            18,
+            238,
+            22,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1628,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1263,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            46,
+            236,
+            33,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1672,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Current:",
+          "rect_dlu": [
+            247,
+            194,
+            28,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1704,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1170,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "4096",
+          "rect_dlu": [
+            280,
+            194,
+            20,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1752,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1267,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "GSpeed",
+          "rect_dlu": [
+            346,
+            4,
+            41,
+            10
+          ],
+          "style": "0x40010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1792,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Moving:",
+          "rect_dlu": [
+            248,
+            224,
+            27,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1836,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1172,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "0",
+          "rect_dlu": [
+            280,
+            224,
+            20,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1884,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "State:",
+          "rect_dlu": [
+            253,
+            239,
+            21,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1920,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1173,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Voltage Heated Current Load",
+          "rect_dlu": [
+            277,
+            239,
+            95,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1964,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1242,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Current",
+          "rect_dlu": [
+            346,
+            59,
+            41,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2052,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Torque",
+          "rect_dlu": [
+            89,
+            238,
+            24,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2100,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1264,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            119,
+            236,
+            33,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2144,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Auto debug",
+          "rect_dlu": [
+            0,
+            267,
+            221,
+            48
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2176,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1288,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            366,
+            130,
+            29,
+            12
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2228,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1289,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            366,
+            143,
+            29,
+            12
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2260,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Up",
+          "rect_dlu": [
+            345,
+            132,
+            10,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2292,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Low",
+          "rect_dlu": [
+            345,
+            146,
+            14,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2328,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1243,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Tmp",
+          "rect_dlu": [
+            346,
+            70,
+            54,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2368,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1244,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Voltage",
+          "rect_dlu": [
+            346,
+            81,
+            41,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2408,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1290,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            272,
+            278,
+            41,
+            12
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2456,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1291,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Export",
+          "rect_dlu": [
+            360,
+            276,
+            37,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2488,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "time(s)",
+          "rect_dlu": [
+            242,
+            280,
+            24,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2532,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Data analysis",
+          "rect_dlu": [
+            228,
+            267,
+            171,
+            48
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2580,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1292,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            272,
+            297,
+            41,
+            12
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2640,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "file:rows",
+          "rect_dlu": [
+            236,
+            299,
+            30,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2672,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1293,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Empty",
+          "rect_dlu": [
+            360,
+            295,
+            37,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2724,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Start",
+          "rect_dlu": [
+            4,
+            280,
+            17,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2768,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1282,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            25,
+            277,
+            30,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2812,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "End",
+          "rect_dlu": [
+            8,
+            300,
+            13,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2844,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1283,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            25,
+            297,
+            30,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2884,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Delay(Sweep)",
+          "rect_dlu": [
+            60,
+            280,
+            47,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2916,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1284,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            107,
+            277,
+            30,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2972,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1285,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Sweep",
+          "rect_dlu": [
+            175,
+            276,
+            42,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 3004,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1287,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "Setp",
+          "rect_dlu": [
+            175,
+            296,
+            42,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 3048,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1286,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            107,
+            297,
+            30,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 3088,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "Setp:Delay",
+          "rect_dlu": [
+            68,
+            300,
+            36,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 3120,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1294,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            141,
+            297,
+            30,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 3172,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1295,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            316,
+            297,
+            41,
+            12
+          ],
+          "style": "0x50810880",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 3204,
+          "extra_bytes": ""
+        }
+      ],
+      "trailing_padding_bytes": 0
+    },
+    {
+      "id": 131,
+      "language": 2052,
+      "file": "assets\\dialog_131_2052.bin",
+      "pe_offset": 438368,
+      "rva": 464992,
+      "length": 2912,
+      "sha256": "f7c6f8cdbab3aeb683f29dcf82dcdc607960f26e10ba7de5946da1a1581d8d15",
+      "byte_equal": true,
+      "extended": true,
+      "help_id": 0,
+      "style": "0x40080040",
+      "exstyle": "0x00000000",
+      "rect_dlu": [
+        0,
+        0,
+        399,
+        315
+      ],
+      "control_count": 72,
+      "menu": "",
+      "window_class": "",
+      "title": "",
+      "font": {
+        "point_size": 10,
+        "weight": 400,
+        "italic": 0,
+        "charset": 0,
+        "face": "Tahoma"
+      },
+      "controls": [
+        {
+          "id": 1224,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "普通写",
+          "rect_dlu": [
+            13,
+            174,
+            42,
+            10
+          ],
+          "style": "0x50020009",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 52,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1223,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "同步写",
+          "rect_dlu": [
+            59,
+            174,
+            42,
+            10
+          ],
+          "style": "0x50000009",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 92,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1222,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "异步写",
+          "rect_dlu": [
+            105,
+            174,
+            42,
+            10
+          ],
+          "style": "0x50000009",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 132,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1239,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "位置(黑)",
+          "rect_dlu": [
+            347,
+            26,
+            47,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 172,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1240,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "扭力(红)",
+          "rect_dlu": [
+            347,
+            37,
+            47,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 216,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1241,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "速度(绿)",
+          "rect_dlu": [
+            347,
+            48,
+            47,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 260,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1257,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "目标(蓝)",
+          "rect_dlu": [
+            347,
+            15,
+            47,
+            10
+          ],
+          "style": "0x40010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 304,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1105,
+          "window_class": "msctls_trackbar32",
+          "text": "",
+          "rect_dlu": [
+            16,
+            192,
+            188,
+            14
+          ],
+          "style": "0x50010018",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 348,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "目标",
+          "rect_dlu": [
+            93,
+            217,
+            18,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 412,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "舵机操作",
+          "rect_dlu": [
+            0,
+            158,
+            221,
+            103
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 448,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "扭矩:",
+          "rect_dlu": [
+            322,
+            179,
+            21,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 488,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "加速度",
+          "rect_dlu": [
+            14,
+            217,
+            27,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 528,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "位置:",
+          "rect_dlu": [
+            322,
+            209,
+            21,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 568,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "温度:",
+          "rect_dlu": [
+            242,
+            209,
+            21,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 608,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "电压:",
+          "rect_dlu": [
+            242,
+            179,
+            21,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 648,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "速度:",
+          "rect_dlu": [
+            322,
+            194,
+            22,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 688,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "舵机反馈",
+          "rect_dlu": [
+            228,
+            158,
+            171,
+            103
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 728,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1165,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "25 度",
+          "rect_dlu": [
+            271,
+            209,
+            28,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 768,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1166,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "7.4V",
+          "rect_dlu": [
+            271,
+            179,
+            28,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 808,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1167,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "-1023",
+          "rect_dlu": [
+            355,
+            179,
+            28,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 848,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1168,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "4096",
+          "rect_dlu": [
+            355,
+            209,
+            28,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 892,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1077,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "-1023",
+          "rect_dlu": [
+            355,
+            194,
+            20,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 932,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1169,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "扭矩输出",
+          "rect_dlu": [
+            158,
+            174,
+            50,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 976,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1225,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "异步执行",
+          "rect_dlu": [
+            167,
+            213,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1016,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "目标:",
+          "rect_dlu": [
+            322,
+            224,
+            21,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1056,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1247,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "-2047",
+          "rect_dlu": [
+            355,
+            224,
+            28,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1096,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1250,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "",
+          "rect_dlu": [
+            0,
+            0,
+            340,
+            152
+          ],
+          "style": "0x50000009",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1140,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "水平缩放",
+          "rect_dlu": [
+            353,
+            113,
+            35,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1172,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1258,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            46,
+            215,
+            33,
+            14
+          ],
+          "style": "0x50812080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1212,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1259,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            119,
+            215,
+            33,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1244,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1260,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "设置",
+          "rect_dlu": [
+            167,
+            236,
+            39,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1276,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1261,
+          "window_class": "msctls_trackbar32",
+          "text": "",
+          "rect_dlu": [
+            341,
+            121,
+            58,
+            10
+          ],
+          "style": "0x50010018",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1312,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "水平位移",
+          "rect_dlu": [
+            353,
+            95,
+            35,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1376,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1262,
+          "window_class": "msctls_trackbar32",
+          "text": "",
+          "rect_dlu": [
+            341,
+            103,
+            58,
+            10
+          ],
+          "style": "0x50010018",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1416,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "速度",
+          "rect_dlu": [
+            23,
+            238,
+            18,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1480,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1263,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            46,
+            236,
+            33,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1516,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "电流:",
+          "rect_dlu": [
+            242,
+            194,
+            21,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1548,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1170,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "4096",
+          "rect_dlu": [
+            271,
+            194,
+            28,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1588,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1267,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "快慢(黄)",
+          "rect_dlu": [
+            347,
+            4,
+            47,
+            10
+          ],
+          "style": "0x40010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1628,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "移动:",
+          "rect_dlu": [
+            242,
+            224,
+            21,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1672,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1172,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "0",
+          "rect_dlu": [
+            271,
+            224,
+            20,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1712,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "状态:",
+          "rect_dlu": [
+            242,
+            239,
+            21,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1748,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1173,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "过压/欠压 过热 过流 过载",
+          "rect_dlu": [
+            271,
+            239,
+            117,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1788,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1242,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "电流(青)",
+          "rect_dlu": [
+            347,
+            59,
+            47,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1848,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "扭矩",
+          "rect_dlu": [
+            93,
+            238,
+            18,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1892,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1264,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            119,
+            236,
+            33,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1928,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "自动调试",
+          "rect_dlu": [
+            0,
+            267,
+            221,
+            48
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 1960,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1288,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            366,
+            130,
+            29,
+            12
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2000,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1289,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            366,
+            143,
+            29,
+            12
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2032,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "上限",
+          "rect_dlu": [
+            345,
+            132,
+            18,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2064,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "下限",
+          "rect_dlu": [
+            345,
+            146,
+            18,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2100,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1243,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "温度(米)",
+          "rect_dlu": [
+            347,
+            70,
+            47,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2136,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1244,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "电压(紫)",
+          "rect_dlu": [
+            347,
+            81,
+            47,
+            10
+          ],
+          "style": "0x50010003",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2180,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1290,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            272,
+            278,
+            41,
+            12
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2224,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1291,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "导出",
+          "rect_dlu": [
+            360,
+            276,
+            37,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2256,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "时间(秒)",
+          "rect_dlu": [
+            238,
+            280,
+            32,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2292,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "数据分析",
+          "rect_dlu": [
+            228,
+            267,
+            171,
+            48
+          ],
+          "style": "0x50000007",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2336,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1292,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            272,
+            297,
+            41,
+            12
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2376,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "文件:行数",
+          "rect_dlu": [
+            232,
+            299,
+            38,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2408,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1293,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "清空",
+          "rect_dlu": [
+            360,
+            295,
+            37,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2452,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "起启",
+          "rect_dlu": [
+            8,
+            280,
+            18,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2488,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1282,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            27,
+            277,
+            30,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2524,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "结束",
+          "rect_dlu": [
+            8,
+            300,
+            18,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2556,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1283,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            27,
+            297,
+            30,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2592,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "延时(扫描)",
+          "rect_dlu": [
+            62,
+            280,
+            41,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2624,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1284,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            105,
+            277,
+            30,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2668,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1285,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "扫描",
+          "rect_dlu": [
+            175,
+            276,
+            42,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2700,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1287,
+          "window_class": {
+            "ordinal": 128
+          },
+          "text": "步进",
+          "rect_dlu": [
+            175,
+            296,
+            42,
+            14
+          ],
+          "style": "0x50010000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2736,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1286,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            105,
+            297,
+            30,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2772,
+          "extra_bytes": ""
+        },
+        {
+          "id": 4294967295,
+          "window_class": {
+            "ordinal": 130
+          },
+          "text": "步数:延时",
+          "rect_dlu": [
+            65,
+            300,
+            38,
+            8
+          ],
+          "style": "0x50020000",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2804,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1294,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            139,
+            297,
+            30,
+            14
+          ],
+          "style": "0x50810080",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2848,
+          "extra_bytes": ""
+        },
+        {
+          "id": 1295,
+          "window_class": {
+            "ordinal": 129
+          },
+          "text": "",
+          "rect_dlu": [
+            316,
+            297,
+            41,
+            12
+          ],
+          "style": "0x50810880",
+          "exstyle": "0x00000000",
+          "help_id": 0,
+          "resource_offset": 2880,
+          "extra_bytes": ""
+        }
+      ],
+      "trailing_padding_bytes": 0
+    }
+  ],
+  "runtime_verified": false,
+  "icon": {
+    "file": "assets/fd.ico",
+    "group_id": 187,
+    "group_language": 2052,
+    "group_sha256": "f01c223e6cf0e0f5c1d990ad720488af398180adb1b92e61c2144cf11d3130f8",
+    "sha256": "4d4c9c9e4479696f8b31e9002fdd94e7907dc21f39e60fafefec79f1b79b2018",
+    "images": [
+      {
+        "id": 1,
+        "language": 2052,
+        "pe_offset": 428524,
+        "rva": 455148,
+        "width": 32,
+        "height": 32,
+        "bits": 24,
+        "size": 3240,
+        "sha256": "e1ca7910e7e2c3c0930307a0b6f6cd6c2f108ca7bee820149c5c772494b81e78",
+        "ico_offset": 22,
+        "payload_byte_equal": true
+      }
+    ]
+  },
+  "manifest": {
+    "file": "assets/app.manifest",
+    "id": 1,
+    "language": 1033,
+    "pe_offset": 446544,
+    "original_sha256": "cd5da690f175edb1a0c4c9e93f0f7e6ff74999be182f6680da05806dff33977b",
+    "saved_sha256": "d9e9362080b827810db09aa7091f2a82a4b0b874018a131707f572454649484e",
+    "requested_execution_level": "asInvoker",
+    "common_controls": "6.0.0.0",
+    "change": "processorArchitecture: x86 -> *",
+    "other_bytes_equal": true
+  },
+  "checks": {
+    "dialogs_equal": 8,
+    "dialog_control_records": 218,
+    "icon_payloads_equal": 1,
+    "manifest_changes": 1
+  }
+}

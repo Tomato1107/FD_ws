@@ -1,0 +1,1 @@
+[["click",60,160],["sleep",5],["click",80,227],["sleep",1],["click",425,148],["sleep",1],["key","ctrl+l"],["type","/home/fdtest/firmware.bin"],["key","Return"],["sleep",1],["click",662,148],["sleep",0.5],["shot","29-firmware-confirmation-retry"]]

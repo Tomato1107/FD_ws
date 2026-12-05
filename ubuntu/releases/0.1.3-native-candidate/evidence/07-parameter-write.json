@@ -1,0 +1,1 @@
+[["mark","parameter"],["field",391,295,"65"],["sleep",2],["assert_write","parameter",{"id":1,"address":13,"data":"41"}],["shot","12-parameter-readback"],["assert_text","12-parameter-readback","65"],["click",396,149],["sleep",1],["key","ctrl+a"],["paste","/home/fdtest/中文参数.xdat"],["shot","13-native-save-dialog",true]]

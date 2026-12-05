@@ -1,0 +1,37 @@
+test_communication_round_robin_compatible_protocol_and_snapshot_stats (FD_python.tests.test_worker.SessionTests.test_communication_round_robin_compatible_protocol_and_snapshot_stats) ... ok
+test_explicit_parameter_read_still_strict_and_seeds_cache (FD_python.tests.test_worker.SessionTests.test_explicit_parameter_read_still_strict_and_seeds_cache) ... ok
+test_export_import_and_device_commands (FD_python.tests.test_worker.SessionTests.test_export_import_and_device_commands) ... ok
+test_failed_pwm_torque_does_not_start_parameter_poll (FD_python.tests.test_worker.SessionTests.test_failed_pwm_torque_does_not_start_parameter_poll) ... ok
+test_failed_selection_clears_previous_device_before_missing_search (FD_python.tests.test_worker.SessionTests.test_failed_selection_clears_previous_device_before_missing_search) ... ok
+test_feedback_error_stops_poll_and_cancel_stops_all_background (FD_python.tests.test_worker.SessionTests.test_feedback_error_stops_poll_and_cancel_stops_all_background) ... ok
+test_modbus_partial_poll_uses_retained_status_and_context_clears_cache (FD_python.tests.test_worker.SessionTests.test_modbus_partial_poll_uses_retained_status_and_context_clears_cache) ... ok
+test_normal_select_retains_bilingual_status (FD_python.tests.test_worker.SessionTests.test_normal_select_retains_bilingual_status) ... ok
+test_online_firmware_metadata_and_parameter_event (FD_python.tests.test_worker.SessionTests.test_online_firmware_metadata_and_parameter_event) ... ok
+test_online_null_empty_network_and_invalid_never_emit_firmware (FD_python.tests.test_worker.SessionTests.test_online_null_empty_network_and_invalid_never_emit_firmware) ... Online firmware request failed: detailed network cause
+Online firmware request failed: detailed network cause
+ok
+test_page_pwm_torque_once_and_cancelled_navigation_no_io (FD_python.tests.test_worker.SessionTests.test_page_pwm_torque_once_and_cancelled_navigation_no_io) ... ok
+test_parameter_status_uses_packet_or_modbus_named_register (FD_python.tests.test_worker.SessionTests.test_parameter_status_uses_packet_or_modbus_named_register) ... ok
+test_parameter_timeout_continues_at100ms_and_recovers (FD_python.tests.test_worker.SessionTests.test_parameter_timeout_continues_at100ms_and_recovers) ... ok
+test_partial_parameter_cache_retains_failures_and_default_gate (FD_python.tests.test_worker.SessionTests.test_partial_parameter_cache_retains_failures_and_default_gate) ... ok
+test_scan253_first_tracks_protocol_and_cancel_stops_scan (FD_python.tests.test_worker.SessionTests.test_scan253_first_tracks_protocol_and_cancel_stops_scan) ... ok
+test_scan_cached_selection_continues_and_final_click_uses_latest (FD_python.tests.test_worker.SessionTests.test_scan_cached_selection_continues_and_final_click_uses_latest) ... ok
+test_scan_cancel_shutdown_restore_selected_protocol_without_poll_or_more_probes (FD_python.tests.test_worker.SessionTests.test_scan_cancel_shutdown_restore_selected_protocol_without_poll_or_more_probes) ... ok
+test_scan_no_click_and_new_scan_close_clear_stale_selection (FD_python.tests.test_worker.SessionTests.test_scan_no_click_and_new_scan_close_clear_stale_selection) ... ok
+test_step_delays_first_increment_preserves_overshoot_and_live_settings (FD_python.tests.test_worker.SessionTests.test_step_delays_first_increment_preserves_overshoot_and_live_settings) ... ok
+test_sweep_first_last_immediate_and_cancel_prevents_another_exchange (FD_python.tests.test_worker.SessionTests.test_sweep_first_last_immediate_and_cancel_prevents_another_exchange) ... ok
+test_sync_requires_known_compatible_ids_and_protocol (FD_python.tests.test_worker.SessionTests.test_sync_requires_known_compatible_ids_and_protocol) ... ok
+test_upload_mode_guard_progress_and_independent_shutdown (FD_python.tests.test_worker.SessionTests.test_upload_mode_guard_progress_and_independent_shutdown) ... ok
+test_write_id_migration_and_no_reidentify_after_cancel (FD_python.tests.test_worker.SessionTests.test_write_id_migration_and_no_reidentify_after_cancel) ... ok
+test_events_done_and_quiet_commands_and_post_after_shutdown (FD_python.tests.test_worker.ThreadTests.test_events_done_and_quiet_commands_and_post_after_shutdown) ... ok
+test_scan_selection_mailbox_stays_on_single_worker_thread (FD_python.tests.test_worker.ThreadTests.test_scan_selection_mailbox_stays_on_single_worker_thread) ... ok
+test_shutdown_during_operation_discards_queued_mutation (FD_python.tests.test_worker.ThreadTests.test_shutdown_during_operation_discards_queued_mutation) ... ok
+test_shutdown_is_persistent_independent_and_closes_before_finished (FD_python.tests.test_worker.ThreadTests.test_shutdown_is_persistent_independent_and_closes_before_finished) ... ok
+test_wakeup_follows_done_and_finished_and_can_detach (FD_python.tests.test_worker.ThreadTests.test_wakeup_follows_done_and_finished_and_can_detach) ... ok
+test_catalog_source_import_update_and_language_stop_background (FD_python.tests.test_worker.WireTests.test_catalog_source_import_update_and_language_stop_background) ... ok
+test_real_bus_pwm_page_transitions_send_original_torque_frames (FD_python.tests.test_worker.WireTests.test_real_bus_pwm_page_transitions_send_original_torque_frames) ... ok
+
+----------------------------------------------------------------------
+Ran 30 tests in 0.233s
+
+OK

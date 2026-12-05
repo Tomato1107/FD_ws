@@ -1,0 +1,180 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 125
+ 
+
+wa-p=-b=-b=-b- tet
+-FF
+
+HITE Tete
+---F--r--r--r-
+
+---F--r--r--r-
+Sob SAL Lobe
+
+工
+
+1
+
+国
+
+L
+
+TFT 站
+-------- 二 -北上
+-HL
+
+1
+
+7
+
+E
+
+1
+
+上
+
+开
+
+国
+
+---FH--h--F--r-
+HITE Tete
+---F--r--r--r-
+
+ 
+
+ 
+
+ 
+
+TFT
+---F--r--r--r-
+
+oon a
+
+TFT
+--r--r--r--r-
+
+ 
+
+123
+
+120V
+
+电压 :
+
+-25
+
+电流 :
+
+1023
+
+位 置 :
+
+36°C
+
+JE:
+
+1023
+
+目标 :
+
+通信 正常 (0x00)
+
+状态 :
+
+ 
+
+bial)
+
+清空
+
+5
+
+文件 行 数 。 /homefdtest
+
+ 
+
+ 
+
+ 
+
+ 
+
+同步 写 Ros 扭矩 输出
+
+。* 普通 写
+
+异步 执行
+
+2490
+
+目标
+
+加 速度
+
+ 
+
+ 
+
+自动 调试
+
+EHH) 2500
+
+0
+
+20
+
+1023 POSEN
+
+结束
+
+ 
+
+ 
+
+关闭
+
+/dewttys4
+115200
+NONE
+
+100
+
+ 
+
+通信 设置
+Os
+波 特 率
+校 验 位
+超时
+
+ 
+
+ 
+
+ID 型 号
+
+2 STS3040
+
+3 33(FT22)
+
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+ 
+
+设置 ”记录 已 停止 ， 可 导出 CSV 离线 | TX 22056B/RX 61443 B .41744 hs

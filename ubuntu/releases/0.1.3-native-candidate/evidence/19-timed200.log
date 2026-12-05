@@ -1,0 +1,418 @@
+ACTION ["field", 363, 235, "200"]
+ACTION ["click", 750, 691]
+ACTION ["sleep", 2]
+ACTION ["shot", "49-recording-200ms-one-second"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+BO /devittys4
+
+下
+
+/dewttys4
+
+出 新
+
+波 特 率
+
+115200
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+ScServo
+
+关闭 。 简体 中 文
+
+4
+
+舵 机 列表
+
+(Se) 多数。 回升 级
+
+ID
+
+1
+
+-
+
+9
+
+oes FSS FOE Sins
+
+扭矩 输出
+
+舵 机 搜索
+
+目标 位 置
+
+2047 ”加 速度
+
+0
+
+速度
+
+0
+
+扭矩
+
+0
+
+写 入 目标
+
+停止
+
+Oo
+
+2047 ”目标
+
+[sssl
+
+忌 实时 反馈 采样 间隔 ms
+
+200 Vv SAMS
+
+2 sTs3040
+
+3 3.3(FT22)
+
+¥ titi 1023
+
+目标 1023 V 扭矩 123 V 速度 -25
+
+电流 88
+
+温度 36"C
+
+BEE 12.0V
+
+目标 速度 75 移动 1 状态 通信 正常 (0x00)
+
+2
+
+4 SM29BLMD
+
+ize
+
+Ee
+
+9 SCS215
+
+Ree
+
+ID 1.STS3215
+
+固件 3.0
+
+型 号 93
+
+字 节 序 0
+
+乞 选 设备 用 于 同步 写 。
+
+80
+
+at
+
+8
+
+8
+
+a4
+
+85
+
+86
+
+a7
+
+88
+
+上
+
+‘90
+
+更 新 型 号 配置
+
+iD
+
+10 BED
+
+0
+
+NV Baht
+
+0
+
+4095
+
+导入 离线 配置
+
+参考 下 限
+
+0
+
+Stim
+
+0
+
+曲线 ; 温度 /电压 10 ; 位 置 * 型 号 倍率 ; 速度 x 型 号 倍率 /10
+
+使 用 当前 目录 配置
+
+自动 扫描 起 点
+
+0
+
+终点
+
+1023
+
+ms
+
+100 AH 停止 运动 序列
+
+使 用 组 存 配置
+
+步 长
+
+4
+
+ms
+
+20
+
+ot
+
+数据 文件 /homeyfdtest/FD_datacsv
+
+选择 文件 ”时 长 秒 (0 不 限 )
+
+1
+
+导出 /开始 采集
+
+19 行 “清空 采集 文件 。 清除 曲线
+
+记录 已 停止 ， 可 导出 CSV 离线 | TX 10552 B/RX 29665 B .43004 hs
+
+操作 已 取消
+
+* 错误 详情
+ACTION ["assert_csv", "/home/fdtest/FD_data.csv", "recording-200ms.csv"]
+PASS actual CSV 19 rows
+ACTION ["click", 291, 107]
+ACTION ["field", 575, 178, "5"]
+ACTION ["click", 235, 254]
+ACTION ["shot", "50-id-register-selected"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 151
+BO /dev/ttys4
+
+下
+
+/devttys4
+
+Ra
+
+波 特 率
+
+5200
+
+5200
+
+Fa
+
+y
+
+ns
+
+o0
+
+ScServo
+
+y
+
+关闭 。 简体 中 文
+
+舵 机 列表
+
+et (BW) mene
+
+ID
+
+1
+
+-
+
+9
+
+谈 取 参数 。 保存 参数 载 和 参数
+
+在 线 载 入
+
+恢复 参数 。。 中 位 校准
+
+舵 机 搜索
+
+设备 内 备份 编辑 默认 参数 筛选 5
+
+停止
+
+等 待 参 数 反馈
+
+地 址
+
+名 称
+
+值
+
+默认
+
+大 小
+
+区 域
+
+权限
+
+范围
+
+[sssl
+
+2 STS3040
+
+ID
+
+_
+
+0
+
+1
+
+EPROM
+
+BS
+
+0
+
+253
+
+国
+
+3 3.3(FT22)
+
+5
+
+最 低 输入 电压 一
+
+1
+
+EPROM
+
+BS
+
+254
+
+4 SM29BLMD
+
+25
+
+积分 限制
+
+1
+
+EPROM
+
+BS
+
+254
+
+9 SCS215
+
+35
+
+保护 时 间
+
+80
+
+EPROM
+
+BS
+
+254
+
+55
+
+‘sie
+
+SRAM
+
+BS
+
+ID 1.STS3215
+
+国 件 3.0
+
+56
+
+当前 位 置
+
+SRAM
+
+RR
+
+型 号 93
+
+58
+
+当前 速度
+
+SRAM
+
+RR
+
+FBO
+
+65
+
+SOARES,
+
+SRAM
+
+RR
+
+乞 选 设备 用 于 同步 写 。
+
+85
+
+10
+
+254
+
+加 速度 限制
+
+DEFAULT 默认
+
+更 新 型 号 配置
+
+5:1D
+
+0
+
+写 入 并 回 读
+
+导入 离线 配置
+
+使 用 当前 目录 配置
+
+使 用 组 存 配置
+
+记录 已 停止 ， 可 导出 CSV 离线 | TX 10552 B/RX 29665B .43004 hs
+
+操作 已 取消
+
+* 错误 详情

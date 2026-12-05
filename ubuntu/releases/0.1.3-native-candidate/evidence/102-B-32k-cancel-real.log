@@ -1,0 +1,92 @@
+ACTION ["controls", {"firmware_delay": 0.08}]
+ACTION ["mark", "B-32k-cancel-real"]
+ACTION ["click", 527, 450]
+ACTION ["sleep", 0.8]
+ACTION ["click", 1065, 711]
+ACTION ["sleep", 0.6]
+ACTION ["assert_kind", "B-32k-cancel-real", "firmware"]
+PASS fresh wire events firmware 20
+ACTION ["assert_no_more_kind", "firmware", 0.8]
+PASS stopped wire operation firmware
+ACTION ["shot", "213-B-32k-firmware-cancelled"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 132
+Com Settings
+Com [eevitys4 ¥
+BaudR 115200
+opay NONE 了
+TimeOut 100
+
+Close
+
+ 
+
+Search
+
+Servo List}
+
+ 
+
+ID Model
+
+1 STS3215
+
+2 sTs3040
+
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+ID OK Fail us. Mean ps bits.
+1X0B/RX0B-Failures 0
+
+Test
+
+Clear
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language 一 一 一
+
+English a
+
+ 
+
+ 
+
+ 
+
+Firmware update
+
+GB i1gs12
+
+Online
+
+Open
+
+Upgrade
+
+ 
+
+ 
+
+Settings Operation failed Offline | TX0B/RXOB-Ops
+
+Firmware upgrade cancelled; the device may remain in its bootloader
+ACTION ["controls", {}]

@@ -1,0 +1,18 @@
+
+running 13 tests
+test worker::tests::persistent_shutdown_discards_queued_move_and_page_without_cancel ... ok
+test worker::tests::parameter_timeout_retains_device_backs_off_and_recovers_without_modal_spam ... ok
+test worker::tests::cancellation_disables_every_background_source_and_rejects_pending_write ... ok
+test worker::tests::cancelled_page_change_cannot_restore_pwm_torque_or_restart_polling ... ok
+test worker::tests::pwm_page_entry_and_exit_write_configured_torque_address_once ... ok
+test worker::tests::pwm_toggle_failure_does_not_start_parameter_polling ... ok
+test worker::tests::parameter_status_uses_packet_flags_except_modbus_named_register ... ok
+test worker::tests::non_pwm_and_absent_torque_register_do_not_write_on_page_changes ... ok
+test worker::tests::failed_selection_clears_previous_device_before_protocol_change ... ok
+test worker::tests::shutdown_flag_finishes_without_queue_space_or_shutdown_command ... ok
+test worker::tests::sync_targets_must_be_present_and_compatible ... ok
+test worker::tests::online_firmware_text_preserves_version_identity_and_metadata ... ok
+test worker::tests::shutdown_signals_completion_and_disconnected_sender_also_finishes ... ok
+
+test result: ok. 13 passed; 0 failed; 0 ignored; 0 measured; 46 filtered out; finished in 0.00s
+

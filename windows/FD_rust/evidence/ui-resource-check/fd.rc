@@ -1,0 +1,4 @@
+#pragma code_page(65001)
+LANGUAGE 9, 1
+187 ICON "F:/HT_workspace/ida_ws/FD_rust/assets/fd.ico"
+1 24 "F:/HT_workspace/ida_ws/FD_rust/assets/app.manifest"

@@ -1,0 +1,49 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 156
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+调试 编程 升级
+端 D 号 Mevityst v
+wee 115200 二 保存 参数 RASH 在 线 载 入 恢复 参数 中 位 校准
+waety NONE 了 了 地 址 AR 值 ae ee
+ay 100 51 PROM ee
+关闭
+舵 机 搜索
+搜索
+oes 确认 设备 操作
+[srssz15] 恢复 设备 参数 可 能 改变 |D 和 波 特 率 。 完 成 后 需 重 新 搜索 。
+2 sTs3040 取消 ATT
+3 3.3(FT22)
+4 sw298LMD
+9 scsots
+we
+简体 中 文 v
+
+设置 ”中 位 校准 指 兮 已 发 送 离线
+
+ 
+
+ 
+
+ 
+
+TX 34702B/RX 103688 B .42844 hs
+
+通信 正常 (0x00)
+
+筛选
+
+编辑 默认 参数
+设备 内 备份

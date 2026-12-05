@@ -1,0 +1,1 @@
+[["click",767,455],["sleep",0.8],["shot","183-final-app-overwrite-confirm"],["key","Escape"],["assert_file_unchanged","/home/fdtest/final-013-export.xdat","/home/fdtest/final-013-export.snapshot"],["shot","184-final-overwrite-cancelled"]]

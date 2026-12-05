@@ -1,0 +1,42 @@
+    #[test]
+    #[ignore = "Creates its own briefly visible UI; never opens hardware"]
+    fn paint_loop_diagnostic() {
+        unsafe {
+            let ui = HiddenUi::new();
+            let hwnd = ui.runtime.main.get();
+            let pages = ui.runtime.app.borrow().pages;
+            observe(hwnd);
+            for page in pages { observe(page); }
+            let list = GetDlgItem(hwnd,1172);
+            let header = SendMessageW(list,LVM_GETHEADER,0,0) as HWND;
+            observe(header);
+            ShowWindow(hwnd,SW_SHOWNOACTIVATE);
+            let pump = |milliseconds: u64, dialog_route: bool| {
+                let until = std::time::Instant::now() + std::time::Duration::from_millis(milliseconds);
+                let mut msg: MSG = zeroed();
+                let mut count = 0;
+                while std::time::Instant::now() < until {
+                    if PeekMessageW(&mut msg,null_mut(),0,0,PM_REMOVE) != 0 {
+                        let page = {let app = ui.runtime.app.borrow();app.pages[app.tab]};
+                        if !dialog_route || (IsDialogMessageW(page,&msg)==0 && IsDialogMessageW(hwnd,&msg)==0) {
+                            TranslateMessage(&msg); DispatchMessageW(&msg);
+                        }
+                        count += 1;
+                    } else { std::thread::sleep(std::time::Duration::from_millis(1)); }
+                }
+                count
+            };
+            let mut reports = vec![];
+            for (composed, dialog_route) in [(true,false),(false,false),(false,true)] {
+                let style = GetWindowLongPtrW(hwnd,GWL_EXSTYLE);
+                SetWindowLongPtrW(hwnd,GWL_EXSTYLE,if composed {style | WS_EX_COMPOSITED as isize} else {style & !(WS_EX_COMPOSITED as isize)});
+                RedrawWindow(hwnd,null(),null_mut(),RDW_INVALIDATE | RDW_ALLCHILDREN | RDW_ERASE);
+                pump(250, dialog_route);
+                CONTROL_MESSAGES.with(|controls| for control in controls.borrow_mut().values_mut() {control.paints=[0;3];});
+                let dispatched = pump(500, dialog_route);
+                let entries = CONTROL_MESSAGES.with(|controls| controls.borrow().iter().map(|(h,c)| serde_json::json!({"id":GetDlgCtrlID(*h as HWND),"class":c.class,"paints":c.paints,"update_pending":GetUpdateRect(*h as HWND,null_mut(),0)!=0})).collect::<Vec<_>>());
+                reports.push(serde_json::json!({"composited":composed,"dialog_route":dialog_route,"dispatched":dispatched,"windows":entries}));
+            }
+            std::fs::write(std::path::Path::new(env!("CARGO_MANIFEST_DIR")).join("evidence/paint-loop-diagnostic.json"),serde_json::to_vec_pretty(&reports).unwrap()).unwrap();
+        }
+    }

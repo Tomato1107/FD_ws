@@ -1,0 +1,52 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+at 编程 Hh
+woe — /devittys4 v
+wee (115200 保存 参数 mAs 数 在 线 乱入 恢复 参数
+位 NONE 了 Sk m 有 表 值 区域 。 读 写
+100 >t EPROM es
+关闭
+sem
+搜索
+ID 型 号
+2 STS3040
+3 3.3(FT22)
+4 sMz9BLVD
+9 scs215
+we
+be ¥
+
+ 
+
+ 
+
+设置 ”选中 D:1 MR | TX 347028 /RX 103688 B-42844 ps
+总 线 已 经 存在 此 ID。 请 选择 其 他 ID。
+* 错误 详情
+
+通信 正常 (0x00)
+
+范围 0.… 253
+默认 0

@@ -1,0 +1,10 @@
+ACTION ["mark", "normal"]
+ACTION ["field", 332, 178, "1234"]
+ACTION ["sleep", 1]
+ACTION ["assert_write", "normal", {"id": 1, "address": 41, "data": "00d2040000000000", "deferred": false}]
+Traceback (most recent call last):
+  File "/home/fdtest/ui_ctl.py", line 75, in <module>
+    print('ACTION',json.dumps(a,ensure_ascii=False),flush=True);action(a)
+  File "/home/fdtest/ui_ctl.py", line 53, in action
+    assert found, ('Missing actual wire write',a)
+AssertionError: ('Missing actual wire write', ['assert_write', 'normal', {'id': 1, 'address': 41, 'data': '00d2040000000000', 'deferred': False}])

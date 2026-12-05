@@ -1,0 +1,33 @@
+ACTION ["click", 175, 213]
+ACTION ["click", 174, 301]
+ACTION ["sleep", 4]
+ACTION ["click", 105, 420]
+ACTION ["mark", "B-normal"]
+ACTION ["field", 565, 561, "2520"]
+ACTION ["assert_write", "B-normal", {"address": 41, "deferred": false, "id": 1}]
+PASS actual wire write {'address': 41, 'deferred': False, 'id': 1}
+ACTION ["assert_state", 1, "target", 2520]
+PASS peer state [1, 'target', 2520]
+ACTION ["click", 500, 462]
+ACTION ["mark", "B-deferred"]
+ACTION ["field", 565, 561, "2525"]
+ACTION ["assert_write", "B-deferred", {"address": 41, "deferred": true, "id": 1}]
+PASS actual wire write {'address': 41, 'deferred': True, 'id': 1}
+ACTION ["assert_state", 1, "target", 2520]
+PASS peer state [1, 'target', 2520]
+ACTION ["click", 680, 558]
+ACTION ["sleep", 0.3]
+ACTION ["assert_state", 1, "target", 2525]
+PASS peer state [1, 'target', 2525]
+ACTION ["click", 49, 418]
+ACTION ["click", 49, 448]
+ACTION ["click", 400, 462]
+ACTION ["mark", "B-sync"]
+ACTION ["field", 565, 561, "2530"]
+ACTION ["assert_write", "B-sync", {"address": 41, "id": 1}]
+Traceback (most recent call last):
+  File "/home/fdtest/ui_ctl.py", line 120, in <module>
+    print('ACTION',json.dumps(a,ensure_ascii=False),flush=True);action(a)
+  File "/home/fdtest/ui_ctl.py", line 57, in action
+    assert found, ('Missing actual wire write',a)
+AssertionError: ('Missing actual wire write', ['assert_write', 'B-sync', {'address': 41, 'id': 1}])

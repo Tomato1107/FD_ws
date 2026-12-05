@@ -1,0 +1,68 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 155
+通信 设置
+eos
+
+超时
+
+/devtbys4
+115200
+NONE
+
+100
+
+关闭
+
+ 
+
+ 
+
+ 
+
+ID 型 号
+
+ 
+
+9 SCS215
+
+1 STS3215
+2 STS3040
+3 33(FT22)
+
+4 SM29BLMD
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+调试 编程 升级
+保存 参数 载 入 参数 在 线 载 入 恢复 参数 中 位 校准
+ht ER 值 ee RS
+
+ 
+
+ 
+
+ 
+
+设置 ”操作 失败 离线 | TX 336B/RX 705B .45856 hs
+参数 所 人 失败， 设备 参数 可 能 已 部 分 改写 。 重 新 读 了 并 核对 参数 后 再 操作 。
+
+* 错误 详情
+
+通信 超时
+
+B
+
+谈 取 参数
+编辑 默认 参数
+
+设备 内 备份

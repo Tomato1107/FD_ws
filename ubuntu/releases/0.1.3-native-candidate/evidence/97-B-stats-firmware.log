@@ -1,0 +1,306 @@
+ACTION ["click", 571, 36]
+ACTION ["controls", {"drop_every": 3}]
+ACTION ["click", 984, 375]
+ACTION ["sleep", 2]
+ACTION ["click", 984, 375]
+ACTION ["controls", {}]
+ACTION ["shot", "202-final-B-mixed-statistics"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+Com Settings
+Com [eevitys4 ¥
+BaudR 115200
+pPaity NONE 了
+TimeOut 100,
+
+Close
+
+ 
+
+Search
+
+Servo List 一 一
+
+ 
+
+ID Model
+
+2 STS3040
+
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+D ok Fl is_— Mean ps kbit/s
+1 17-9 112535 5676.5 0.00
+2 1 8 46627 524100 532
+‘TX 4358 B/RX 11654 B - Failures 17
+
+ 
+
+Clear
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language 一 一 一 一
+
+English 内
+
+ 
+
+ 
+
+Firmware update
+
+ 
+
+@-of
+
+Online
+
+Open
+
+Upgrade
+
+ 
+
+ 
+
+Settings Communication test stopped Offline | TX 4358B/RX 11654B- 112535 ys
+ACTION ["click", 1070, 375]
+ACTION ["shot", "203-final-B-statistics-cleared"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+Com Settings
+Com [eevitys4 ¥
+BaudR 115200
+pPaity NONE 了
+TimeOut 100,
+
+Close
+
+ 
+
+Servo List
+
+Search
+
+ 
+
+ID Model
+
+2 STS3040
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+ID OK Fail 上 由 Mean ps bits.
+TX0B/RX0B-FailuresO
+
+Test
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language
+
+ 
+
+English 内
+
+ 
+
+ 
+
+Firmware update
+
+ 
+
+@-of
+
+Online
+
+Open
+
+Upgrade
+
+ 
+
+ 
+
+Settings Communication statistics cleared Offline | TXOB/RXOB-Ops
+ACTION ["click", 925, 711]
+ACTION ["sleep", 1.5]
+ACTION ["click", 440, 295]
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/firmware.bin"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 0.8]
+ACTION ["shot", "204-final-B-firmware-loaded"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 132
+‘Com Settings
+
+com /dewtbys4 ¥
+BaudR 115200 ¥
+DPaity NONE ¥
+Timeout 100
+
+Close
+
+ 
+
+Servo List
+
+Search
+
+ 
+
+ID Model
+
+2 sTs3040
+
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+ID OK Fail 上 由 Mean ps bits.
+TX0B/RX0B-FailuresO
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language
+
+ 
+
+English 内
+
+ 
+
+ 
+
+ 
+
+Test Clear
+Firmware update
+/home/fdtest/Firmware.bin
+Bus- 128 bytes -0x0000
+@-op
+Online Open Upgrade
+
+ 
+
+ 
+
+Settings Firmware loaded; verify the model before upgrading Offline | TX0B/RXOB-Oys
+ACTION ["click", 1065, 711]
+ACTION ["shot", "205-final-B-firmware-confirm"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 130
+Com Settings
+
+ 
+
+ 
+
+ 
+
+ 
+
+com [devfttys4 ¥
+BaudR 115200
+DPaity NONE ov
+TimeOut 100
+Close
+Servo List.
+Search
+ID Model
+2 srs3040
+3 33(FT22)
+4 SM29BLMD
+9 scs215
+Language
+English a
+
+Debug Programming Upgrade
+Communication test
+
+ID OK Fail «= s_ Mean ps kbit/s.
+1X0B/RX0B-FailuresO
+
+Confirm device operation
+
+/home/fatestfirmware.bin
+Verify this firmware matches the device. Cancelling cannot
+undo data already written,
+
+Firmware update
+
+Cancel Apply
+
+/rome/fdtest/firmware.bin
+
+Bus- 128 bytes -0x0000
+
+Go
+
+ 
+
+Online
+
+‘Open
+
+Test
+
+Clear
+
+Upgrade
+
+ 
+
+Settings Firmware loaded; verify the model before upgrading Offline | TX0B/RXOB-Oys

@@ -1,0 +1,72 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+Com Settings
+Com [eevitys4 ¥
+BaudR 115200
+pPaity NONE 了
+TimeOut 100,
+
+Close
+
+ 
+
+Search
+
+Servo List 一 一
+
+ 
+
+ID Model
+
+1 SrS3215
+
+2 STS3040
+
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+ID OK Fail 上 由 Mean ps bits.
+TX0B/RX0B-FailuresO
+
+Test Clear
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language 一 一 一 一
+
+English 内
+
+ 
+
+ 
+
+Firmware update
+
+ 
+
+ 
+
+Online Open Upgrade
+
+ 
+
+ 
+
+Settings Transfer complete; search and verify version Offline | TX0B/RX0B-Oys

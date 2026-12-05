@@ -1,0 +1,87 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 124
+‘Com Settings
+Com /Aevittys4-v
+BaudR 115200 ¥
+bpaty NONE ¥
+TimeOut 100
+
+Close
+
+ 
+
+Servo List
+Search
+
+ 
+
+ID Model
+
+1 STS3215
+2 sTs3040
+3 33(FT22)
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language
+English a
+
+ 
+
+ 
+
+ 
+
+ 
+
+Debug Upgrade
+save Load Online RE Offset
+[Address Memory Value Area RW
+0 Frmare Main Version NO. 2000 INFO. RO
+1 Firmware Secondary Version NO. 2005 INFO Default
+2 Firmware Release Date(Year) 。 2026 。 INFO 。 RO
+3 Firmware Release Date(Month) 12 INFO RO
+10 4 EPROM RW
+11 Baud Rate 2 EPROM RW
+12 Return Delay Time 500 EPROM RW
+13 Min Position Limit 0 EPROM RW
+14 Max Position Limit 0 EPROM RW
+15 Position Offset Value 0 EPROM RW
+16 Work Mode 0 EPROM RW
+17 Position PGain 32 EPROM RW
+18 Position D Gain 0 EPROM RW
+19 Position | Gain 0 EPROM RW
+20 Velocity P Gain 32 EPROM RW
+21 Velocity ! Gain 0 EPROM RW
+128 Goal Position 0 SRAM RW
+129 _ Torque Enable 0 SRAM 。RwW
+
+ 
+
+ 
+
+ 
+
+Normal (0x00)
+
+Filter
+
+Read parameters
+Edit defaults
+Back up in device
+
+Save
+
+ 
+
+Settings Select ID:4 Offline
+
+‘TX 31496 B / RX 95555 B - 46793 ps

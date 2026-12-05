@@ -1,0 +1,63 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+通信 设置
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+jeep 100
+
+关闭
+
+ 
+
+ 
+
+ID 型 号
+
+1 STS3215
+2 STS3040
+3 33(FT22)
+
+9 SCS215
+
+ 
+
+oe
+
+通信 测试
+
+1D oh FRB Ls 平均 1s it’s
+TX 23832 B/ RX 66549 B- Sei 1
+
+清除
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+固件 升级
+
+@-of
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+
+ 
+
+设置 ”选中 D:4 离线 | TX 23832 B/RX 66549B.43104 hs

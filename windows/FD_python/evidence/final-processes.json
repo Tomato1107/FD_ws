@@ -1,0 +1,34 @@
+[
+  {
+    "Id": 51320,
+    "Name": "FD.exe",
+    "Path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD.exe",
+    "Responding": true,
+    "WindowTitle": "FT SCServo Debug V1.9.8.5",
+    "CommandLine": "\"F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD.exe\" "
+  },
+  {
+    "Id": 40552,
+    "Name": "FD_rust.exe",
+    "Path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD_rust.exe",
+    "Responding": true,
+    "WindowTitle": "FT SCServo Debug V1.9.8.5",
+    "CommandLine": "\"F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD_rust.exe\" --offline --language zh"
+  },
+  {
+    "Id": 9116,
+    "Name": "FD_python.exe",
+    "Path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD_python.exe",
+    "Responding": true,
+    "WindowTitle": "",
+    "CommandLine": "\"F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD_python.exe\" --offline --language zh"
+  },
+  {
+    "Id": 46128,
+    "Name": "FD_python.exe",
+    "Path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD_python.exe",
+    "Responding": true,
+    "WindowTitle": "FT SCServo Debug V1.9.8.5",
+    "CommandLine": "\"F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD_python.exe\" --offline --language zh"
+  }
+]

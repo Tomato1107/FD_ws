@@ -1,0 +1,128 @@
+ACTION ["sleep", 1]
+ACTION ["shot", "102-async-import-confirm"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+通信 设置 一 一 一 一 一 一 调试
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ate He
+端 D 号 Mevittyst vy
+1 保存 参数 mae HRA 恢复 参数 中 位 校准
+把 位 。 NONE 了 oie era a nd SHEER (0:00)
+way 100 0 BENE = 3 EPROM 只 读
+1 mR =O EpROM 只 半
+aa 32 WRECK = 9 EPROM. RR
+4 OURS = 3 EPROM BHA ee
+ee os 5 ID 1 EPROM 读 写 ae
+6 tee 4 EPROM. kt eames
+7 预 可 地 址 0 EPROM. kt 四
+Cae 8 EMER 1 EpROM RE
+a ee
+[sts221s ] ee a oe
+ae 13 。。 最 高 浊 = 66 EPROM 读 写
+2 14 RAGE 80 。。 EpROM RE
+Senne 15 RYBMAGER © 40, EPROM RE
+oes 16 eKHBE 1000 EPROM aR
+18 相位 0 EPROM 读 写
+19 feat 37 EPROM aR
+20 。 LED 报 车 条 件 。 37 EPROM aR
+21 P 比 例 系 数 32 EPROM 读 写
+22 D 微分 系数 32 EPROM 读 写
+i 23 1 积分 系数 0 EPROM j<5
+mee * 24 UNE 0 EPROM. kt
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”选中 D:1 离线 | TX 336B/RX705B.45856 hs
+ACTION ["mark", "013-cancel-import"]
+ACTION ["key", "Escape"]
+ACTION ["sleep", 0.5]
+ACTION ["assert_no_write", "013-cancel-import"]
+PASS no write 013-cancel-import
+ACTION ["click", 450, 94]
+ACTION ["sleep", 1]
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/原版布局参数.xdat"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 1]
+ACTION ["shot", "103-async-import-ready"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+通信 设置 一 一 一 一 一 一 调试
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ate He
+端 D 号 Mevittyst vy
+1 保存 参数 mae HRA 恢复 参数 中 位 校准
+把 位 。 NONE 了 oie era a nd SHEER (0:00)
+way 100 0 BENE = 3 EPROM 只 读
+1 mR =O EpROM 只 半
+aa 32 WRECK = 9 EPROM. RR
+4 OURS = 3 EPROM BHA ee
+ee os 5 ID 1 EPROM 读 写 ae
+6 tee 4 EPROM. kt eames
+7 预 可 地 址 0 EPROM. kt 四
+Cae 8 EMER 1 EpROM RE
+a ee
+[sts221s ] ee a oe
+ae 13 。。 最 高 浊 = 66 EPROM 读 写
+2 14 RAGE 80 。。 EpROM RE
+Senne 15 RYBMAGER © 40, EPROM RE
+oes 16 eKHBE 1000 EPROM aR
+18 相位 0 EPROM 读 写
+19 feat 37 EPROM aR
+20 。 LED 报 车 条 件 。 37 EPROM aR
+21 P 比 例 系 数 32 EPROM 读 写
+22 D 微分 系数 32 EPROM 读 写
+i 23 1 积分 系数 0 EPROM j<5
+mee * 24 UNE 0 EPROM. kt
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”选中 D:1 离线 | TX 336B/RX705B.45856 hs

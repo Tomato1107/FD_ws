@@ -1,0 +1,12 @@
+   Compiling fd-live-com5-check v0.1.0 (F:\HT_workspace\ida_ws\FD_rust\evidence\live-com5-check)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 1.08s
+     Running unittests main.rs (FD_rust\evidence\live-com5-check\target\debug\build\fd-live-com5-check/f74759429da1fc1d\out\fd_live_com5_check-f74759429da1fc1d.exe)
+
+running 4 tests
+test runner_tests::goals_are_small_clamped_and_restore_prior ... ok
+test runner_tests::guard_rejects_fault_missing_fields_and_excursion ... ok
+test runner_tests::cleanup_error_keeps_original_failure_and_attempts_readback ... ok
+test runner_tests::cleanup_restores_all_seven_bytes_and_captures_exact_transfers ... ok
+
+test result: ok. 4 passed; 0 failed; 0 ignored; 0 measured; 54 filtered out; finished in 0.30s
+

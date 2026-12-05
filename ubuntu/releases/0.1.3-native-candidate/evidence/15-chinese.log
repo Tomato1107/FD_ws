@@ -1,0 +1,1415 @@
+ACTION ["click", 110, 106]
+ACTION ["sleep", 1]
+ACTION ["click", 80, 227]
+ACTION ["sleep", 1]
+ACTION ["shot", "35-zh-debug"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+BO /devittys4
+
+下
+
+/dewttys4
+
+出 新
+
+波 特 率
+
+115200
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+ScServo
+
+关闭 。 简体 中 文
+
+4
+
+舵 机 列表
+
+“Bt 参数 。 固件 升级
+
+ID
+
+1
+
+-
+
+9
+
+oes FSS FOE Sins
+
+扭矩 输出
+
+舵 机 搜索
+
+目标 位 置
+
+2047 ”加 速度
+
+0
+
+速度
+
+0
+
+扭矩
+
+0
+
+写 入 目标
+
+停止
+
+Oo
+
+2047 ”目标
+
+[sssl
+
+忌 实时 反馈 采样 间隔 ms
+
+50
+
+Vv SAS
+
+2 sTs3040
+
+3 33(FT22)
+
+Y fit 2047
+
+目标 2047 V 扭矩 123 V 速度 -25
+
+电流 88
+
+温度 36"C
+
+电 甘 120V
+
+目标 速度 75 移动 1 状态 通信 正常 (0x00)
+
+4 SMxxBLMD
+
+2
+
+ze
+
+nee
+
+9 SCS215
+
+REO
+
+ID 1.STS3215
+
+国 件 3.0
+
+型 号 93
+
+字 节 序 0
+
+乞 选 设备 用 于 同步 写 。
+
+更 新 型 号 配置
+
+117
+
+118
+
+119
+
+120
+
+1
+
+122
+
+123
+
+124
+
+125
+
+126
+
+127
+
+导入 离线 配置
+
+使 用 当前 目录 配置
+
+aD
+
+10 BED
+
+0
+
+Baht
+
+0
+
+4095
+
+使 用 组 存 配置
+
+参考 下 限
+
+0
+
+Stim
+
+0
+
+曲线 ; 温度 /电压 10 ; 位 置 * 型 号 倍率 ; 速度 x 型 号 倍率 /10
+
+自动 扫描 起 点
+
+0
+
+终点
+
+1023
+
+ms
+
+2500 。 扫描 。 停止 运动 序列
+
+步 长
+
+4
+
+ms
+
+20
+
+ot
+
+数据 文件 /homeyfdtest/FD_datacsv
+
+选择 文件 ”时 长 秒 (0 不 限 )
+
+0
+
+导出 /开始 采集 ”0 行 ”清空 采集 文件 。 清除 曲线
+
+选中 ID:1 离线 | TX 8384B/RX 27214B.42619 hs
+ACTION ["controls", {"packet_status": 5}]
+ACTION ["sleep", 1]
+ACTION ["shot", "36-zh-faults"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+BO /devittys4
+
+下
+
+/dewttys4
+
+出 新
+
+波 特 率
+
+115200
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+ScServo
+
+关闭 。 简体 中 文
+
+4
+
+舵 机 列表
+
+“Bt 参数 。 固件 升级
+
+ID
+
+1
+
+-
+
+9
+
+oes FSS FOE Sins
+
+扭矩 输出
+
+舵 机 搜索
+
+目标 位 置
+
+2047 ”加 速度
+
+0
+
+速度
+
+0
+
+扭矩
+
+0
+
+写 入 目标
+
+停止
+
+Oo
+
+2047 ”目标
+
+[sssl
+
+忌 实时 反馈 采样 间隔 ms
+
+50
+
+Vv SAS
+
+2 sTs3040
+
+3 33(FT22)
+
+Y fit 2047
+
+目标 2047 V 扭矩 123 V 速度 -25
+
+电流 88
+
+温度 36"C
+
+电 甘 120V
+
+目标 速度 75 移动 1 状态 过 压 / 欠 压 ` 过热 (0x05)
+
+4 SMxxBLMD
+
+2
+
+ze
+
+HE ®
+
+9 SCS215
+
+Ree
+
+ID 1.STS3215
+
+国 件 3.0
+
+型 号 93
+
+字 节 序 0
+
+乞 选 设备 用 于 同步 写 。
+
+更 新 型 号 配置
+
+125
+
+126
+
+127
+
+128
+
+129
+
+30
+
+131
+
+132
+
+133
+
+Ba
+
+135
+
+导入 离线 配置
+
+使 用 当前 目录 配置
+
+aD
+
+10 BED
+
+0
+
+Baht
+
+0
+
+4095
+
+使 用 组 存 配置
+
+参考 下 限
+
+0
+
+Stim
+
+0
+
+曲线 ; 温度 /电压 10 ; 位 置 * 型 号 倍率 ; 速度 x 型 号 倍率 /10
+
+自动 扫描 起 点
+
+0
+
+终点
+
+1023
+
+ms
+
+2500 。 扫描 。 停止 运动 序列
+
+步 长
+
+4
+
+ms
+
+20
+
+ot
+
+数据 文件 /homeyfdtest/FD_datacsv
+
+选择 文件 ”时 长 秒 (0 不 限 )
+
+0
+
+导出 /开始 采集
+
+0 行 “清空 采集 文件 。 清除 曲线
+
+选中 ID:1 离线 | TX 9552 B/RX 30572 B .42075 hs
+ACTION ["controls", {}]
+ACTION ["click", 303, 107]
+ACTION ["sleep", 1]
+ACTION ["shot", "37-zh-parameters"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 149
+BO /devittys4
+
+下
+
+/devttys4
+
+Ra
+
+波 特 率
+
+5200
+
+5200
+
+Fa
+
+y
+
+超时 ms
+
+o0
+
+ScServo
+
+y
+
+关闭 。” 简体 中 文
+
+舵 机 列表
+
+wet (Ba) ars
+
+ID
+
+1
+
+-
+
+9
+
+谈 取 参数 。 保存 参数 载 和 参数
+
+在 线 载 入
+
+恢复 参数 。。 中 位 校准
+
+舵 机 搜索
+
+设备 内 备份 编辑 默认 参数 筛选
+
+停止
+
+设备 状态 通信 正常 (0x00)
+
+[sssl
+
+地 址
+
+名 称
+
+值
+
+大 小
+
+区 域
+
+权限
+
+范围
+
+0
+
+园 件 主 版 本 号
+
+EPROM
+
+RR
+
+2 sTs3040
+
+1
+
+EPROM
+
+3 3.3(FT22)
+
+国 件 次 版 本 号
+
+RR
+
+EPROM
+
+4 SMxxBLMD
+
+舵 机 主 版 本 号
+
+RR
+
+9 SCS215
+
+舵 机 次 版 本 号
+
+EPROM
+
+ID
+
+EPROM
+
+253
+
+ID 1.STS3215
+
+国 件 3.0
+
+Bee
+
+EPROM
+
+型 号 93
+
+预 留 地 址
+
+EPROM
+
+254
+
+字 节 序 0
+
+应 答 状态 级 别
+
+EPROM
+
+乞 选 设备 用 于 同步 写 。
+
+最 小 角度 限制
+
+EPROM
+
+更 新 型 号 配置
+
+"
+
+最 大 角度 限制
+
+EPROM
+
+导入 离线 配置
+
+B
+
+最 高 温度 上 限
+
+80
+
+80
+
+EPROM
+
+100
+
+使 用 当前 目录 配置
+
+14
+
+最 高 输入 电压
+
+80
+
+80
+
+EPROM
+
+254
+
+使 用 组 存 配置
+
+15
+
+最 低 输入 电压
+
+EPROM
+
+254
+
+16
+
+最 大 扭矩
+
+1000
+
+1000
+
+EPROM
+
+1000
+
+18
+
+相位
+
+EPROM
+
+254
+
+19
+
+37
+
+37
+
+EPROM
+
+254
+
+印 载 条 件
+
+选中 D:1 离线 | TX 10528 B/RX 33378 B .44532 hs
+ACTION ["click", 366, 107]
+ACTION ["shot", "38-zh-firmware"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+BO /devittys4
+
+下
+
+/dewttys4
+
+出 新
+
+波 特 率
+
+115200
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+ScServo
+
+y
+
+关闭 。 简体 中 文
+
+4
+
+舵 机 列表
+
+eon (aa)
+
+ID
+
+1
+
+-
+
+9
+
+HEX 模式 。 Bus
+
+Y
+
+打开 固件 。 在 线 检测
+
+升级 固件
+
+取消 传输
+
+舵 机 搜索
+
+停止
+
+[sssl
+
+@o
+
+2 sTs3040
+
+3 3.3(FT22)
+
+MAEM || 清除 统计 最 近 耗 时 ( 最 大 ) 44532 hs . TX 10528 B . RX 33378 B .失败 0
+
+通信 测试 已 停止
+
+4 SMxxBLMD
+
+ID
+
+成 功 ”失败 ”响应 hs PIG Ys kbit/s
+
+9 SCS215
+
+升级 前 核对 设备 型 号 和 固件 。 传 输 成 功 后 需要 重新 搜索 设备 ， 并 核验 版 本 和 运动 功能 。
+
+ID 1.STS3215
+
+固件 3.0
+
+型 号 93
+
+字 节 序 0
+
+乞 选 设备 用 于 同步 写 。
+
+更 新 型 号 配置
+
+导入 离线 配置
+
+使 用 当前 目录 配置
+
+使 用 组 存 配置
+
+选中 ID:1 BR | TX 10528 B/RX 33378 B - 44532 ys
+ACTION ["resize", 960, 700]
+ACTION ["shot", "39-zh-small-firmware"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+Warning:guessing pitch as xheight on row 1, block 11
+Warning:guessing pitch as xheight on row 1, block 43
+BO /devittys4
+
+下
+
+/devttyS4
+
+出 新
+
+波 特 率
+
+115200
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+ScServo
+
+y
+
+关闭 。 简体 中 文
+
+Y
+
+舵 机 列表
+
+ae om (aa)
+
+ID
+
+1
+
+-
+
+9
+
+HEX ist Bus
+
+Y
+
+打开 固件 。 在 线 检测
+
+升级 固件
+
+取消 传输
+
+舵 机 搜索
+
+停止
+
+[sssl
+
+@o
+
+2 sTs3040
+
+3 3.3(FT22)
+
+MAEM || 清除 统计 ”最近 耗 时 ( 最 大 ) 44532 hs. TX 10528 B . RX 33378 B .失败 0
+
+通信 测试 已 停止
+
+4 SMxxBLMD
+
+ID
+
+成 功 ”失败 ”响应 hs PIG Ys kbit/s
+
+9 SCS215
+
+升级 前 核对 设备 型 号 和 固件 。 传 输 成 功 后 需要 重新 搜索 设备 ， 并 核验 版 本 和 运动 功能 。
+
+ID 1.STS3215
+
+固件 3.0
+
+型 号 93
+
+字 节 序 0
+
+乞 选 设备 用 于 同步 写 。
+
+更 新 型 号 配置
+
+导入 离线 配置
+
+使 用 当前 目录 配置
+
+使 用 缓存 配置
+
+选中 ID:1 WR | TX 10528 B/RX 33378 B - 44532 ys
+ACTION ["click", 303, 107]
+ACTION ["shot", "40-zh-small-parameters"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 151
+BO /devittys4
+
+下
+
+/devttys4
+
+Ra
+
+波 特 率
+
+5200
+
+5200
+
+Fa
+
+y
+
+ns
+
+o0
+
+ScServo
+
+y
+
+关闭 。” 简体 中 文
+
+HAMAR
+
+wet (Ba) ae
+
+ID
+
+1
+
+-
+
+9
+
+谈 取 参数 。 保存 参数 载 和 参数
+
+在 线 载 入
+
+恢复 参数 。。 中 位 校准
+
+舵 机 搜索
+
+设备 内 备份 编辑 默认 参数 筛选
+
+停止
+
+设备 状态 通信 正常 (0x00)
+
+地 址
+
+名 称
+
+值
+
+大 小
+
+区 域
+
+权限
+
+范围
+
+[sssl
+
+2 STS3040
+
+0
+
+园 件 主 版 本 号
+
+EPROM
+
+RR
+
+3 3.3(FT22)
+
+1
+
+国 件 次 版 本 号
+
+EPROM
+
+RR
+
+4 SMxxBLMD
+
+舵 机 主 版 本 号
+
+EPROM
+
+RR
+
+9 SCS215
+
+舵 机 次 版 本 号
+
+EPROM
+
+ID
+
+EPROM
+
+253
+
+ID 1.STS3215
+
+国 件 3.0
+
+波 特 率
+
+EPROM
+
+型 号 9.3
+
+预 留 地 址
+
+EPROM
+
+254
+
+字 节 序 0
+
+应 答 状态 级 别
+
+EPROM
+
+乞 选 设备 用 于 同步 写 。
+
+EPROM
+
+最 小 角度 限制
+
+更 新 型 号 配置
+
+"
+
+EPROM
+
+最 大 角度 限制
+
+导入 离线 配置
+
+13
+
+最 高 温度 上 限
+
+80
+
+80
+
+EPROM
+
+100
+
+使 用 当前 目录 配置
+
+14
+
+最 高 输入 电压
+
+80
+
+80
+
+1
+
+EPROM
+
+254
+
+使 用 缓存 配置
+
+选中 D:1 离线 | TX 10528 B/RX 33378 B .44532 hs
+ACTION ["click", 245, 107]
+ACTION ["shot", "41-zh-small-debug"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+BO /devittys4
+
+下
+
+/devttys4
+
+出 新
+
+波 特 率
+
+115200
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+ScServo
+
+关闭 。 简体 中 文
+
+Y
+
+舵 机 列表
+
+(at) om aes
+
+ID
+
+1
+
+-
+
+9
+
+oes FSS FOE Sins
+
+扭矩 输出
+
+舵 机 搜索
+
+目标 位 置
+
+2047 ”加 速度
+
+0
+
+速度
+
+0
+
+扭矩
+
+0
+
+写 入 目标
+
+停止
+
+Oo
+
+2047 ”目标
+
+[sssl
+
+V 实时 反馈 采样 间隔 ms
+
+50
+
+v SAS
+
+2 sTs3040
+
+3 3.3(FT22)
+
+忌 位 置 2047
+
+目标 2047 V 扭矩 123 V 速度 -25
+
+电流 88
+
+温度 36"C
+
+BEE 12.0V
+
+目标 速度 75 移动 1 状态
+
+通信 正常 (0x00)
+
+4 SMxxBLMD
+
+2
+
+ie
+
+9 SCS215
+
+HEe®
+
+Ree
+
+ID 1.STS3215
+
+国 件 3.0
+
+型 号 93
+
+字 节 序 0
+
+151
+
+152
+
+153
+
+154
+
+155
+
+156
+
+157
+
+158
+
+159
+
+160
+
+161
+
+BERTHS S.
+
+更 新 型 号 配置
+
+HD
+
+10 toe
+
+0
+
+Baht
+
+0
+
+4095
+
+导入 离线 配置
+
+参考 下 限
+
+0
+
+Stim
+
+0
+
+曲线 ; 温度 /电压 10 ; 位 置 > 型 号 倍率 ; 速度 x 型 号 倍率 /10
+
+使 用 当前 目录 配置
+
+自动 扫描 起 点
+
+0
+
+终点
+
+1023
+
+ms
+
+2500 。 扫描 。 停止 运动 序列
+
+使 用 缓存 配置
+
+步 长
+
+4
+
+ms
+
+20
+
+ot
+
+数据 文件 /homeyfdtest/FD_datacsv
+
+选择 文件 ”时 长 秒 (0 不 限 )
+
+0
+
+导出 /开始 采集 ”0 行 ”清空 采集 文件
+
+清除 曲线
+
+选中 ID:1 离线 | TX 12464B/RX 41077B.41786 hs
+ACTION ["resize", 1180, 820]
+ACTION ["sleep", 1]
+ACTION ["shot", "42-zh-debug-restored"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+BO /devittys4
+
+下
+
+/dewttys4
+
+出 新
+
+波 特 率
+
+115200
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+ScServo
+
+关闭 。 简体 中 文
+
+4
+
+舵 机 列表
+
+(ae) on aes
+
+ID
+
+1
+
+-
+
+9
+
+oes FSS FOE Sins
+
+扭矩 输出
+
+舵 机 搜索
+
+目标 位 置
+
+2047 ”加 速度
+
+0
+
+速度
+
+0
+
+扭矩
+
+0
+
+写 入 目标
+
+停止
+
+Oo
+
+2047 ”目标
+
+[sssl
+
+忌 实时 反馈 采样 间隔 ms
+
+50
+
+Vv SAS
+
+2 sTs3040
+
+3 33(FT22)
+
+Y fit 2047
+
+目标 2047 V 扭矩 123 V 速度 -25
+
+电流 88
+
+温度 36"C
+
+电 甘 120V
+
+目标 速度 75 移动 1 状态 通信 正常 (0x00)
+
+4 SMxxBLMD
+
+2
+
+Ze
+
+Ee
+
+9 SCS215
+
+Ree
+
+ID 1.STS3215
+
+国 件 3.0
+
+型 号 93
+
+字 节 序 0
+
+乞 选 设备 用 于 同步 写 。
+
+更 新 型 号 配置
+
+159
+
+160
+
+161
+
+162
+
+163
+
+164
+
+165
+
+166
+
+167
+
+168
+
+169
+
+导入 离线 配置
+
+使 用 当前 目录 配置
+
+aD
+
+10 BED
+
+0
+
+Baht
+
+0
+
+4095
+
+使 用 组 存 配置
+
+参考 下 限
+
+0
+
+Stim
+
+0
+
+曲线 ; 温度 /电压 10 ; 位 置 * 型 号 倍率 ; 速度 x 型 号 倍率 /10
+
+自动 扫描 起 点
+
+0
+
+终点
+
+1023
+
+ms
+
+2500 。 扫描 。 停止 运动 序列
+
+步 长
+
+4
+
+ms
+
+20
+
+ot
+
+数据 文件 /homeyfdtest/FD_datacsv
+
+选择 文件 ”时 长 秒 (0 不 限 )
+
+0
+
+导出 /开始 采集
+
+0 行 “清空 采集 文件 。 清除 曲线
+
+选中 ID:1 离线 | TX 13592 B/RX 44320B.41029 hs

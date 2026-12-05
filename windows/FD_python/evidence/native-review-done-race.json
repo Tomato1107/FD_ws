@@ -1,0 +1,16 @@
+{
+  "before_late_stop_done": [
+    true,
+    true
+  ],
+  "after_late_stop_done": [
+    false,
+    false
+  ],
+  "post_names": [
+    "online_firmware",
+    "communication",
+    "upload"
+  ],
+  "status": "Historical pre-fix observation; current busy Stop emits no communication command, so this late Done is no longer produced by that path."
+}

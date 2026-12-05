@@ -1,0 +1,4 @@
+COMPLETE: protocol.py firmware.py tests/test_protocol.py tests/test_firmware.py
+Independent Python implementation. 25/25 tests passed. Original machine-code differential: protocol 215/215 (8493 bytes), firmware frames 288/288 (20160 bytes), upload loops 96/96 (4358 exchanges).
+API: docs/PY_PROTOCOL_API.md. Evidence and reproduction: docs/PY_PROTOCOL_FIRMWARE_VALIDATION.md.
+No Rust/worker/native edits. No hardware or vendor HTTP executed.

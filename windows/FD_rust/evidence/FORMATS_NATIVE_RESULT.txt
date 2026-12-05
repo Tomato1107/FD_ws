@@ -1,0 +1,6 @@
+NATIVE UI resources ready. Files: assets/dialog_{103,129,130,131}_{1033,2052}.bin; assets/fd.ico; assets/app.manifest; build.rs; evidence/ui-resources.json; evidence/extract_ui_resources.py; docs/NATIVE_UI_RESOURCES.md.
+8 dialogs/218 controls byte-equal to FD.exe. All extended templates, Tahoma10pt weight400 charset0. Main130 size523x344 DLU; debug131399x315; parameters103400x315; firmware129400x313.
+Icon resource187. Manifest asInvoker/common-controls6, only processorArchitecture x86->*. rc.exe resource compile and minimal EXE link passed; PE verification confirms embedded icon/manifest exact. Probe not executed.
+Native include_bytes template must have DWORD alignment; use aligned buffer/wrapper before CreateDialogIndirectParamW. Cargo.toml untouched.
+Remaining: exact screenshot source paths unavailable in child context. Parent please append paths to FORMATS_NEXT_TASK.txt, then I can copy only. No hardware/UI/runtime checks.
+Additional loading note: all dialog titles are empty in original resources. Set main title at runtime. Before creating any dialogs call InitCommonControlsEx for listview,tab,progress,bar classes. Custom class strings in templates: SysListView32, SysTabControl32, msctls_progress32, msctls_trackbar32.

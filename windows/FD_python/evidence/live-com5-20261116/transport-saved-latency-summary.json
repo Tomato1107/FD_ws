@@ -1,0 +1,46 @@
+{
+  "original-read.json": {
+    "samples": 100,
+    "average_us": 1960,
+    "median_us": 2000.0,
+    "min_us": 1000,
+    "max_us": 3000,
+    "success": true,
+    "communication": null,
+    "source_sha256": "36f6c4cbee17d972b0085f8e48329b07dc3dc2fce63be4576b61f580d517b793"
+  },
+  "python-read-initial.json": {
+    "samples": 100,
+    "average_us": 4012.41,
+    "median_us": 3943.0,
+    "min_us": 3520,
+    "max_us": 5028,
+    "success": true,
+    "communication": {
+      "id": 9,
+      "successes": 20,
+      "failures": 0,
+      "last_us": 3303,
+      "average_us": 3564.8500000000004,
+      "kbps": 75.083
+    },
+    "source_sha256": "c6b8d56756fb4e4008f9e58a78eb86ba314ee62a3d20c152427961de4f8c4a12"
+  },
+  "rust-read-initial.json": {
+    "samples": 100,
+    "average_us": 2004.71,
+    "median_us": 1995.5,
+    "min_us": 1883,
+    "max_us": 2209,
+    "success": true,
+    "communication": {
+      "average_us": 2041.2000000000003,
+      "failures": 0,
+      "id": 9,
+      "kbps": 123.938,
+      "last_us": 2001,
+      "successes": 20
+    },
+    "source_sha256": "317cab73366b58a47978a3a6e90a7ca319feee229fa12ba1228871f90341fc13"
+  }
+}

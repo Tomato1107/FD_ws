@@ -1,0 +1,245 @@
+ACTION ["mark", "parameter"]
+ACTION ["field", 391, 295, "65"]
+ACTION ["sleep", 2]
+ACTION ["assert_write", "parameter", {"id": 1, "address": 13, "data": "41"}]
+PASS actual wire write {'id': 1, 'address': 13, 'data': '41'}
+ACTION ["shot", "12-parameter-readback"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 128
+Port
+
+下
+
+/dewttys4
+
+/dewttys4
+
+Refresh
+
+Baud
+
+115200
+
+Y
+
+115200
+
+None
+
+Y
+
+Timeout ms
+
+100
+
+ScServo
+
+Y
+
+Close
+
+English
+
+v
+
+Devices
+
+debug (FSSAEEE) Frmware
+
+ID
+
+1
+
+-
+
+9
+
+Read parameters
+
+Save parameters
+
+Load parameters
+
+Load online
+
+Restore
+
+Calibrate center
+
+Search devices
+
+Stop
+
+Back up in device
+
+Edit default parameters Filter Max Temperature
+
+Device status Normal (0x00)
+
+‘Address Name
+
+Value
+
+Default
+
+width
+
+» (issas]]
+
+Region
+
+Access Range
+
+v
+
+2 sTs3040
+
+B
+
+Max Temperature limit 65
+
+80
+
+1
+
+EPROM rw
+
+0
+
+100
+
+4 SM29BLMD
+
+9 SCS215
+
+ID 1.STS3215
+
+Firmware 3.0
+
+Model 9.3
+
+Byte order 0
+
+Checked devices receive sync
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+Parameter written and read back Offline
+
+‘TX 16138 B /RX 46033 B - 43053 ps
+ACTION ["assert_text", "12-parameter-readback", "65"]
+PASS rendered text 65
+ACTION ["click", 396, 149]
+ACTION ["sleep", 1]
+ACTION ["key", "ctrl+a"]
+ACTION ["paste", "/home/fdtest/中文参数.xdat"]
+ACTION ["shot", "13-native-save-dialog", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 142
+5 04:
+
+i
+
+buntu
+
+Tmo
+
+Cancel
+
+Name | /homeyfdtest/ 中 文 参数 .xdat
+
+|
+
+<
+
++ Home
+
+Gt Fdtest
+
+已
+
+口 pesktop
+
+Name
+
+Size Type Modified
+
+@ Desktop
+
+04:03
+
+(Documents
+
+®B Documents
+
+04:03
+
+Downloads
+
+04:03
+
+F0
+
+& Downloads
+
+B Music
+
+04:03
+
+J Music
+
+@ Pictures
+
+04:03
+
+04:03
+
+全
+
+回 Pictures
+
+© Public
+
+® Templates
+
+04:03
+
+videos
+
+® videos
+
+04:03
+
+人
+
+GB assets
+
+02:55
+
+Gl Floppy Disk
+
+B evidence
+
+04:12
+
+G peer
+
+04:12
+
++ Other Locations
+
+5
+
+oer
+
+aoe
+
+Parameters ~

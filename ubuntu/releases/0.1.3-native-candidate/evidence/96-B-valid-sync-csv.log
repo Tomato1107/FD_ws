@@ -1,0 +1,239 @@
+ACTION ["click", 49, 418]
+ACTION ["click", 49, 478]
+ACTION ["click", 400, 462]
+ACTION ["mark", "B-valid-sync"]
+ACTION ["field", 565, 561, "2530"]
+ACTION ["sleep", 0.5]
+ACTION ["assert_write", "B-valid-sync", {"address": 41, "id": 1}]
+PASS actual wire write {'address': 41, 'id': 1}
+ACTION ["assert_write", "B-valid-sync", {"address": 41, "id": 2}]
+PASS actual wire write {'address': 41, 'id': 2}
+ACTION ["assert_state", 1, "target", 2530]
+PASS peer state [1, 'target', 2530]
+ACTION ["assert_state", 2, "target", 2530]
+PASS peer state [2, 'target', 2530]
+ACTION ["shot", "200-final-B-sync-passed"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 120
+Detected 22 diacritics
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+= 2 Bz
+ey etek = = g 2
+2e3eF8 8 x a 6
+&ehs $5 8 coo 8
+7 >> N eo 2
+3 é be ee
+Vfin GES
+8 2 . °
+e 7 8 3
+zg
+中
+2
+3
+3 eee 5
+2
+5
+TIrErrrr ”<
+FF-F-h Fr Fr Bo OB OS 2
+了
+---H--H--H--hH--h--h--h--h--hh BS 8 三 2e &
+下- 十- 十- 二 -二 -二 -二 -十 -十 -| 县 =
+SISPIIEIIESIEIIETIPIIEIIESIEIIED |g 8
+2 - 号
+g 4
+吕
+2s
+&
+°
+2 O
+5 8 “=
+@ g
+zs & a
+a a
+& Qa
+# Bg
+5 8
+fe = =
+a
+---L_--L--L--L--L--L--L--L--L--L- s ° 8
+2 1 8 2 o =
+@ ---b--b--b--b--b--b--b--b--t--b- 5s 3s 总 & zB
+呈 ---f--r--r--r--r--r--r--r--r--r- | 号 各 Be e
+oF PEt bas & £3 6
+o 4 2
+4
+> > > s
+> g 5
+i fe o &
+| el 2
+$2 6 8 as
+Hae 8 el el
+上 ee
+2 “ | = (baa So |
+和 se 2 3 # 3 am to 名 6
+Seg ge = 2 吕
+€ § @ 6 & & oj 总 a &
+5 & 与
+
+ 
+
+ 
+
+ 
+
+ 
+
+Settings Motion sent Offline | TX 876B/RX 2189 B - 42490 ps
+ACTION ["click", 300, 462]
+ACTION ["click", 49, 418]
+ACTION ["click", 49, 448]
+ACTION ["click", 920, 744]
+ACTION ["key", "ctrl+a"]
+ACTION ["paste", "/home/fdtest/final-B-data.csv"]
+ACTION ["key", "Tab"]
+ACTION ["field", 885, 700, "1"]
+ACTION ["click", 700, 700]
+ACTION ["sleep", 0.4]
+ACTION ["click", 700, 700]
+ACTION ["click", 1102, 700]
+ACTION ["sleep", 2]
+ACTION ["assert_csv_timing", "/home/fdtest/final-B-data.csv", 3, 8, "final-B-fresh-200ms.csv"]
+PASS fresh timed CSV 5 rows
+ACTION ["assert_no_csv_growth", "/home/fdtest/final-B-data.csv", 1]
+PASS no CSV growth after duration 1
+ACTION ["shot", "201-final-B-motion-csv"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 121
+Detected 22 diacritics
+ 
+
+Current
+
+Tmp
+Voltage
+
+Horizontal
+
+ 
+
+ 
+
+ 
+
+Empty
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Ege oom
+了 > 了 >
+3 ， ，
+Q 90 g 2 Bas
+8 8 Bago Ss
+te Z
+上 i
+上 Sef - S
+cs 8 和
+m=
+二 2
+了
+---F--h--h--h--h--h--h--h--h--rh- 昌 > 三 2
+cooboibocbobicbocbictochicbochs |g 8 =
+二 &
+3 § 3 中
+2 3
+e 只
+Boo
+2 O 8
+5 zg °
+@ 8
+a g =
+&é 8 号 对
+g 8
+£ 2 8
+$ 4
+3 oe
+a
+a a . = 8
+ae 3 引
+时- | 3g g & 2
+三 feeeebas 8 三 2 5 =
+pee e betes . 5 g6
+> > > ‘
+% 8 3
+ae 旺 2
+#29 8 ga
+RF ze = 5 2 a
+£ 8 可 aR ao Fa
+和 se 2 3 # 3 am to 名 6
+egaéf 8 2 2 ©
+a FF e uw
+8 & 二
+
+ 
+
+ 
+
+ 
+
+ 
+
+Settings Recording stopped; export CSV Offline | TX 1102 B /RX 2684 B - 43620 pis

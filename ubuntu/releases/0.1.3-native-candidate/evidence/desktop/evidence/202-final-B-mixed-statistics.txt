@@ -1,0 +1,78 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+Com Settings
+Com [eevitys4 ¥
+BaudR 115200
+pPaity NONE 了
+TimeOut 100,
+
+Close
+
+ 
+
+Search
+
+Servo List 一 一
+
+ 
+
+ID Model
+
+2 STS3040
+
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+D ok Fl is_— Mean ps kbit/s
+1 17-9 112535 5676.5 0.00
+2 1 8 46627 524100 532
+‘TX 4358 B/RX 11654 B - Failures 17
+
+ 
+
+Clear
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language 一 一 一 一
+
+English 内
+
+ 
+
+ 
+
+Firmware update
+
+ 
+
+@-of
+
+Online
+
+Open
+
+Upgrade
+
+ 
+
+ 
+
+Settings Communication test stopped Offline | TX 4358B/RX 11654B- 112535 ys

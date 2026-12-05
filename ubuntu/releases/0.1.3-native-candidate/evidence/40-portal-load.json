@@ -1,0 +1,1 @@
+[["key","Escape"],["activate"],["key","alt+F5"],["resize",1180,820],["sleep",0.4],["shot","83-013-programming"],["click",450,94],["sleep",1],["assert_dialog",""],["shot","84-013-parented-open-dialog",true],["key","ctrl+l"],["paste","/home/fdtest/原版布局参数.xdat"],["key","Return"],["sleep",0.6],["shot","85-013-import-review"]]

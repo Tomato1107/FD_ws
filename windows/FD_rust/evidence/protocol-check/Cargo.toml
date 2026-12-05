@@ -1,0 +1,14 @@
+[package]
+name = "fd-protocol-check"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+serialport = "4"
+serde = { version = "1", features = ["derive"] }
+ureq = { version = "2", default-features = false }
+encoding_rs = "0.8"
+
+[[bin]]
+name = "fd-device-compare"
+path = "src/device_compare.rs"

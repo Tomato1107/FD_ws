@@ -1,0 +1,5 @@
+# FD Ubuntu desktop
+
+Mode: Operate. FD.exe 1.9.8.5 is the visual authority. Linux widgets use the original RT_DIALOG 130/131/103/129 coordinates, group names, control IDs and Chinese/English labels from assets/native-layout.json. Preserve the left serial/device/language column, top page tabs, chart above control/feedback groups, parameter table with right-side editor, and communication test above firmware upgrade. Use native Linux file dialogs and Noto Sans CJK fallback fonts. Ubuntu-only sampling, paths and offline catalog settings are in the status-bar Settings menu.
+
+Target window 1180×820; minimum 960×700. Scale original dialog coordinates to the available client area. Busy, disconnected, error and destructive-action states remain visible. Preserve all eight original curve colors, position-scale left axis, non-position right axis, 2000+2*value transform, original horizontal slider limits and paired reference lines. OS window chrome and widget rendering differ; original-control coverage and observed workflow results require retained evidence before acceptance.

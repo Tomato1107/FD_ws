@@ -1,0 +1,56 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+ 
+
+ 
+
+ 
+
+调试 编程
+通信 测试
+
+ID 成 功 ”失败 ”响应 1s FH] ps kbit/s
+TX0B/RX0B- 失 败 0
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID we
+2 STS3040
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+语言
+简体 中 文 a
+
+ 
+
+ 
+
+ 
+
+清除
+固件 升级
+home/fdtest/native canceLbin
+Bus - 32768 $45 -0x0000
+@-op
+在 线 检测 打开 固件 升级 固件
+
+ 
+
+设置 ”固件 已 载 和 入， 请 核对 型 号 后 升级 离线 | TX 0B/RX0B.0hs

@@ -1,0 +1,157 @@
+ACTION ["mark", "B-fresh-firmware"]
+ACTION ["click", 515, 450]
+ACTION ["sleep", 2]
+ACTION ["assert_kind", "B-fresh-firmware", "firmware"]
+PASS fresh wire events firmware 4
+ACTION ["assert_firmware", "/home/fdtest/firmware.bin"]
+PASS actual firmware bytes 128
+ACTION ["shot", "206-final-B-fresh-firmware-complete"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+Com Settings
+Com [eevitys4 ¥
+BaudR 115200
+pPaity NONE 了
+TimeOut 100,
+
+Close
+
+ 
+
+Search
+
+Servo List 一 一
+
+ 
+
+ID Model
+
+1 SrS3215
+
+2 STS3040
+
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+ID OK Fail 上 由 Mean ps bits.
+TX0B/RX0B-FailuresO
+
+Test Clear
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language 一 一 一 一
+
+English 内
+
+ 
+
+ 
+
+Firmware update
+
+ 
+
+ 
+
+Online Open Upgrade
+
+ 
+
+ 
+
+Settings Transfer complete; search and verify version Offline | TX0B/RX0B-Oys
+ACTION ["click", 174, 301]
+ACTION ["sleep", 4]
+ACTION ["click", 105, 420]
+ACTION ["click", 925, 711]
+ACTION ["sleep", 1.5]
+ACTION ["click", 440, 295]
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/native-cancel.bin"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 0.8]
+ACTION ["controls", {"firmware_delay": 0.08}]
+ACTION ["click", 1065, 711]
+ACTION ["shot", "207-final-B-cancel-firmware-confirm"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 130
+Com Settings
+
+ 
+
+ 
+
+ 
+
+ 
+
+com [devfttys4 ¥
+BaudR 115200
+DPaity NONE ov
+TimeOut 100
+Close
+Servo List.
+Search
+ID Model
+2 srs3040
+3 33(FT22)
+4 SM29BLMD
+9 scs215
+Language
+English a
+
+Debug Programming Upgrade
+Communication test
+
+ID OK Fail «= s_ Mean ps kbit/s.
+1X0B/RX0B-FailuresO
+
+Confirm device operation
+
+/home/fatestfirmware.bin
+Verify this firmware matches the device. Cancelling cannot
+undo data already written,
+
+Firmware update
+
+Cancel Apply
+
+/rome/fdtest/firmware.bin
+
+Bus- 128 bytes -0x0000
+
+Go
+
+ 
+
+Online
+
+‘Open
+
+Test
+
+Clear
+
+Upgrade
+
+ 
+
+Settings Firmware loaded; verify the model before upgrading Offline | TX0B/RXOB-Oys

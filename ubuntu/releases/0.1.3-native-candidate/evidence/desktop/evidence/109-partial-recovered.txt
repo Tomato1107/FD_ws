@@ -1,0 +1,57 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+week 115200 下
+want «= NONE 下
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID 型 号
+2 STS3040
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+语言
+简体 中 文 全
+
+调试 编程 升级
+保存 参数 载 入 参数 在 线 载 入 恢复 参数
+地 址 内存 表 值 ae RS
+13 ”最 高 温度 上 限 67 EPROM 恋 写
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”选中 D:1 离线 | TX 336B/RX705B.45856 hs
+
+通信 正常 (0x00)
+
+B
+
+编辑 默认 参数
+设备 内 备份

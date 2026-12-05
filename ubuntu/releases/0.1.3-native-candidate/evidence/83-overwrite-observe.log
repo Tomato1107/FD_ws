@@ -1,0 +1,38 @@
+ACTION ["sleep", 1]
+ACTION ["shot", "180-overwrite-observe", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 151
+面 Foubuntu
+
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+devftbys4
+
+ 
+
+NONE ae eS 通信 正常 (0x00)
+
+00 EPROM i
+
+ 
+
+2 sTs3040
+
+3 33(FT22)
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”已 保存 : /homeyfdtest/finaL013-exportxdat 离线 | TX 34702 B/RX 103688 B .42844 hs

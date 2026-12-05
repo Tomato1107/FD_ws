@@ -1,0 +1,2186 @@
+{
+  "sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "basis": "RT_DIALOG WS_DISABLED/WS_VISIBLE plus inspected application init overrides; not runtime acceptance",
+  "controls": [
+    {
+      "dialog": 103,
+      "language": 1033,
+      "id": 1070,
+      "text": "Save",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 1033,
+      "id": 1067,
+      "text": "Load",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 1033,
+      "id": 1068,
+      "text": "Recovery",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 1033,
+      "id": 1031,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 1033,
+      "id": 1276,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 1033,
+      "id": 1277,
+      "text": "",
+      "resource_disabled": true,
+      "resource_visible": true,
+      "initial_enabled": false,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 1033,
+      "id": 1278,
+      "text": "Save",
+      "resource_disabled": true,
+      "resource_visible": true,
+      "initial_enabled": false,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 1033,
+      "id": 1280,
+      "text": "--",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 1033,
+      "id": 1069,
+      "text": "Online",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 1033,
+      "id": 1321,
+      "text": "Offset",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 2052,
+      "id": 1070,
+      "text": "保存参数",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 2052,
+      "id": 1067,
+      "text": "载入参数",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 2052,
+      "id": 1068,
+      "text": "恢复参数",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 2052,
+      "id": 1031,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 2052,
+      "id": 1276,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 2052,
+      "id": 1277,
+      "text": "",
+      "resource_disabled": true,
+      "resource_visible": true,
+      "initial_enabled": false,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 2052,
+      "id": 1278,
+      "text": "保存",
+      "resource_disabled": true,
+      "resource_visible": true,
+      "initial_enabled": false,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 2052,
+      "id": 1280,
+      "text": "--",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 2052,
+      "id": 1069,
+      "text": "在线载入",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 103,
+      "language": 2052,
+      "id": 1321,
+      "text": "中位校准",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Firmware update",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 1033,
+      "id": 1121,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 1033,
+      "id": 1122,
+      "text": "Open",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 1033,
+      "id": 1123,
+      "text": "Upgrade",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": false,
+      "init_override": "OnInitDialog0x40e8fd disables Upgrade"
+    },
+    {
+      "dialog": 129,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Communication test",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 1033,
+      "id": 1263,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 1033,
+      "id": 1260,
+      "text": "Test",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 1033,
+      "id": 1264,
+      "text": "Clear",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 1033,
+      "id": 1124,
+      "text": "Online",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 1033,
+      "id": 1266,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "固件升级",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 2052,
+      "id": 1121,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 2052,
+      "id": 1122,
+      "text": "打开固件",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 2052,
+      "id": 1123,
+      "text": "升级固件",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": false,
+      "init_override": "OnInitDialog0x40e8fd disables Upgrade"
+    },
+    {
+      "dialog": 129,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "通信测试",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 2052,
+      "id": 1263,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 2052,
+      "id": 1260,
+      "text": "测试",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 2052,
+      "id": 1264,
+      "text": "清除",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 2052,
+      "id": 1124,
+      "text": "在线检测",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 129,
+      "language": 2052,
+      "id": 1266,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 1010,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 1172,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Com Settings",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Servo List",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Com",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "BaudR",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 1173,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 1175,
+      "text": "Open",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 1176,
+      "text": "Search",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 1178,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 1174,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "DPaity",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 1177,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 1298,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "TimeOut",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 1180,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Language",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 1010,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 1172,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "通信设置",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "舵机搜索",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "端口号",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "波特率",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 1173,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 1175,
+      "text": "打开",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 1176,
+      "text": "搜索",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 1178,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 1174,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "校验位",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 1177,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 1298,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "超时",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 1180,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 130,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "语言",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1224,
+      "text": "Write",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1223,
+      "text": "Sync Write",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1222,
+      "text": "Reg Write",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1239,
+      "text": "Postiton",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1240,
+      "text": "Torque",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1241,
+      "text": "Speed",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1257,
+      "text": "Goal",
+      "resource_disabled": false,
+      "resource_visible": false,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1105,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Goal",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Servo Control",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Torque:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Acc",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Position:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Tmp:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Voltage:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Speed:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Servo Feedback",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1165,
+      "text": "25",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1166,
+      "text": "7.4V",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1167,
+      "text": "-1023",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1168,
+      "text": "4096",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1077,
+      "text": "-1023",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1169,
+      "text": "Torque Enable",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1225,
+      "text": "Action",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": false,
+      "init_override": "OnInitDialog0x40509e disables Action"
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Goal:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1247,
+      "text": "-2047",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1250,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "ZoomX",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1258,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1259,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1260,
+      "text": "Set",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1261,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Horizontal",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1262,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Speed",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1263,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Current:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1170,
+      "text": "4096",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1267,
+      "text": "GSpeed",
+      "resource_disabled": false,
+      "resource_visible": false,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Moving:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1172,
+      "text": "0",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "State:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1173,
+      "text": "Voltage Heated Current Load",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1242,
+      "text": "Current",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Torque",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1264,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Auto debug",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1288,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1289,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Up",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Low",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1243,
+      "text": "Tmp",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1244,
+      "text": "Voltage",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1290,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1291,
+      "text": "Export",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "time(s)",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Data analysis",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1292,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "file:rows",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1293,
+      "text": "Empty",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Start",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1282,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "End",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1283,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Delay(Sweep)",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1284,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1285,
+      "text": "Sweep",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1287,
+      "text": "Setp",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1286,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 4294967295,
+      "text": "Setp:Delay",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1294,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 1033,
+      "id": 1295,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1224,
+      "text": "普通写",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1223,
+      "text": "同步写",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1222,
+      "text": "异步写",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1239,
+      "text": "位置(黑)",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1240,
+      "text": "扭力(红)",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1241,
+      "text": "速度(绿)",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1257,
+      "text": "目标(蓝)",
+      "resource_disabled": false,
+      "resource_visible": false,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1105,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "目标",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "舵机操作",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "扭矩:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "加速度",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "位置:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "温度:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "电压:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "速度:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "舵机反馈",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1165,
+      "text": "25 度",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1166,
+      "text": "7.4V",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1167,
+      "text": "-1023",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1168,
+      "text": "4096",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1077,
+      "text": "-1023",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1169,
+      "text": "扭矩输出",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1225,
+      "text": "异步执行",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": false,
+      "init_override": "OnInitDialog0x40509e disables Action"
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "目标:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1247,
+      "text": "-2047",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1250,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "水平缩放",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1258,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1259,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1260,
+      "text": "设置",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1261,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "水平位移",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1262,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "速度",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1263,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "电流:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1170,
+      "text": "4096",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1267,
+      "text": "快慢(黄)",
+      "resource_disabled": false,
+      "resource_visible": false,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "移动:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1172,
+      "text": "0",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "状态:",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1173,
+      "text": "过压/欠压 过热 过流 过载",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1242,
+      "text": "电流(青)",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "扭矩",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1264,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "自动调试",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1288,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1289,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "上限",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "下限",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1243,
+      "text": "温度(米)",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1244,
+      "text": "电压(紫)",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1290,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1291,
+      "text": "导出",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "时间(秒)",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "数据分析",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1292,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "文件:行数",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1293,
+      "text": "清空",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "起启",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1282,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "结束",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1283,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "延时(扫描)",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1284,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1285,
+      "text": "扫描",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1287,
+      "text": "步进",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1286,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 4294967295,
+      "text": "步数:延时",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1294,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    },
+    {
+      "dialog": 131,
+      "language": 2052,
+      "id": 1295,
+      "text": "",
+      "resource_disabled": false,
+      "resource_visible": true,
+      "initial_enabled": true,
+      "init_override": null
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "observed_at": "2026-11-15T12:06:33.3260562+08:00",
+  "executable": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD.exe",
+  "sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "process_id": 44628,
+  "responding": true,
+  "window_title": "FT SCServo Debug V1.9.8.5",
+  "window_handle": 1315034,
+  "evidence_type": "Process metadata from Start-Process and System.Diagnostics.Process",
+  "screenshot_observed": false,
+  "controls_interacted": false,
+  "hardware_verified": false,
+  "ui_blocker": "failed to launch codex app-server: 拒绝访问。 (os error 5)",
+  "claim_boundary": "Startup and window metadata only. No visual or feature parity claim."
+}

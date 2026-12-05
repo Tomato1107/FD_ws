@@ -1,0 +1,826 @@
+ACTION ["sleep", 2]
+ACTION ["activate"]
+ACTION ["key", "alt+F5"]
+ACTION ["resize", 1180, 820]
+ACTION ["click", 33, 74]
+ACTION ["click", 60, 160]
+ACTION ["sleep", 5]
+ACTION ["shot", "30-final-all-protocols"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 129
+Port
+
+下
+
+ydevptso
+
+/dewptso
+
+Refresh
+
+Baud
+
+115200 ¥
+
+115200
+
+None
+
+Timeout ms
+
+100 ScServo
+
+y
+
+Open
+
+English
+
+v
+
+Devices
+
+((Bebig]) Parameters
+
+Firmware
+
+ID
+
+1
+
+-
+
+9
+
+© Normal write
+
+‘syne write
+
+Deferred write
+
+Execute deferred
+
+Torque enable
+
+Search devices
+
+Target position
+
+2047 Acceleration
+
+0
+
+0
+
+0
+
+stop
+
+Speed
+
+Torque
+
+Write target
+
+Oo
+
+2047
+
+Target
+
+‘Open a serial port and search.
+
+Live Feedback Sample interval ms
+
+50
+
+Write acknowledgement
+
+Checked devices receive sync
+
+writes.
+
+Y Position 一
+
+Target — V Torque — V Speed 一
+
+Current —
+
+Temperature —
+
+Voltage —
+
+Goal speed — Moving — Status—
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+7
+
+10
+
+Time spans
+
+10 Offsets
+
+0
+
+V Auto
+
+0
+
+4095
+
+Lower reference
+
+0
+
+Upper reference
+
+0
+
+Plot: temperature/voltage x10; position x modelscale; speed x model scale/10
+
+‘Sweep Start
+
+0
+
+End
+
+1023 ms
+
+2500
+
+Sweep
+
+‘Stop sequence
+
+step
+
+4
+
+ms
+
+20
+
+Step
+
+Data file /home/fdtest/FD_data.csv
+
+0
+
+Browse Duration s (0 unlimited)
+
+Export /record
+
+Orows Empty data file
+
+Clear plot
+
+Operation failed Offline | TXOB/RXOB-Oys
+
+Cannot open /dev/pts/0: No such File or directory
+ACTION ["click", 80, 287]
+ACTION ["click", 321, 107]
+ACTION ["sleep", 2]
+ACTION ["shot", "31-pwm-parameters-calibration-disabled"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 128
+Port
+
+下
+
+ydevptso
+
+/dewptso
+
+Refresh
+
+Baud
+
+115200 ¥
+
+115200
+
+None
+
+Timeout ms
+
+100 ScServo
+
+y
+
+Open
+
+English
+
+v
+
+Devices
+
+bebg (ERED Firmware
+
+ID
+
+1
+
+-
+
+9
+
+Read parameters
+
+Save parameters
+
+Load parameters
+
+Load online
+
+Restore
+
+Calibrate center
+
+Search devices
+
+Stop
+
+Back up in device
+
+Edit default parameters Filter
+
+Disconnected
+
+‘Address Name
+
+Value
+
+Default
+
+width
+
+‘Open a serial port and search,
+
+Region
+
+‘Access Range
+
+‘Search and select a device to show its registers.
+
+Checked devices receive sync
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+Operation failed Offline | TXOB/RXOB-Oys
+
+‘Cannot open /dew/pts/0: No such File or directory
+ACTION ["click", 80, 316]
+ACTION ["click", 245, 107]
+ACTION ["sleep", 2]
+ACTION ["shot", "32-modbus-feedback"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 129
+Port
+
+下
+
+ydevptso
+
+/dewptso
+
+Refresh
+
+Baud
+
+115200 ¥
+
+115200
+
+None
+
+Timeout ms
+
+100 ScServo
+
+y
+
+Open
+
+English
+
+v
+
+Devices
+
+项 | woneer
+
+Firmware
+
+ID
+
+1
+
+-
+
+9
+
+© Normal write
+
+‘syne write
+
+Deferred write
+
+Execute deferred
+
+Torque enable
+
+Search devices
+
+Target position
+
+2047 Acceleration
+
+0
+
+0
+
+0
+
+stop
+
+Speed
+
+Torque
+
+Write target
+
+Oo
+
+2047
+
+Target
+
+‘Open a serial port and search.
+
+Live Feedback Sample interval ms
+
+50
+
+Write acknowledgement
+
+Checked devices receive sync
+
+writes.
+
+Y Position 一
+
+Target — V Torque — V Speed 一
+
+Current —
+
+Temperature —
+
+Voltage —
+
+Goal speed — Moving — Status—
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+7
+
+10
+
+Time spans
+
+10 Offsets
+
+0
+
+V Auto
+
+0
+
+4095
+
+Lower reference
+
+0
+
+Upper reference
+
+0
+
+Plot: temperature/voltage x10; position x modelscale; speed x model scale/10
+
+‘Sweep Start
+
+0
+
+End
+
+1023 ms
+
+2500
+
+Sweep
+
+‘Stop sequence
+
+step
+
+4
+
+ms
+
+20
+
+Step
+
+Data file /home/fdtest/FD_data.csv
+
+0
+
+Browse Duration s (0 unlimited)
+
+Export /record
+
+Orows Empty data file
+
+Clear plot
+
+Operation failed Offline | TXOB/RXOB-Oys
+
+Cannot open /dev/pts/0: No such File or directory
+ACTION ["controls", {"packet_status": 5}]
+ACTION ["click", 80, 227]
+ACTION ["sleep", 2]
+ACTION ["shot", "33-sc-multiple-faults"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 129
+Port
+
+下
+
+ydevptso
+
+/dewptso
+
+Refresh
+
+Baud
+
+115200 ¥
+
+115200
+
+None
+
+Timeout ms
+
+100 ScServo
+
+y
+
+Open
+
+English
+
+v
+
+Devices
+
+((Bebig]) Parameters
+
+Firmware
+
+ID
+
+1
+
+-
+
+9
+
+© Normal write
+
+‘syne write
+
+Deferred write
+
+Execute deferred
+
+Torque enable
+
+Search devices
+
+Target position
+
+2047 Acceleration
+
+0
+
+0
+
+0
+
+stop
+
+Speed
+
+Torque
+
+Write target
+
+Oo
+
+2047
+
+Target
+
+‘Open a serial port and search.
+
+Live Feedback Sample interval ms
+
+50
+
+Write acknowledgement
+
+Checked devices receive sync
+
+writes.
+
+Y Position 一
+
+Target — V Torque — V Speed 一
+
+Current —
+
+Temperature —
+
+Voltage —
+
+Goal speed — Moving — Status—
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+7
+
+10
+
+Time spans
+
+10 Offsets
+
+0
+
+V Auto
+
+0
+
+4095
+
+Lower reference
+
+0
+
+Upper reference
+
+0
+
+Plot: temperature/voltage x10; position x modelscale; speed x model scale/10
+
+‘Sweep Start
+
+0
+
+End
+
+1023 ms
+
+2500
+
+Sweep
+
+‘Stop sequence
+
+step
+
+4
+
+ms
+
+20
+
+Step
+
+Data file /home/fdtest/FD_data.csv
+
+0
+
+Browse Duration s (0 unlimited)
+
+Export /record
+
+Orows Empty data file
+
+Clear plot
+
+Operation failed Offline | TXOB/RXOB-Oys
+
+Cannot open /dev/pts/0: No such File or directory
+ACTION ["controls", {}]
+ACTION ["click", 117, 74]
+ACTION ["shot", "34-language-menu"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 129
+Port
+
+下
+
+ydevptso
+
+/dewptso
+
+Refresh
+
+Baud
+
+115200 ¥
+
+115200
+
+None
+
+Timeout ms
+
+100 ScServo
+
+y
+
+Open [English
+
+Device:
+
+简体 中 文
+
+[Emoneeer
+
+Firmware
+
+© Normal write
+
+‘syne write
+
+Deferred write
+
+Execute deferred
+
+Torque enable
+
+Search devices
+
+Target position
+
+2047 Acceleration
+
+0
+
+0
+
+0
+
+stop
+
+Speed
+
+Torque
+
+Write target
+
+Oo
+
+2047
+
+Target
+
+‘Open a serial port and search.
+
+Live Feedback Sample interval ms
+
+50
+
+Write acknowledgement
+
+Checked devices receive sync
+
+writes.
+
+Y Position 一
+
+Target — V Torque — V Speed 一
+
+Current —
+
+Temperature —
+
+Voltage —
+
+Goal speed — Moving — Status—
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+7
+
+10
+
+Time spans
+
+10 Offsets
+
+0
+
+V Auto
+
+0
+
+4095
+
+Lower reference
+
+0
+
+Upper reference
+
+0
+
+Plot: temperature/voltage x10; position x modelscale; speed x model scale/10
+
+‘Sweep Start
+
+0
+
+End
+
+1023 ms
+
+2500
+
+Sweep
+
+‘Stop sequence
+
+step
+
+4
+
+ms
+
+20
+
+Step
+
+Data file /home/fdtest/FD_data.csv
+
+0
+
+Browse Duration s (0 unlimited)
+
+Export /record
+
+Orows Empty data file
+
+Clear plot
+
+Operation failed Offline | TXOB/RXOB-Oys
+
+Cannot open /dev/pts/0: No such File or directory

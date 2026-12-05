@@ -1,0 +1,216 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 125
+[5
+
+二 -二
+fone
+
+“fT
+
+soe
+for
+
+a
+ia oy
+下--F--H
+
+roc
+-上 -FF--r
+
+a
+
+a-t-td eee
+1
+
+:
+
+|
+
+pyr
+
+ 
+
+2
+[二
+人
+
+-5
+FT- |
+
+上
+2
+
+SoHE oobi
+
+mye
+
+f
+
+LU L Ite
+Fr
+
+---F--r--r--|
+SoHE oobi
+
+a
+
+a
+
+serpecpecp oer
+上
+---L--L--L-- code
+
+---H--F--H--|
+下
+
+-|
+
+poe
+
+soe pen pe np oP
+
+Lo
+
+ 
+
+ 
+
+[RISE
+
+-+--F--h--hH--F-
+
+上 上 -|
+十 -FF
+een 堵
+上-
+-二 -上 -二
+了 CT
+上
+
+直 -FFF
+上
+
+-上 --F--h--h--F-
+全 上
+
+ 
+
+123
+
+120V
+
+电压 :
+
+电流 :
+
+-25
+
+1023
+
+位 置 :
+
+36°C
+
+JE:
+
+1023
+
+目标 :
+
+通信 正常 (0x00)
+
+状态 :
+
+导出
+
+1
+
+bial)
+
+清空
+
+5
+
+文件 行 数 。 /homefdtest
+
+ 
+
+ 
+
+ 
+
+ 
+
+同步 写 Ros 扭矩 输出
+
+。* 普通 写
+
+异步 执行
+
+2490
+
+目标
+
+加 速度
+
+ 
+
+ 
+
+自动 调试
+
+EHH) 2500
+
+0
+
+20
+
+1023 POSEN
+
+结束
+
+ 
+
+ 
+
+/dewttys4
+115200
+NONE
+
+100
+
+超时
+
+关闭
+
+ 
+
+ 
+
+ 
+
+ID 型 号
+
+2 STS3040
+
+3 33(FT22)
+
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+ 
+
+设置 ”记录 已 停止 ， 可 导出 CSV ME | TX 23504B/RX 65606 B- 44624 ps

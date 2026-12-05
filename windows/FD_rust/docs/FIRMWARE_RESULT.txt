@@ -1,0 +1,18 @@
+FIRMWARE SUBTASK COMPLETE (2026-11-15)
+
+No src edits in this follow-up, no hardware or vendor network calls, no global Cargo build.
+
+Durable evidence: FD_rust/evidence/firmware-check/ . Archived comparison scripts, Rust runners, Cargo manifest/lock, requirements, run.ps1, README, extracted MFC maps, direct bounded handler disassembly, JSON outcomes and manifest hashes.
+
+Current-source runners were compiled from cached dependencies without waiting on the Cargo package-cache lock, then archived scripts rerun. frame-results.json: 288/288, 20160 bytes. loop-results.json: 96/96, 4358 outbound exchanges. These are tested original x86 machine-code routines in Unicorn with explicit UART/UI/boot stubs, not original GUI or physical device acceptance.
+
+UI_OBLIGATIONS.md records 49 bindings in 7 MFC maps, hidden keys, search and page lifecycle, language, online startup cache, CSV and sweep behavior. FIRMWARE.md now links durable evidence, not only temporary paths.
+
+CSV correction is definitive from 0x401490/0x4045D0/0x4049F0/0x404DF0/0x414B60/0x414C30/0x4146F0 plus shipped register catalogs:
+Header No,Pos,Gol,Ft,V,C,T,Vol,Err; data adds END. No GSpeed.
+T/Vol are NOT reversed. Voltage raw unit 0.1 V (120=12.0 V); CSV no division or curve scaling.
+SC raw offsets: word0,word11,word4,word2,word13,byte7,byte6,byte9.
+PWM raw offsets before normalized reorder: word0,word6,word4,word2,word10,byte8,byte9,byte13.
+Modbus word indices: 1,8,3,2,7,5,4,0. Signed i16 formatting.
+Last CSV field is hardware-error register, not moving. Moving comes SC byte10/PWM byte12/Modbus word6. SC/PWM on-screen fault string uses protocol packet-status object, distinct from CSV register status. Modbus on-screen status uses word0 low byte, CSV full word0.
+Current device.rs read-only check agrees with these field mappings.

@@ -1,0 +1,375 @@
+ACTION ["click", 174, 301]
+ACTION ["sleep", 4]
+ACTION ["click", 105, 420]
+ACTION ["click", 1000, 270]
+ACTION ["key", "ctrl+a"]
+ACTION ["key", "BackSpace"]
+ACTION ["key", "Tab"]
+ACTION ["shot", "190-final-programming-zh-1180"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 151
+通信 设置 一 一 一 一 一 一 调试
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+we Hk
+端口 号 jdewtbys4 v
+wee 115200 ee maem aH Lee 中 位 校准
+位 NONE 地 由。 内 存 表 值 。。 区域。 读 写 通信 正常 (0x00)
+we 100 0 RENE 3 EPROM Rit
+1 固件 次 版 本 号 0 EPROM Rit
+a 3 AMES 9 EPROM Rik
+4 RRAURNER 3 EPROM Bik
+Ca! 5 ID 1 EPROM j<5
+ae 6 ate 4 EPROM RE
+7 预 留 地 址 0 EPROM 恋 写
+[一 8 RRR) 1 EPROM RE
+OO | 9 最 小 角度 限制 0 EPROM i=
+[ssel 11 最 大 角度 限制 0 EPROM j<5
+2 sTs3040 13 HMMM 67 EPROM. aR
+3 33029 14 最 高 输入 电压 80 EPROM j<5
+0 15 最 全 输入 里 40 EPROM. GR
+1 16 最 大 扭矩 1000 ”EPROM it
+18 相位 0 EPROM it
+19 DRE 37 EPROM 读 写
+20 LED 报 警 条 件 37 EPROM j<5
+21 P 比 例 系 数 32 EPROM 读 写
+22 D 微分 系数 32 EPROM 读 写
+ae 23 ARAB 0 EPROM RE
+mie 下 24 。 最 |\ 动 力 0 EPROM GRE SI
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 1036888 - 42844 ps
+ACTION ["click", 160, 736]
+ACTION ["click", 90, 794]
+ACTION ["click", 105, 420]
+ACTION ["shot", "191-final-programming-en-1180"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 124
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Com Setings Debug Programming Upgrade
+Com Hevittyss ¥
+aoa 115200 save Load Ontine Recovery, Offset
+Dpaity ME 了 ‘Address Memory Value Area RW
+timeout 100 0 Frmare Mainversion 3 EPROM RO
+1 Firmware Secondary Version 0 EPROM RO
+Close
+3 Servo Main Version 9 EPROM RO
+4 Servo Sub Version 3 EPROM Default
+Servo List
+5 1 EPROM RW
+Search
+6 Baud Rate 4 EPROM RW
+7 Reserved 0 EPROM RW
+D Model 8 Status Return Level 1 EPROM RW
+9 Min Position Limit 0 EPROM RW
+TSE 11 MaxPostin imi 0 epROM RW
+2
+STss040 13° MaxTemperaturelimit 6 EPROM RW
+3(FT22
+3 3.3(FT22) 14 Maxinput Voltage 80 EPROM RW
+4 SM29BLMD
+15 Mininput Voltage 40 EPROM RW
+9 scs21
+sats 16 MaxTorque Limit 1000 EPROM RW
+18 Setting Byte 0 EPROM RW
+19 Protection Switch 37 EPROM RW
+20 LED Alarm Condition 37 EPROM RW
+21 Position P Gain 32 EPROM RW
+— 22 Position D Gain 32 EPROM RW
+23 Position | Gain 0 EPROM RW
+English v
+24 Punch 0 EPROM RW
+
+ 
+
+ 
+
+Normal (0x00)
+
+Filter
+
+Read parameters
+Edit defaults
+Back up in device
+
+Save
+
+ 
+
+Settings Select ID:1 Offline
+
+‘TX 34702 B / RX 103688 B - 42844 js
+ACTION ["click", 321, 36]
+ACTION ["shot", "192-final-debug-en-1180"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 121
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+  
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+= a fe
+se eeed = g 2
+£sgzgeERB 5 x o a 6
+pices 2)? ge 8 8
+&eRa Ss 8 S 8 8
+了 > 了 > 2
+si .
+geseec a9 hs pg Ss
+¢ i 8 =
+aetna: bigey
+2 和
+SEE 3 和
+2 ae - 二
+-rr-r--r-rirl- ce ” 5
+---F--F--h--h-hl- 2
+二 go:
+于
+2 站 村 二 | gg EOF g 8 |B eg
+-HH pop pe | BSS 三 2e &
+---L--L--L--L- LTL--L--L--L--L- 5 5 2
+FT -下 -| 8 8 2
+SoopoSEP Soe AE PCp oboe op oe 3
+CIIEIOEIIECIEI EPSPS TEL IEIOEIIES |g
+es t
+二- 二: 二 二 |
+二 。 £
+2 3 5 x a
+EE & a
+-让 5
+2 日 8
+呈
+B ---to-f--b--t HE 5
+号 -rr rr ae =
+2 = . 8
+本 四 alle
+-FF I 8
+二 aay, g
+2 cohort 于 g & to
+Be iu
+昌 ---+----+- 十 -上 上- # = &
+ene erene le 5 8
+een 2 ome
+woe ened s
+强 -十 - 革 - 寺 -二 站 二 二 二 于 2 | 天 并
+是 | -ET | gg y £ 2
+5 a ae ne a Oe se 二 2 "7 |S, 2
+pete eh “peel gs gk &
+5 #828 82. %
+> > > ,
+% 中 各
+Be u &
+| lal fe 2
+me) 2 8 a4
+上 8 I 可 BR ae 由
+机 se 3 # 3 am to 总 &
+« a F ? 5 #3
+€ §6 8 SS & & 四 2 丘
+3 a ES)
+
+ 
+
+ 
+
+ 
+
+ 
+
+Settings Select ID:1 Offline | TX 157974B/RX 595949 B - 44325 ps
+ACTION ["click", 571, 36]
+ACTION ["shot", "193-final-upgrade-en-1180"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+‘Com /dewtbs4 了 Communication test
+a EEE ID OK Fall. ps Means kbitfs
+Bau 1X 159982 8 / RX 601722 8 -Fallures O
+pPaty NONE ¥
+Timeout 100
+Close
+Servo List
+Search
+ID Model Test Clear
+—— Firmware update
+3 33(FT22)
+4 SM29BLMD
+9 scs215
+@-op
+Language online ‘Open Upgrade
+English +
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Settings Select ID:1 Offline | TX 159982 B /RX 601722 8 - 44987 ps
+ACTION ["click", 175, 213]
+ACTION ["shot", "194-final-disconnected-upgrade"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+ 
+
+ 
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+ID OK Fail 上 由 Mean ps bits.
+‘TX 159982 B /RX 601722 B - Failures O
+
+Test
+
+Clear
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Com Settings:
+cm es
+sour 115200
+bpa NONE
+TimeOut 100
+Servo List.
+Search
+ID Model
+Language
+English 下
+
+ 
+
+Firmware update
+
+ 
+
+@-of
+
+ 
+
+Online
+
+Open
+
+Upgrade
+
+ 
+
+Settings Disconnected Offline
+
+‘TX 159982 B / RX 601722 B - 44987 pss

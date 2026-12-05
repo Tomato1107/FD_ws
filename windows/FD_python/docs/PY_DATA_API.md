@@ -1,0 +1,15 @@
+# Python data/backend API
+
+Imports are package-relative (`FD_python.catalog`, etc.). All failures raise ValueError, OSError, or propagated transport exceptions; no subprocess or Rust dependency.
+
+- `catalog`: dataclasses Model, Register, Profile, DebugProfile, Catalog with same Rust attributes. Catalog.embedded(protocol, english), parse_gbk(data), parse(text), profile/profile_for_endian, model_name/model_for_endian, debug_profile/debug_profile_for_endian. Register encode/decode_value and encode/decode_bytes, writable(), default_only().
+- `formats`: FirmwareImage(data, mode, binary, base_address=0).decode(extension, data, hex_mode); ParameterKind DAT/XDAT/MDAT with extension(); Segment(address, values); ParameterFile(kind, segments).decode(extension, data, dat_address=0), encode(), identity(device_endian); OnlineFile and parse_online_response(json_text,max_bytes).
+- `device`: Device(id, identity, endian, name, profile, debug), Motion(position, acceleration, speed, torque), Feedback(values, status, goal_speed, raw_csv). identify(bus,id,catalog); identify_auto/identify_auto_with_catalogs; feedback; motion(bus,device,motion,mode,ids); torque(bus,device,on,mode,ids); calibrate/restore/backup.
+- `parameters`: read_poll returns PollResult(values,any_success,failures) with successful (address,value) pairs and (region,error) failures; read_all is strict and returns list of (address,value); save returns ParameterFile; apply; write_value and write_value_with_defaults(bus,device,address,value,allow_defaults); changed_id returns int or None. Internal import_plan/write_plan produce Operation records and validate whole input before device writes.
+- `config_store`: Source.EMBEDDED, Source.CACHE, Source.CURRENT_DIRECTORY; aliases CACHED/LOCAL for convenience. directory(), filename(protocol,english), load(protocol,english,source), all(english,source)->Catalogs(sc,pwm,modbus) with get(protocol); import_catalog(folder,english); update(english, report_callback)->message. Uses the original Windows temporary-directory cache shared with FD and FD_rust; dates are HKCU Software\FD REG_SZ values named by requested filename. See ORIGINAL_CONFIG_CACHE.md.
+
+`recording.Recording.open(path,english)` returns object with rows, append(values), close() and context-manager. `communication.Stats` mirrors Rust and exposes record; compatible(selected,candidate), test_step(bus,selected,device,stats), probe(bus,device,stats).
+
+Expected protocol enum names: Protocol.SC/PWM/MODBUS; WriteMode.NORMAL/SYNC/DEFERRED. FirmwareMode.BUS/PWM/MODBUS/OPEN. Bus methods need read(id,address,count), write(id,address,data,mode), sync_write(ids,address,data), write_registers(id,address,data), command(id,instruction), action(id), set_response_level(bool), baud(), parity(), set_baud(baud), set_parity(parity), timeout_ms()/set_timeout(milliseconds), plus `port` pyserial, tx_bytes/rx_bytes/last_status. These names match the implemented protocol API.
+
+Implementation complete for all seven modules; focused tests run with `python -m unittest FD_python.tests.test_data -v`. No hardware validation. All enum names match protocol.py and firmware.py.

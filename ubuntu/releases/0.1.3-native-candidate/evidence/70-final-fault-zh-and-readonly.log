@@ -1,0 +1,238 @@
+ACTION ["click", 90, 567]
+ACTION ["shot", "157-final-fault-summary-zh-960"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+通信 设置
+
+ 
+
+如 a Bl
+58 or *
+ge uz
+8239 8 | Babes ©
+: Zoo, of
+一 3
+: geage git
+一 a
+- g
+-
+- 四 虽
+- = g ->
+- 4 = 2
+- a 时 2
+- 长 a 4
+- 全 gs
+- Se
+- =
+- aH : =
+- ga §
+ASE & 1
+号 号 内 *K =e
+. 加 上 x
+办 aeaee
+ghee 2 i
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+设 杆 ”语言 已 切换 ， 请 重新 选择 设备 离线 | TX 30774 B/RX 92407 B .43523 |s
+ACTION ["click", 815, 518]
+ACTION ["shot", "158-final-fault-details-zh-960"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+通信 设置
+
+ 
+
+如 a Bl
+58 or *
+ge uz
+8239 8 | Babes ©
+: Zoo, of
+一 3
+: geage git
+一 a
+- g
+-
+- 四 虽
+- = g ->
+- 4 = 2
+- a 时 2
+- 长 a 4
+- 全 gs
+- Se
+- =
+- aH : =
+- ga §
+ASE & 1
+号 号 内 *K =e
+. 加 上 x
+办 aeaee
+ghee 2 i
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+设 杆 ”语言 已 切换 ， 请 重新 选择 设备 离线 | TX 30774 B/RX 92407 B .43523 |s
+ACTION ["click", 365, 33]
+ACTION ["controls", {}]
+ACTION ["resize", 1180, 820]
+ACTION ["sleep", 0.5]
+ACTION ["click", 446, 36]
+ACTION ["mark", "final-filter-013"]
+ACTION ["field", 1000, 270, "56"]
+ACTION ["assert_no_write", "final-filter-013"]
+PASS no write final-filter-013
+ACTION ["click", 275, 168]
+ACTION ["mark", "final-readonly-013"]
+ACTION ["field", 950, 735, "999"]
+ACTION ["assert_no_write", "final-readonly-013"]
+PASS no write final-readonly-013
+ACTION ["shot", "159-final-readonly-selected-013"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+og — /devittyss ¥
+波 特 率 115200
+wan «= «NONE oy
+fay 100
+
+关闭
+
+ 
+
+ 
+
+ID 型 号
+
+1 STS3215
+
+2 STS3040
+
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+保存 参数 RASH
+
+在 线 载 入
+
+恢复 参数
+
+中 位 校准
+
+ 
+
+tht ER 值 ee RS
+
+ 
+
+ 
+
+ 
+
+设置 ”语言 已 切换 ， 请 重新 选择 设备 离线
+
+TX 30774B/RX 92407B. 43523 hs
+
+ 
+
+通信 超时
+
+56
+
+谈 取 参数
+编辑 默认 参数
+
+设备 内 备份

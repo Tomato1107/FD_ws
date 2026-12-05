@@ -1,0 +1,7 @@
+Original offline enabled-state finding, ready for parent:
+Only initial disabled app controls are Debug1225 Action (explicit init40509e); Program1277 edit and1278 Save (WS_DISABLED resource0x08000000); Upgrade1123 Upgrade (explicit init40e8fd + DDX40ee90 maps object+116 to1123). Everything else in all four app dialogs has no WS_DISABLED and inspected init paths do not disable it.
+Therefore offline visual: Debug Set1260, slider1105, torque1169, Sweep1285, Step1287, Export1291, Empty1293, all radios enabled. MainSearch1176 and list1172 enabled; search handler407193 checks opened-state and returns when false. Program1070/1067/1068/1069/1321 enabled but actions guard selected state. UpgradeOpen1122/Online1124/Test1260/Clear1264 enabled, only Upgrade1123 disabled initially.
+Goal1257/GSpeed1267 hidden (resource WS_VISIBLE absent), not disabled.
+Program save exact filters by protocol: Servo Files (*.dat)|*.dat|| ; Servo Files (*.mdat)|*.mdat|| ; Servo Files (*.xdat)|*.xdat||. CFileDialog save mode0, default extension xdat in all3 cases, initial filenameNULL, flags6 (HIDEREADONLY|OVERWRITEPROMPT), Vista-style1. Handler only opens if device/config count2982 nonzero.
+Progress initial0/100 (step1, show_text true), displays0%, colors GetSysColor13/5. See existing native_progress module agent.
+Full document evidence/NATIVE_IDLE_STATES.md writing now. No code changes.

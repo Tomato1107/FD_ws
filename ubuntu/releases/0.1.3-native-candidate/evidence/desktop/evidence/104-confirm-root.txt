@@ -1,0 +1,49 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 141
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+Hevittys4 ¥
+5200 ¥
+NONE Ee
+00 固件 主 版 本 号 EPROM
+因 件 次 版 本 号 EPROM,
+
+原版 布局 51bytes unknown 04:51
+Gi Home 中 文 参数 .xdat 51bytes unknown 04:14
+
+© Desktop
+
+ie
+了 国 Documents
+
+ 
+
+1 STS3215
+
+ 
+
+ 
+
+& Downloads
+
+ 
+
+2 STS3040
+J. Music
+
+3-3.3(FT22)
+
+Wsveceimoy §=&) Pictures
+
+9 scs215
+Open files read-only
+TTT =
+ant EPROM
+LED 报 和 警 条 件 EPROM
+P 比 例 素数 3 EPROM
+口 铀 分 系数 EPROM
+1 积分 系数 9 EPROM
+
+最 小 后 动力 EPROM
+
+设置 ”选中 D:1 离线 | TX 336B/RX 705B .45856 hs

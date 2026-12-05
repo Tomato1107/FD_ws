@@ -1,0 +1,63 @@
+ACTION ["mark", "final-invalid-parameter"]
+ACTION ["click", 450, 94]
+ACTION ["sleep", 1.5]
+ACTION ["click", 440, 295]
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/invalid.xdat"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 0.6]
+ACTION ["assert_no_write", "final-invalid-parameter"]
+PASS no write final-invalid-parameter
+ACTION ["shot", "172-final-invalid-parameter"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+week 115200 下
+want «= NONE 下
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID 型 号
+2 STS3040
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+语言
+简体 中 文 ¥
+
+ 
+
+ 
+
+ 
+
+调试 编程 升级
+保存 参数 载 入 参数 在 线 载 入 恢复 参数
+ht ER 值 ee RS
+5 ID 1 EPROM 恋 写
+
+ 
+
+ 
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 103688B .42844 hs
+
+通信 正常 (0x00)

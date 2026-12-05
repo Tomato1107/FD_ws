@@ -1,0 +1,9196 @@
+[
+  {
+    "english": false,
+    "idle_ms": 500,
+    "tab": 0,
+    "windows": [
+      {
+        "class": "Button",
+        "id": 1123,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1258,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1321,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1298,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1291,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1288,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1250,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1292,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1069,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1240,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1259,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1122,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1105,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1222,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1262,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1178,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1175,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1289,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1068,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1067,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1223,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1286,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1169,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_progress32",
+        "id": 1121,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1177,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1168,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1283,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1170,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1224,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1167,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1124,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1287,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1225,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1174,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1031,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1276,
+        "paints": [
+          0,
+          0,
+          1
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1180,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1244,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1277,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1241,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          1
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1280,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          11
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1243,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1293,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1239,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1165,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1294,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1242,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1295,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1077,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1267,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysHeader32",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1070,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1282,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1290,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1278,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1266,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1284,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1247,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1285,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1176,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1166,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1261,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysTabControl32",
+        "id": 1010,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1257,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      }
+    ]
+  },
+  {
+    "english": false,
+    "idle_ms": 500,
+    "tab": 1,
+    "windows": [
+      {
+        "class": "Button",
+        "id": 1123,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1258,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1321,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1298,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1291,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1288,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1250,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1292,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1069,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1240,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1259,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1122,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1105,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1222,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1262,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1178,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1175,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1289,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1068,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1067,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1223,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1286,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1169,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_progress32",
+        "id": 1121,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1177,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1168,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1283,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1170,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1224,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1167,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1124,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1287,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1225,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1174,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1031,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1276,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1180,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1244,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1277,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1241,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1280,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          11
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1243,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1293,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1239,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1165,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1294,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1242,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1295,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1077,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1267,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysHeader32",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1070,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1282,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1290,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1278,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1266,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1284,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1247,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1285,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1176,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1166,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1261,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysTabControl32",
+        "id": 1010,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1257,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      }
+    ]
+  },
+  {
+    "english": false,
+    "idle_ms": 500,
+    "tab": 2,
+    "windows": [
+      {
+        "class": "Button",
+        "id": 1123,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1258,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1321,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1298,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1291,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1288,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1250,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1292,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1069,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1240,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1259,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1122,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1105,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1222,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1262,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1178,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1175,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1289,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1068,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1067,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1223,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1286,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1169,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_progress32",
+        "id": 1121,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1177,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1168,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1283,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1170,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1224,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1167,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1124,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1287,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1225,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1174,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1031,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1276,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1180,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1244,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1277,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1241,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1280,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          11
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1243,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1293,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1239,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1165,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1294,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1242,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1295,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1077,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1267,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysHeader32",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1070,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1282,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1290,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1278,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1266,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1284,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1247,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1285,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1176,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1166,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1261,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysTabControl32",
+        "id": 1010,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1257,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      }
+    ]
+  },
+  {
+    "english": false,
+    "idle_ms": 500,
+    "tab": 0,
+    "windows": [
+      {
+        "class": "Button",
+        "id": 1123,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1258,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1321,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1298,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1291,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1288,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1250,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1292,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1069,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1240,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1259,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1122,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1105,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1222,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1262,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1178,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1175,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1289,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1068,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1067,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1223,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1286,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1169,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_progress32",
+        "id": 1121,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1177,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1168,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1283,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1170,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1224,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1167,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1124,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1287,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1225,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1174,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1031,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1276,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1180,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1244,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1277,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1241,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1280,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          11
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1243,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1293,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1239,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1165,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1294,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1242,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1295,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1077,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1267,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysHeader32",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1070,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1282,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1290,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1278,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1266,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1284,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1247,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1285,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1176,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1166,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1261,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysTabControl32",
+        "id": 1010,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1257,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      }
+    ]
+  },
+  {
+    "english": false,
+    "main_paints": [
+      0,
+      0,
+      10
+    ],
+    "scenario": "search, feedback and owned-window movement settled"
+  },
+  {
+    "english": true,
+    "idle_ms": 500,
+    "tab": 0,
+    "windows": [
+      {
+        "class": "Button",
+        "id": 1223,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1282,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1257,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1283,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1277,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1105,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1222,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1261,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1280,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1067,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_progress32",
+        "id": 1121,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1175,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1292,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1293,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1070,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1178,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1276,
+        "paints": [
+          0,
+          0,
+          1
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1124,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1122,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1077,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1031,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1287,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1239,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1165,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1068,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1250,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1244,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1289,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1123,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1290,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          1
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1294,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1169,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1285,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1241,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysTabControl32",
+        "id": 1010,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1170,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1177,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1321,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1298,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1266,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1259,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          11
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1267,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1240,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1242,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1224,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1284,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1288,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1167,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1166,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1174,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1278,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1286,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1243,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1291,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysHeader32",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1258,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1225,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1247,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1168,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1176,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1262,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1295,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1180,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1069,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      }
+    ]
+  },
+  {
+    "english": true,
+    "idle_ms": 500,
+    "tab": 1,
+    "windows": [
+      {
+        "class": "Button",
+        "id": 1223,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1282,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1257,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1283,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1277,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1105,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1222,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1261,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1280,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1067,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_progress32",
+        "id": 1121,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1175,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1292,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1293,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1070,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1178,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1276,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1124,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1122,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1077,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1031,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1287,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1239,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1165,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1068,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1250,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1244,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1289,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1123,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1290,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1294,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1169,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1285,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1241,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysTabControl32",
+        "id": 1010,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1170,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1177,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1321,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1298,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1266,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1259,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          11
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1267,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1240,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1242,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1224,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1284,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1288,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1167,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1166,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1174,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1278,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1286,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1243,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1291,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysHeader32",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1258,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1225,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1247,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1168,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1176,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1262,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1295,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1180,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1069,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      }
+    ]
+  },
+  {
+    "english": true,
+    "idle_ms": 500,
+    "tab": 2,
+    "windows": [
+      {
+        "class": "Button",
+        "id": 1223,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1282,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1257,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1283,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1277,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1105,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1222,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1261,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1280,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1067,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_progress32",
+        "id": 1121,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1175,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1292,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1293,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1070,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1178,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1276,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1124,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1122,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1077,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1031,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1287,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1239,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1165,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1068,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1250,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1244,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1289,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1123,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1290,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1294,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1169,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1285,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1241,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysTabControl32",
+        "id": 1010,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1170,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1177,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1321,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1298,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1266,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1259,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          11
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1267,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1240,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1242,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1224,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1284,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1288,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1167,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1166,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1174,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1278,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1286,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1243,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1291,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysHeader32",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1258,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1225,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1247,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1168,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1176,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1262,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1295,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1180,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1069,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      }
+    ]
+  },
+  {
+    "english": true,
+    "idle_ms": 500,
+    "tab": 0,
+    "windows": [
+      {
+        "class": "Button",
+        "id": 1223,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1282,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1257,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1283,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1277,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1105,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1222,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1261,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1280,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1067,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_progress32",
+        "id": 1121,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1173,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1175,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1292,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1293,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1070,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1178,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1276,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1124,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1122,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1077,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1031,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1287,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1239,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1165,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1068,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1250,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1244,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1289,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1123,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1290,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysListView32",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1294,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1169,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1285,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1241,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysTabControl32",
+        "id": 1010,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1170,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1177,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1321,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1298,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1266,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1259,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          10
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1267,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1240,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1242,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "#32770",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1224,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1284,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1288,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1172,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1167,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1166,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1174,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1278,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1260,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1286,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1243,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1291,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "SysHeader32",
+        "id": 0,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1258,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1263,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1264,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1225,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1247,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": 1168,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1176,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "msctls_trackbar32",
+        "id": 1262,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Edit",
+        "id": 1295,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Static",
+        "id": -1,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "ComboBox",
+        "id": 1180,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      },
+      {
+        "class": "Button",
+        "id": 1069,
+        "paints": [
+          0,
+          0,
+          0
+        ],
+        "update_pending": false
+      }
+    ]
+  },
+  {
+    "english": true,
+    "main_paints": [
+      0,
+      0,
+      11
+    ],
+    "scenario": "search, feedback and owned-window movement settled"
+  }
+]

@@ -1,0 +1,67 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+amit 8 天
+端口 号 /dev/ttyS4 v
+wee 115200 red Ae 在 8 入 te
+warty = NONE 下 ek aera a nd SRE (0700)
+超时 100 0 固件 版 本 号 2000 INFO Rk
+1 全 号。 2005 INFO. A
+xm
+2 mFRARIBENNRG) 2026 INFO 只 读
+3 mRNA) 12 NFO 只 读 Cs
+ATR
+10 mp 4 EPROM aR
+ioe sem 数
+11 Bes 2 EPROM 读 写
+时 ee
+2 通 500 EPROM
+ad 设备 内 备份
+bese 13 Rua 0 EPROM. Ra
+14 最 大 角度 限制 0 EPROM 恋 写
+1 srs3215
+15 。 位 校正 0 EPROM. kts
+2
+STss040 16 运行 模式 0 EPROM. ep
+3 33(FT22)
+17 位置 p 此 全 条 数 32 EPROM. aR
+[| 18 位 置 环 D 微分 系数 0 EPROM i=
+9 scs215
+19 位 置 环 | 积分 系数 0 EPROM 恋 写
+20 。 下 p 此 便条 娄 32 EPROM aR
+21 速度 环 | 积分 系数 0 EPROM 恋 写
+128 。 目标 位置 0 SRAM ak
+129 。 EEK 0 SRAM 府
+130° mise 0 sRAM
+_ a
+ed 0 SRAM ak
+tetkoh ~ ee
+132 扭矩 限制 1000 SRAM RS
+3QMehID4 WH | 1X 23832 B/RX 66549 B 43104 ps

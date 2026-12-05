@@ -1,0 +1,151 @@
+ACTION ["activate"]
+ACTION ["click", 1397, 97]
+ACTION ["shot", "151-final-200pct-programming", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 230
+Activities FX FD Ubuntu Dec5 05:31
+
+ 
+
+区 Com Settings
+Debug Programming Upgrade
+
+? Com
+
+Save Load Recovery Offset
+BaudR
+F D DPaity Address Memory Value Area RAW Normal (0x00)
+0 Firmare Main Version 3 EPRO RO
+(A) ce 1 Firmware Secondary Version 0 EPRO RO
+3 Servo Main Version 9 EPRO RO
+Close
+4 Servo Sub Version 3 EPRO Default
+5 D 1 EPROM RW a
+
+oe vot 6 Baud Rate 4 EPRO RW
+
+Read parameters
+
+7 Reserved 0 EPRO RW
+Search Edit defaults
+
+8 Status Return Level 1 EPRO RW . .
+i=} Back up in device
+a
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+9 in Position Limit 0 EPRO RW
+11 ax Position Limit 0 EPRO RW
+ID Model
+13 ax Temperature limit 67 EPRO RW
+13133212 14 ax Input Voltage 80 EPRO RW
+2 3133040 15 in Input Voltage 40 EPRO RW
+3 3 人 FT 16 ax Torque Limit 1000 EPRO RW
+4 3M22BLMD 18 Setting Byte 0 EPRO: RW
+Sar 19 Protection Switch 37 EPRO RW
+20 LED Alarm Condition 37 EPRO RW
+21 Position P Gain 32 EPRO RW
+22 Position D Gain 32 EPRO RW
+23 Position | Gain 0 EPRO RW
+24 Punch 0 EPRO RW
+25 |AX | 0 EPRO: RW
+26 CW Dead Band 0 EPRO RW
+27 CCW Dead Band 0 EPRO RW
+Language
+28 Overload Current 0 EPRO RW
+ery 了 30 Angular Resolution 1 EPRO RW
+31 Position Offset Value 0 EPRO RW.
+ia |
+i i
+ia
+
+Settings Select |ID:1 Offline | TX 6038 B/RX 18537 B - 43248 us
+ACTION ["click", 1005, 97]
+ACTION ["shot", "152-final-200pct-debug", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 235
+Dec5 05:31
+
+HD FD Ubuntu
+
+Activities
+
+ 
+
+. | Com Settings
+Debug
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Programming Upgrade
+? Com
+r
+一 4000- (1000
+BaudR
+0 3600 800 V Postiton
+DPaity
+3200 600 Vv Torque
+A) TimeOut
+(A 2800 400 V Speed
+Current
+一 Close 2400 200
+这 m
+2000 0
+Voltage
+Servo List 1600 200
+Horizontal
+Search 1200 4002
+ZoomX
+i=} 800 6000)
+a
+400 -800 Up 0
+ID Model
+图 0 -1000 Low 0
+1 STS3215
+Servo Control Servo Feedback
+2 STS3040
+3 3:3(FT22) e Write Sync Write Reg Write Torque Enable
+4 SM29BLMD Voltage: 12.0V Torque: 123
+Sar O Current: 88 Speed: -25
+Tmp: 36°C Position: 2500
+Acc 0 Goal 2047
+Moving: 1 Goal: 2500
+Speed 0 Torque 0 Set State: Normal (0x00)
+Auto debug Data analysis
+Language Start 0 Delay(Sweep) 2500 Sweep time(s) 0 Export
+English v
+; home/fdtest/FD_data.c
+End 1023 Setp:Delay 4 20 Step file:rows / / /FD_ 0 Empty
+
+Settings
+
+Select ID:1 Offline
+
+TX 6038 B / RX 18537 B - 43248 ps

@@ -1,0 +1,220 @@
+ACTION ["click", 239, 107]
+ACTION ["field", 363, 235, "200"]
+ACTION ["field", 405, 691, "/home/fdtest/final-timed-200.csv"]
+ACTION ["field", 661, 691, "1"]
+ACTION ["mark", "stop-restart"]
+ACTION ["click", 540, 634]
+ACTION ["sleep", 0.5]
+ACTION ["click", 618, 634]
+ACTION ["sleep", 0.5]
+ACTION ["assert_write", "stop-restart", {"id": 1, "address": 41}]
+PASS actual wire write {'id': 1, 'address': 41}
+ACTION ["click", 750, 691]
+ACTION ["sleep", 2]
+ACTION ["shot", "55-stop-then-record-200ms"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+BO /devittys4
+
+下
+
+[dev/ttys4
+
+出 新
+
+波 特 率
+
+115200
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+ScServo
+
+关闭 。 简体 中 文
+
+4
+
+舵 机 列表
+
+(Se) 多数。 回升 级
+
+ID
+
+1
+
+-
+
+9
+
+。 普通 写 “ 同步 写 “ 异步 写 。 导 步 执行
+
+扭矩 输出
+
+舵 机 搜索
+
+目标 位 置
+
+2047 ”加 速度
+
+0
+
+速度
+
+0
+
+扭矩
+
+0
+
+写 入 目标
+
+停止
+
+Oo
+
+2047 ”目标
+
+[sssl
+
+忌 实时 反馈 采样 间隔 ms
+
+200 Vv SAMS
+
+2 sTs3040
+
+3 3.3(FT22)
+
+又 人 0
+
+目标 0 尽 所 类 123 尽 速度 -25
+
+电流 88
+
+温度 36"C
+
+AEE 12.0V
+
+目标 速度 75 移动 1 状态 通信 正常 (0x00)
+
+4 SM29BLMD
+
+Ze
+
+Ee
+
+9 SCS215
+
+Ree
+
+ID 1.STS3215
+
+固件 3.0
+
+型 号 93
+
+字 节 序 0
+
+乞 选 设备 用 于 同步 写 。
+
+更 新 型 号 配置
+
+85
+
+90
+
+of
+
+92
+
+93
+
+34
+
+95
+
+96
+
+97
+
+98
+
+99
+
+导入 离线 配置
+
+使 用 当前 目录 配置
+
+aD
+
+10 BED
+
+0
+
+Baht
+
+0
+
+4095
+
+使 用 组 存 配置
+
+参考 下 限
+
+0
+
+Stim
+
+0
+
+曲线 ; 温度 /电压 10 ; 位 置 * 型 号 倍率 ; 速度 x 型 号 倍率 /10
+
+自动 扫描 起 点
+
+0
+
+终点
+
+1023
+
+ms
+
+2500 。 扫描 。 停止 运动 序列
+
+步 长
+
+4
+
+ms
+
+20
+
+ot
+
+数据 文件 /homeyfdtest/finartim
+
+选择 文件 ”时 长 秒 (0 不 限 )
+
+1
+
+导出 /开始 采集
+
+5 行 ”清空 采集 文件 。。 清除 曲线
+
+记录 已 停止 ， 可 导出 CSV 离线 | TX 5826B/RX 19872 B .42015 hs
+ACTION ["assert_csv_timing", "/home/fdtest/final-timed-200.csv", 3, 8, "final-timed-200.csv"]
+Traceback (most recent call last):
+  File "/home/fdtest/ui_ctl.py", line 103, in <module>
+    print('ACTION',json.dumps(a,ensure_ascii=False),flush=True);action(a)
+  File "/home/fdtest/ui_ctl.py", line 78, in action
+    rows=Path(a[1]).read_text(encoding='gbk').splitlines()[1:]
+  File "/usr/lib/python3.10/pathlib.py", line 1134, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors) as f:
+  File "/usr/lib/python3.10/pathlib.py", line 1119, in open
+    return self._accessor.open(self, mode, buffering, encoding, errors,
+FileNotFoundError: [Errno 2] No such file or directory: '/home/fdtest/final-timed-200.csv'

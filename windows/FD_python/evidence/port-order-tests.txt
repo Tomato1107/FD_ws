@@ -1,0 +1,25 @@
+test_hotplug_reads_current_registry_every_time (FD_python.tests.test_protocol.PortEnumerationTests.test_hotplug_reads_current_registry_every_time) ... ok
+test_labels_types_partial_error_and_empty_enumeration (FD_python.tests.test_protocol.PortEnumerationTests.test_labels_types_partial_error_and_empty_enumeration) ... ok
+test_missing_or_inaccessible_key_is_empty_without_fallback_probe (FD_python.tests.test_protocol.PortEnumerationTests.test_missing_or_inaccessible_key_is_empty_without_fallback_probe) ... ok
+test_non_windows_retains_existing_list_ports_fallback (FD_python.tests.test_protocol.PortEnumerationTests.test_non_windows_retains_existing_list_ports_fallback) ... ok
+test_registry_order_matches_original_insert_at_zero (FD_python.tests.test_protocol.PortEnumerationTests.test_registry_order_matches_original_insert_at_zero) ... ok
+test_unique_usb_and_multiple_usb_fallback (FD_python.tests.test_protocol.PortEnumerationTests.test_unique_usb_and_multiple_usb_fallback) ... ok
+test_usb_metadata_failure_keeps_original_order (FD_python.tests.test_protocol.PortEnumerationTests.test_usb_metadata_failure_keeps_original_order) ... ok
+test_bad_arguments_never_write (FD_python.tests.test_protocol.ProtocolTests.test_bad_arguments_never_write) ... ok
+test_firmware_adapter_and_complete_settings_snapshot (FD_python.tests.test_protocol.ProtocolTests.test_firmware_adapter_and_complete_settings_snapshot) ... ok
+test_fragmented_io_noise_and_counters (FD_python.tests.test_protocol.ProtocolTests.test_fragmented_io_noise_and_counters) ... ok
+test_modbus_streaming_exception_broadcast_echo_and_bulk_single (FD_python.tests.test_protocol.ProtocolTests.test_modbus_streaming_exception_broadcast_echo_and_bulk_single) ... ok
+test_open_configuration_and_cleanup_without_serial_access (FD_python.tests.test_protocol.ProtocolTests.test_open_configuration_and_cleanup_without_serial_access) ... ok
+test_original_modbus_golden_frames (FD_python.tests.test_protocol.ProtocolTests.test_original_modbus_golden_frames) ... ok
+test_original_scservo_golden_frames (FD_python.tests.test_protocol.ProtocolTests.test_original_scservo_golden_frames) ... ok
+test_output_drain_has_deadline_and_restores_write_timeout (FD_python.tests.test_protocol.ProtocolTests.test_output_drain_has_deadline_and_restores_write_timeout) ... ok
+test_restore_attempts_every_setting_after_one_fails (FD_python.tests.test_protocol.ProtocolTests.test_restore_attempts_every_setting_after_one_fails) ... ok
+test_sc_parser_rejects_corruption_and_preserves_nonzero_status (FD_python.tests.test_protocol.ProtocolTests.test_sc_parser_rejects_corruption_and_preserves_nonzero_status) ... ok
+test_timeouts_disconnect_and_restoration (FD_python.tests.test_protocol.ProtocolTests.test_timeouts_disconnect_and_restoration) ... ok
+test_wire_size_limits_and_modbus_exception_crc (FD_python.tests.test_protocol.ProtocolTests.test_wire_size_limits_and_modbus_exception_crc) ... ok
+test_write_ack_broadcast_and_response_disabled (FD_python.tests.test_protocol.ProtocolTests.test_write_ack_broadcast_and_response_disabled) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.094s
+
+OK

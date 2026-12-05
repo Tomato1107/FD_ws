@@ -1,0 +1,1 @@
+[["field",363,235,"200"],["click",750,691],["sleep",2],["shot","49-recording-200ms-one-second"],["assert_csv","/home/fdtest/FD_data.csv","recording-200ms.csv"],["click",291,107],["field",575,178,"5"],["click",235,254],["shot","50-id-register-selected"]]

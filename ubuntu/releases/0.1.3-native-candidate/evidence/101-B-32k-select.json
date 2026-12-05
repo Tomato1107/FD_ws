@@ -1,0 +1,1 @@
+[["click",440,292],["key","Return"],["sleep",0.8],["shot","211-B-32k-firmware-loaded"],["assert_text","211-B-32k-firmware-loaded","32768"],["click",1065,711],["shot","212-B-32k-firmware-confirm"]]

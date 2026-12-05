@@ -1,0 +1,313 @@
+ACTION ["click", 606, 444]
+ACTION ["assert_empty", "/home/fdtest/FD_data.csv"]
+PASS actual empty file /home/fdtest/FD_data.csv
+ACTION ["mark", "native-sequence"]
+ACTION ["click", 700, 700]
+ACTION ["sleep", 0.5]
+ACTION ["click", 700, 700]
+ACTION ["sleep", 0.5]
+ACTION ["assert_write", "native-sequence", {"id": 1, "address": 41}]
+PASS actual wire write {'id': 1, 'address': 41}
+ACTION ["click", 1102, 700]
+ACTION ["sleep", 2]
+ACTION ["assert_csv_timing", "/home/fdtest/FD_data.csv", 3, 8, "final-native-200ms.csv"]
+PASS fresh timed CSV 5 rows
+ACTION ["assert_no_csv_growth", "/home/fdtest/FD_data.csv", 1]
+PASS no CSV growth after duration 1
+ACTION ["shot", "75-final-native-stop-recorded"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 125
+下
+ae
+Sp
+Soper
+二 二 :二 车 上
+
+a
+二
+
+---F----F- 二 -北上
+
+-FF
+[1
+
+-二 -二 -二 - 北
+
+2
+
+2
+
+ee
+
+二
+roc
+
+ 
+
+ 
+
+中
+
+中
+
+ 
+
+ 
+
+ 
+
+“pene
+
+TFT
+--r--r--r--r-
+
+ 
+
+123
+
+120V
+
+电压 :
+
+-25
+
+电流 :
+
+1023
+
+位 置 :
+
+36°C
+
+JE:
+
+1023
+
+目标 :
+
+通信 正常 (0x00)
+
+状态 :
+
+ 
+
+bial)
+
+清空
+
+5
+
+文件 行 数 。 /home/fdtest/F
+
+ 
+
+ 
+
+ 
+
+ 
+
+同步 写 Ros 扭矩 输出
+
+。* 普通 写
+
+异步 执行
+
+2047
+
+目标
+
+加 速度
+
+ 
+
+ 
+
+自动 调试
+
+EHH) 2500
+
+0
+
+20
+
+1023 POSEN
+
+结束
+
+ 
+
+ 
+
+/dewttys4
+
+115200
+
+NONE
+
+关闭
+
+100
+
+超时
+
+ 
+
+ 
+
+ 
+
+ID 型 号
+
+2 STS3040
+
+3 33(FT22)
+
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+ 
+
+设置 ”记录 已 停止 ， 可 导出 CSV ME | TX 15204B/RX 528908 -44113 hs
+ACTION ["click", 446, 36]
+ACTION ["click", 345, 94]
+ACTION ["sleep", 0.5]
+ACTION ["key", "ctrl+a"]
+ACTION ["paste", "/home/fdtest/原版布局参数.xdat"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 1]
+ACTION ["shot", "76-final-native-parameter-file-saved"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devtbs4 了
+week 115200 下
+位 NONE 了
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID 型 号
+2 STS3040
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+语言
+简体 中 文 a
+
+载 入 参数
+
+ 
+
+在 线 载 入
+
+恢复 参数
+
+ 
+
+ht ER 值 ee RS
+5 ID 1 EPROM 恋 写
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”已 保存 : /homeyfdtest/ 原 版 布局 参数 xdat 离线 | TX 15404B/RX 53465B. 44897 hs
+
+通信 正常 (0x00)
+ACTION ["click", 450, 94]
+ACTION ["sleep", 0.5]
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/原版布局参数.xdat"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 0.5]
+ACTION ["shot", "77-final-native-import-review"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 156
+通信 设置
+端口 号 /dewttys4 了
+wee 115200 下
+
+wan «NONE 下
+
+保存 参数 载 入 参数 在 线 载 入 恢复 参数
+
+中 位 校准
+
+ 
+
+关闭
+
+ 
+
+ID 型 号
+
+2 STS3040
+3 3.3(FT22)
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+简体 中 文 a
+
+ 
+
+cee 值 EM RS
+ID 1 EPROM ite
+
+BRE
+
+ 
+
+ 
+
+ 
+
+设置 ”已 保存 : /homeyfdtest/ 原 版 布局 参数 xdat 离线
+
+1K 15404 B /RX 53465 B - 44897 ps
+
+通信 正常 (0x00)
+
+筛选
+
+编辑 默认 参数
+设备 内 备份

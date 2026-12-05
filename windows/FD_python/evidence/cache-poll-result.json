@@ -1,0 +1,34 @@
+{
+  "timestamp": "2026-11-15T20:02:48.252183",
+  "target_sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "files": {
+    "FD_rust/src/config_store.rs": "8ff41a8b6d51a4e087b8254049aafdabff8cc44bd3660dfcd4b6be6339e095f4",
+    "FD_rust/src/parameters.rs": "bc285d967cc44747355f5baedccdb4d7338628e2b964b7975c1f3abf2745eebb",
+    "FD_python/config_store.py": "85a9701d8cc291e3dd56d7aef99a87595e1666bf6e3bd172472042e692c1985a",
+    "FD_python/parameters.py": "aab8988c7284bf7ff7af3c602e7e37bc4c13b2dd2cc3b07ea7f13fb3d5cc3d1c",
+    "FD_python/tests/test_config_cache.py": "2b6d09f6905e37384989d30143d8d3ee30bbe0e293d49e81b1b4cb807fd5e0b8",
+    "FD_python/tests/test_parameter_poll.py": "01b747de3b79f0e89b1a3a442a004b1f756a9aadf914caed06597344a2e0f512"
+  },
+  "tests": {
+    "python_full": {
+      "command": "python -m unittest discover -s FD_python/tests -v",
+      "passed": 83,
+      "failed": 0,
+      "log": "FD_python/evidence/data-integration-tests.txt"
+    },
+    "rust_full": {
+      "command": "cargo test --manifest-path FD_rust/Cargo.toml -- --nocapture",
+      "passed": 82,
+      "failed": 0,
+      "log": "FD_rust/evidence/cache-poll-integration-tests.txt"
+    }
+  },
+  "limits": [
+    "No live server requests",
+    "No physical UART or bootloader transfers",
+    "No actual shared cache or registry writes during tests",
+    "Bundled missing-cache fallback remains an explicit offline extension",
+    "Original first-use and within-failed-region partial buffer contents remain unverified"
+  ],
+  "release_build_required": true
+}

@@ -1,0 +1,32 @@
+ACTION ["click", 210, 227]
+ACTION ["sleep", 1]
+ACTION ["shot", "93-after-dialog-pointer-cancel", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+Heevfttys4 ¥
+
+115200 v
+
+ 
+
+NONE
+
+100
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+TX 3048 /RX 613 B- 44176 ps

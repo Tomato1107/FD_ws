@@ -1,0 +1,38 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+面 Foubuntu
+
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+idevittysA ¥
+
+ 
+
+none ae RS 通信 正常 (0x00)
+
+00 EPROM 读 写
+
+ 
+
+2 STS3040
+3 33(FT22)
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 103688B. 42844 hs
+操作 失败 。 请 查看 错误 详情 并 检查 输入 、3 备 连接 后
+
+* 错误 详情

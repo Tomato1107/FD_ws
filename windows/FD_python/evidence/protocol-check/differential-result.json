@@ -1,0 +1,40 @@
+{
+  "source_sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "engine": "Unicorn 2.1.4 x86-32",
+  "original_functions": [
+    "0x415B00",
+    "0x415BC0",
+    "0x414FB0",
+    "0x414E50"
+  ],
+  "python_module": "FD_python/protocol.py",
+  "cases": 215,
+  "matched": 215,
+  "bytes_compared": 8493,
+  "substituted": [
+    "Serial virtual read/write/clear/flush methods"
+  ],
+  "limits": "Original frame generator machine code only; no GUI, UART hardware, firmware or server execution.",
+  "examples": [
+    {
+      "input": "sc 0 1 -",
+      "frame": "ffff000201fc"
+    },
+    {
+      "input": "sc 0 5 -",
+      "frame": "ffff000205f8"
+    },
+    {
+      "input": "sc 0 6 -",
+      "frame": "ffff000206f7"
+    },
+    {
+      "input": "sc 0 8 -",
+      "frame": "ffff000208f5"
+    },
+    {
+      "input": "sc 0 9 -",
+      "frame": "ffff000209f4"
+    }
+  ]
+}

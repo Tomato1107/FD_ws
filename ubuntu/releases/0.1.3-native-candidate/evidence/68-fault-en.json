@@ -1,0 +1,1 @@
+[["controls",{"status":255,"packet_status":255}],["sleep",1],["shot","154-final-fault-summary-en-960"],["click",815,518],["shot","155-final-fault-details-en-960"],["assert_text","155-final-fault-details-en-960","0xFF"]]

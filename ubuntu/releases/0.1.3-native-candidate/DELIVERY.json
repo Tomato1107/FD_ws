@@ -1,0 +1,23 @@
+{
+  "version": "0.1.3",
+  "status": "reviewable-candidate",
+  "elf_sha256": "5b1d587bbb5810dcbb97e021bc2f7042b0ee0d5a3980497f1abef27dca26d563",
+  "environment": "Independent Ubuntu 22.04.5, 5.15.0-203-generic, GNOME X11, ordinary user fdtest",
+  "tests": 106,
+  "windows_baseline_files": 45,
+  "windows_changed_files": 0,
+  "original_resource_entries": 218,
+  "resource_entries_include_static_labels": true,
+  "device_transport": "emulated UART and independent Python peer",
+  "full_equivalence_accepted": false,
+  "unverified": [
+    "physical USB",
+    "physical torque and motion",
+    "physical firmware/recovery",
+    "all models",
+    "vendor services",
+    "Wayland",
+    "other hosts",
+    "all original behavior"
+  ]
+}

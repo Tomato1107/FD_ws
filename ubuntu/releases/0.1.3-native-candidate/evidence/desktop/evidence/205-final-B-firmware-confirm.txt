@@ -1,0 +1,64 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 130
+Com Settings
+
+ 
+
+ 
+
+ 
+
+ 
+
+com [devfttys4 ¥
+BaudR 115200
+DPaity NONE ov
+TimeOut 100
+Close
+Servo List.
+Search
+ID Model
+2 srs3040
+3 33(FT22)
+4 SM29BLMD
+9 scs215
+Language
+English a
+
+Debug Programming Upgrade
+Communication test
+
+ID OK Fail «= s_ Mean ps kbit/s.
+1X0B/RX0B-FailuresO
+
+Confirm device operation
+
+/home/fatestfirmware.bin
+Verify this firmware matches the device. Cancelling cannot
+undo data already written,
+
+Firmware update
+
+Cancel Apply
+
+/rome/fdtest/firmware.bin
+
+Bus- 128 bytes -0x0000
+
+Go
+
+ 
+
+Online
+
+‘Open
+
+Test
+
+Clear
+
+Upgrade
+
+ 
+
+Settings Firmware loaded; verify the model before upgrading Offline | TX0B/RXOB-Oys

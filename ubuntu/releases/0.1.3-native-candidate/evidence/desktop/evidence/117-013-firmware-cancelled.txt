@@ -1,0 +1,54 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+调试 编程
+端口 号 jdewttys4 通信 测试
+ID 成 功 ”失败 ”响应 hs SFB Ys kbit/s
+ater 115200 了
+TX0B/RX0B-: 失 败 0
+人 NONE 了
+it 100
+关闭
+SAUER
+搜索
+oe 测试 清除
+1 srs3215
+BHR
+2 STS3040
+3 3.3(FT22)
+4 SM29BLMD
+9 scs215
+(GB 19/512
+* 在 线 检测 打开 固件 升级 固件
+简体 中 文 v
+
+ 
+
+设置 ”操作 失败 离线 | TX0B/RX 0B.01s
+
+EEN, 设 备 可 能 停留 在 引导 程序 。 请 重新 连接 并 按 设 备 人 外流 程 处 理 .
+
+* 错误 详情

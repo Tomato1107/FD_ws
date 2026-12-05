@@ -1,0 +1,121 @@
+   Compiling fd-rust v0.1.0 (F:\HT_workspace\ida_ws\FD_rust)
+warning: methods `model_for_endian` and `debug_profile` are never used
+   --> src\catalog.rs:298:12
+    |
+ 96 | impl Catalog {
+    | ------------ methods in this implementation
+...
+298 |     pub fn model_for_endian(&self, major: u16, minor: u16, endian: u8) -> Option<&Model> {
+    |            ^^^^^^^^^^^^^^^^
+...
+305 |     pub fn debug_profile(&self, major: u16, minor: u16) -> Option<&DebugProfile> {
+    |            ^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `probe` is never used
+  --> src\communication.rs:90:8
+   |
+90 | pub fn probe(bus: &mut Bus, device: &Device, stats: &mut Stats) -> Result<(), String> {
+   |        ^^^^^
+
+warning: function `identify_auto` is never used
+   --> src\device.rs:121:8
+    |
+121 | pub fn identify_auto(bus: &mut Bus, id: u8, english: bool) -> Result<(Protocol, Device), String> {
+    |        ^^^^^^^^^^^^^
+
+warning: function `write_value` is never used
+   --> src\parameters.rs:634:8
+    |
+634 | pub fn write_value(bus: &mut Bus, device: &Device, address: u16, value: i32) -> Result<(), String> {
+    |        ^^^^^^^^^^^
+
+warning: variants `ResponseLevel` and `Language` are never constructed
+  --> src\worker.rs:71:5
+   |
+44 | pub enum Command {
+   |          ------- variants in this enum
+...
+71 |     ResponseLevel(bool),
+   |     ^^^^^^^^^^^^^
+72 |     SequenceUpdate(Motion, WriteMode, Vec<u8>),
+73 |     Language(bool),
+   |     ^^^^^^^^
+
+warning: fields `1` and `2` are never read
+  --> src\worker.rs:79:36
+   |
+79 |     CommunicationStats(Vec<Stats>, u64, u64),
+   |     ------------------             ^^^  ^^^
+   |     |
+   |     fields in this variant
+   |
+help: consider changing the fields to be of unit type to suppress this warning while preserving the field numbering, or remove the fields
+   |
+79 -     CommunicationStats(Vec<Stats>, u64, u64),
+79 +     CommunicationStats(Vec<Stats>, (), ()),
+   |
+
+warning: field `1` is never read
+  --> src\worker.rs:84:19
+   |
+84 |     IdChanged(u8, u8),
+   |     ---------     ^^
+   |     |
+   |     field in this variant
+   |
+help: consider changing the field to be of unit type to suppress this warning while preserving the field numbering, or remove the field
+   |
+84 -     IdChanged(u8, u8),
+84 +     IdChanged(u8, ()),
+   |
+
+warning: fields `1`, `2`, and `3` are never read
+  --> src\worker.rs:87:24
+   |
+87 |     Feedback(Feedback, u128, u64, u64),
+   |     --------           ^^^^  ^^^  ^^^
+   |     |
+   |     fields in this variant
+   |
+help: consider changing the fields to be of unit type to suppress this warning while preserving the field numbering, or remove the fields
+   |
+87 -     Feedback(Feedback, u128, u64, u64),
+87 +     Feedback(Feedback, (), (), ()),
+   |
+
+warning: `fd-rust` (bin "FD_rust" test) generated 8 warnings
+    Finished `release` profile [optimized] target(s) in 7.45s
+     Running unittests src\main.rs (FD_rust\target\release\build\fd-rust/dc597a64dfa18cbe\out\FD_rust-dc597a64dfa18cbe.exe)
+
+running 24 tests
+Online firmware request failed: scripted connection timeout
+Online firmware request failed: scripted connection timeout
+test worker::tests::persistent_shutdown_discards_queued_move_and_page_without_cancel ... ok
+test worker::tests::scan_mailbox_api_keeps_latest_and_ignores_shutdown_requests ... ok
+test worker::tests::parameter_timeout_retains_device_and100ms_timer_and_recovers_status ... ok
+test worker::tests::cancellation_disables_every_background_source_and_rejects_pending_write ... ok
+test worker::tests::pwm_page_entry_and_exit_write_configured_torque_address_once ... ok
+test worker::tests::online_firmware_failure_messages_match_original_and_never_emit_image ... ok
+test worker::tests::online_firmware_success_has_original_message_and_four_line_image_description ... ok
+test worker::tests::cancelled_page_change_cannot_restore_pwm_torque_or_restart_polling ... ok
+test worker::tests::partial_parameter_poll_keeps_old_values_and_sc_default_only_waits ... ok
+test worker::tests::cancelled_page_updates_destination_without_hardware_then_resumes_correct_page ... ok
+test worker::tests::pwm_toggle_failure_does_not_start_parameter_polling ... ok
+test worker::tests::failed_selection_clears_previous_device_before_protocol_change ... ok
+test worker::tests::shutdown_flag_finishes_without_queue_space_or_shutdown_command ... ok
+test worker::tests::normal_select_retains_original_bilingual_status ... ok
+test worker::tests::partial_modbus_status_uses_cached_register_and_context_reset_discards_values ... ok
+test worker::tests::non_pwm_and_absent_torque_register_do_not_write_on_page_changes ... ok
+test worker::tests::parameter_status_uses_packet_flags_except_modbus_named_register ... ok
+test worker::tests::sync_targets_must_be_present_and_compatible ... ok
+test worker::tests::online_firmware_text_preserves_version_identity_and_metadata ... ok
+test worker::tests::scan_has_no_implicit_selection_and_clears_stale_mailbox ... ok
+test worker::tests::shutdown_signals_completion_and_disconnected_sender_also_finishes ... ok
+test worker::tests::scan_cancel_shutdown_restore_selection_without_poll_or_more_probes ... ok
+test worker::tests::scan_cached_latest_selection_continues_and_consumes_final_boundary ... ok
+test worker::tests::completion_wakeup_follows_done_and_shutdown_and_can_detach ... ok
+
+test result: ok. 24 passed; 0 failed; 0 ignored; 0 measured; 91 filtered out; finished in 0.01s
+

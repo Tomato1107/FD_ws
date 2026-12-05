@@ -1,0 +1,3 @@
+ACTION ["activate"]
+ACTION ["key", "alt+F4"]
+ACTION ["sleep", 2]

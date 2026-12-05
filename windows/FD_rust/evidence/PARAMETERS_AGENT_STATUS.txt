@@ -1,0 +1,12 @@
+parameters.rs and docs/PARAMETERS.md are implemented. Exact API requested in FORMATS_TASK.txt is available, including write_value_with_defaults and changed_id.
+
+Rust 1.100.0 compilation of the actual protocol/firmware/catalog/formats/device/parameters modules succeeded. 42 combined module tests passed; 6 are new parameter-plan tests. Independent persistent harness: evidence/parameters-check/Cargo.toml. No hardware was used.
+
+Parent integration actions:
+1. Write ID: call changed_id after successful write; reidentify new ID and update selected device. Bus handles the new ID for relocking internally, but &Device cannot be mutated.
+2. Write model/firmware through default gate: reidentify because cached profile/identity may be stale.
+3. Import XDAT/MDAT: original path sends reboot (SCServo command 8 / Modbus command 65). Clear selection and reidentify rather than immediately reading stale device state.
+4. Parent worker still calls write_value and immediate read_all; use write_value_with_defaults when Ctrl+D enabled and handle state transitions above.
+5. Baud/parity change updates Bus; refresh displayed connection settings.
+
+Known behavioral differences are explicit in docs/PARAMETERS.md: stricter model identity and full-region validation for import; malformed files fail before any writes; full u16 Modbus writes rather than decompiler char truncation; bounded chunk sizes; 100ms conservative post-write delay; cleanup relock attempt on failure. No claim of original GUI or physical device acceptance.

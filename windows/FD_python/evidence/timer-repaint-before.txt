@@ -1,0 +1,59 @@
+FFF                                                                      [100%]
+================================== FAILURES ===================================
+________ test_all_pages_unchanged_timer_states_do_not_mutate_controls _________
+
+    def test_all_pages_unchanged_timer_states_do_not_mutate_controls():
+        for english in [False,True]:
+            app=Native(english,IdleWorker());app.info=lambda *args:app.callback_errors.append(str(args));app.create(False)
+            counts,saved=instrument(app)
+            try:
+                for page in [0,1,2]:
+                    app.switch_page(page)
+                    for state in ['idle','connected','searching','moving','sequence','testing','uploading']:
+                        app.connected=state!='idle';app.busy=state in ['searching','moving','uploading']
+                        app.searching=state=='searching';app.moving=state=='moving';app.uploading=state=='uploading'
+                        app.sequence=True if state=='sequence' else None;app.testing=state=='testing'
+                        app.update_enabled();counts.clear()
+                        with patch.object(app,'invalidate_plot') as plot,patch.object(app,'invalidate_progress') as progress:
+                            for _ in range(100):send(app.main,con.WM_TIMER,1)
+>                           assert not counts,(english,page,state,counts)
+E                           AssertionError: (False, 0, 'idle', Counter({12: 600}))
+E                           assert not Counter({12: 600})
+
+FD_python\tests\test_repaint.py:46: AssertionError
+___________ test_same_feedback_keeps_history_without_rewriting_text ___________
+
+    def test_same_feedback_keeps_history_without_rewriting_text():
+        app=Native(False,IdleWorker());app.create(False);counts,saved=instrument(app)
+        try:
+            f=Feedback([100,100,0,0,0,23,5.2,0],0,0,None)
+            app.feedback(f);counts.clear();before=len(app.samples)
+            with patch.object(app,'invalidate_plot') as plot:
+                for _ in range(10):app.feedback(f)
+                assert plot.call_count==10 # Each sample is a new point in time.
+            assert len(app.samples)==before+10
+>           assert not counts,counts
+E           AssertionError: Counter({12: 90})
+E           assert not Counter({12: 90})
+
+FD_python\tests\test_repaint.py:60: AssertionError
+_____________ test_parameter_cells_progress_and_external_changes ______________
+
+    def test_parameter_cells_progress_and_external_changes():
+        app=Native(False,IdleWorker());app.create(False);counts,saved=instrument(app)
+        try:
+            p=app.pages[1];table=item(p,1276)
+            row(table,0,['42','目标位置','278','SRAM','读写'])
+            app.selected=SimpleNamespace(profile=SimpleNamespace(registers=[SimpleNamespace(address=42)],register=lambda _:None))
+            app.values={42:278};counts.clear()
+            for _ in range(100):app.update_parameter_values()
+>           assert not counts,counts
+E           AssertionError: Counter({4212: 100})
+E           assert not Counter({4212: 100})
+
+FD_python\tests\test_repaint.py:74: AssertionError
+=========================== short test summary info ===========================
+FAILED FD_python/tests/test_repaint.py::test_all_pages_unchanged_timer_states_do_not_mutate_controls
+FAILED FD_python/tests/test_repaint.py::test_same_feedback_keeps_history_without_rewriting_text
+FAILED FD_python/tests/test_repaint.py::test_parameter_cells_progress_and_external_changes
+3 failed in 0.53s

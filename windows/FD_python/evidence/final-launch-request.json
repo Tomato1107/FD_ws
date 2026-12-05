@@ -1,0 +1,25 @@
+[
+  {
+    "File": "FD.exe",
+    "LauncherPid": 51320,
+    "Arguments": null
+  },
+  {
+    "File": "FD_rust.exe",
+    "LauncherPid": 4748,
+    "Arguments": [
+      "--offline",
+      "--language",
+      "zh"
+    ]
+  },
+  {
+    "File": "FD_python.exe",
+    "LauncherPid": 45384,
+    "Arguments": [
+      "--offline",
+      "--language",
+      "zh"
+    ]
+  }
+]

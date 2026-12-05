@@ -1,0 +1,28 @@
+ACTION ["click", 440, 295]
+ACTION ["key", "Return"]
+ACTION ["sleep", 0.8]
+ACTION ["shot", "106-import-confirm-visible", true]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 155
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+通信 设置
+
+舵 机 搜索
+
+确认 设备 操作
+
+ 
+
+homeyfdtest/ 原 版 布局 参数 xdat
+将 写 入 设备 参数 2 段
+
+取消 确认 执行
+
+ 
+
+ 
+
+ 
+
+设置 ”选中 D:1 离线 | TX 336B/RX705B.45856 hs

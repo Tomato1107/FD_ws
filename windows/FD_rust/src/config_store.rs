@@ -1,0 +1,492 @@
+use crate::{catalog::Catalog, firmware, formats, protocol::Protocol};
+use serde::{Deserialize, Serialize};
+use serde_json::{Map, Value};
+use std::path::{Path, PathBuf};
+#[derive(Clone, Copy, Debug, PartialEq, Eq, Serialize, Deserialize)]
+pub enum Source {
+    Cached,
+    Local,
+}
+#[derive(Clone)]
+pub struct Catalogs {
+    pub sc: Catalog,
+    pub pwm: Catalog,
+    pub modbus: Catalog,
+}
+impl Catalogs {
+    pub fn get(&self, p: Protocol) -> &Catalog {
+        match p {
+            Protocol::ScServo => &self.sc,
+            Protocol::Pwm => &self.pwm,
+            Protocol::Modbus => &self.modbus,
+        }
+    }
+}
+pub fn directory() -> Result<PathBuf, String> {
+    #[cfg(windows)]
+    {
+        use std::os::windows::ffi::OsStringExt;
+        #[link(name = "kernel32")]
+        extern "system" {
+            fn GetTempPathW(length: u32, buffer: *mut u16) -> u32;
+        }
+        let mut buffer = vec![0u16; 32768];
+        let length = unsafe { GetTempPathW(buffer.len() as u32, buffer.as_mut_ptr()) } as usize;
+        if length == 0 || length >= buffer.len() {
+            return Err("Windows temporary directory is unavailable".into());
+        }
+        Ok(std::ffi::OsString::from_wide(&buffer[..length]).into())
+    }
+    #[cfg(not(windows))]
+    Ok(std::env::temp_dir())
+}
+#[cfg(windows)]
+fn wide(text: &str) -> Vec<u16> {
+    text.encode_utf16().chain(Some(0)).collect()
+}
+fn read_date(name: &str) -> Option<String> {
+    #[cfg(windows)]
+    unsafe {
+        use std::ptr::null_mut;
+        use windows_sys::Win32::System::Registry::*;
+        let key = wide("Software\\FD");
+        let name = wide(name);
+        let mut bytes = 0;
+        if RegGetValueW(
+            HKEY_CURRENT_USER,
+            key.as_ptr(),
+            name.as_ptr(),
+            RRF_RT_REG_SZ,
+            null_mut(),
+            null_mut(),
+            &mut bytes,
+        ) != 0
+            || bytes > 65536
+        {
+            return None;
+        }
+        let mut buffer = vec![0u16; (bytes as usize).div_ceil(2)];
+        if RegGetValueW(
+            HKEY_CURRENT_USER,
+            key.as_ptr(),
+            name.as_ptr(),
+            RRF_RT_REG_SZ,
+            null_mut(),
+            buffer.as_mut_ptr().cast(),
+            &mut bytes,
+        ) != 0
+        {
+            return None;
+        }
+        let length = buffer.iter().position(|&c| c == 0).unwrap_or(buffer.len());
+        String::from_utf16(&buffer[..length]).ok()
+    }
+    #[cfg(not(windows))]
+    {
+        let _ = name;
+        None
+    }
+}
+fn write_date(name: &str, date: &str) -> Result<(), String> {
+    #[cfg(windows)]
+    unsafe {
+        use windows_sys::Win32::System::Registry::*;
+        let mut key = std::ptr::null_mut();
+        let result = RegCreateKeyW(HKEY_CURRENT_USER, wide("Software\\FD").as_ptr(), &mut key);
+        if result != 0 {
+            return Err(format!("Registry key could not be opened: {result}"));
+        }
+        let data = wide(date);
+        let result = RegSetValueExW(
+            key,
+            wide(name).as_ptr(),
+            0,
+            REG_SZ,
+            data.as_ptr().cast(),
+            (data.len() * 2) as u32,
+        );
+        RegCloseKey(key);
+        if result != 0 {
+            return Err(format!("Registry date could not be saved: {result}"));
+        }
+    }
+    #[cfg(not(windows))]
+    let _ = (name, date);
+    Ok(())
+}
+pub fn filename(p: Protocol, english: bool) -> String {
+    format!(
+        "{}{}.log",
+        match p {
+            Protocol::ScServo => "setup",
+            Protocol::Pwm => "setup_pwm",
+            Protocol::Modbus => "setup_modbus",
+        },
+        if english { "_en" } else { "" }
+    )
+}
+pub fn load(p: Protocol, english: bool, source: Source) -> Result<Catalog, String> {
+    let path = match source {
+        Source::Cached => directory()?.join(filename(p, english)),
+        Source::Local => std::env::current_dir()
+            .map_err(|e| e.to_string())?
+            .join(filename(p, english)),
+    };
+    match std::fs::read(&path) {
+        Ok(bytes) => Catalog::parse_gbk(&bytes).map_err(|e| format!("{}: {e}", path.display())),
+        Err(e) if e.kind() == std::io::ErrorKind::NotFound && source == Source::Cached => {
+            Catalog::embedded(p, english)
+        }
+        Err(e) => Err(format!("{}: {e}", path.display())),
+    }
+}
+pub fn all(english: bool, source: Source) -> Result<Catalogs, String> {
+    Ok(Catalogs {
+        sc: load(Protocol::ScServo, english, source)?,
+        pwm: load(Protocol::Pwm, english, source)?,
+        modbus: load(Protocol::Modbus, english, source)?,
+    })
+}
+fn store(path: &Path, bytes: &[u8]) -> Result<(), String> {
+    let parent = path.parent().ok_or("Configuration directory is missing")?;
+    Catalog::parse_gbk(bytes)?;
+    std::fs::create_dir_all(parent).map_err(|e| e.to_string())?;
+    let temporary = path.with_extension("new");
+    std::fs::write(&temporary, bytes).map_err(|e| e.to_string())?;
+    if path.exists() {
+        let backup = path.with_extension("previous");
+        std::fs::copy(path, backup).map_err(|e| e.to_string())?;
+    }
+    std::fs::rename(&temporary, path).map_err(|e| e.to_string())
+}
+pub fn import(folder: &Path, english: bool) -> Result<String, String> {
+    let mut files = vec![];
+    for p in [Protocol::ScServo, Protocol::Pwm, Protocol::Modbus] {
+        let name = filename(p, english);
+        let bytes = std::fs::read(folder.join(&name)).map_err(|e| format!("{name}: {e}"))?;
+        Catalog::parse_gbk(&bytes)?;
+        files.push((name, bytes));
+    }
+    let cache = directory()?;
+    for (name, bytes) in files {
+        store(&cache.join(name), &bytes)?;
+    }
+    Ok("三个协议的离线配置已导入 / Imported all three offline catalogs".into())
+}
+fn metadata(response: &[u8]) -> Result<Option<Map<String, Value>>, String> {
+    if response.len() > 51200 * 3 + 65536 {
+        return Err("Online response exceeds the configured size limit".into());
+    }
+    let mut outer: Value = serde_json::from_slice(response).map_err(|e| e.to_string())?;
+    let data = outer
+        .get_mut("data")
+        .ok_or("Online response has no data field")?
+        .take();
+    let data = match data {
+        Value::Null => return Ok(None),
+        Value::String(text) if text.trim().is_empty() || text.trim() == "null" => return Ok(None),
+        Value::String(text) => serde_json::from_str(&text).map_err(|e| e.to_string())?,
+        data => data,
+    };
+    match data {
+        Value::Object(object) => Ok(Some(object)),
+        _ => Err("Online response data must be an object".into()),
+    }
+}
+fn date(data: &Map<String, Value>) -> Result<String, String> {
+    match data.get("createdDate") {
+        None | Some(Value::Null) => Ok(String::new()),
+        Some(Value::String(text)) if !text.contains('\0') => Ok(text.clone()),
+        Some(Value::Number(number)) => Ok(number.to_string()),
+        _ => Err("Configuration date must be text or a number without NUL".into()),
+    }
+}
+pub fn update(english: bool, report: impl FnMut(String)) -> Result<String, String> {
+    update_with(
+        english,
+        &directory()?,
+        firmware::fetch_online,
+        read_date,
+        write_date,
+        report,
+    )
+}
+fn update_with(
+    english: bool,
+    folder: &Path,
+    mut fetch: impl FnMut(&str) -> Result<Vec<u8>, String>,
+    mut read_date: impl FnMut(&str) -> Option<String>,
+    mut write_date: impl FnMut(&str, &str) -> Result<(), String>,
+    mut report: impl FnMut(String),
+) -> Result<String, String> {
+    let mut successes = 0;
+    let mut failures = vec![];
+    for p in [Protocol::Modbus, Protocol::Pwm, Protocol::ScServo] {
+        let name = filename(p, english);
+        let result: Result<String, String> = (|| {
+            let response = fetch(&name)?;
+            if response.is_empty() {
+                return Err("Empty online response".into());
+            }
+            if std::fs::File::open(folder.join(&name)).is_ok() {
+                let Some(data) = metadata(&response)? else {
+                    return Ok("缓存保留 / Cache retained".into());
+                };
+                if read_date(&name).as_deref() == Some(date(&data)?.as_str()) {
+                    return Ok("缓存日期一致 / Cache date matches".into());
+                }
+            }
+            let mut data =
+                metadata(&fetch(&name)?)?.ok_or("服务器未返回配置 / No server catalog")?;
+            let date = date(&data)?;
+            // Cache dates use exact server text; firmware timestamps use integers.
+            data.remove("createdDate");
+            let file = formats::parse_online_response(
+                &serde_json::json!({"data": data}).to_string(),
+                51200,
+            )?
+            .ok_or("No server catalog")?;
+            store(&folder.join(&file.filename), &file.data)?;
+            let mut message = "已更新 / Updated".to_string();
+            if let Err(error) = write_date(&name, &date) {
+                message.push_str(&format!("; 日期未保存 / Date not saved: {error}"));
+            }
+            Ok(message)
+        })();
+        match result {
+            Ok(s) => {
+                successes += 1;
+                report(format!("{name}: {s}"));
+            }
+            Err(e) => {
+                report(format!("{name}: {e}"));
+                failures.push(format!("{name}: {e}"));
+            }
+        }
+    }
+    let summary = format!(
+        "{successes}/3 配置更新检查完成 / Catalog checks complete{}",
+        if failures.is_empty() {
+            String::new()
+        } else {
+            format!("; {}", failures.join("; "))
+        }
+    );
+    if successes > 0 {
+        Ok(summary)
+    } else {
+        Err(summary)
+    }
+}
+#[cfg(test)]
+mod tests {
+    use super::*;
+    #[test]
+    fn names_match_six_original_files() {
+        assert_eq!(filename(Protocol::ScServo, false), "setup.log");
+        assert_eq!(filename(Protocol::Pwm, true), "setup_pwm_en.log");
+        assert_eq!(filename(Protocol::Modbus, true), "setup_modbus_en.log");
+    }
+    struct TestFolder(PathBuf);
+    impl TestFolder {
+        fn new() -> Self {
+            let folder = std::env::temp_dir().join(format!(
+                "fd-cache-test-{}-{}",
+                std::process::id(),
+                std::time::SystemTime::now()
+                    .duration_since(std::time::UNIX_EPOCH)
+                    .unwrap()
+                    .as_nanos()
+            ));
+            std::fs::create_dir_all(&folder).unwrap();
+            Self(folder)
+        }
+    }
+    impl Drop for TestFolder {
+        fn drop(&mut self) {
+            let _ = std::fs::remove_dir_all(&self.0);
+        }
+    }
+    fn catalog() -> &'static [u8] {
+        include_bytes!("../assets/setup.log")
+    }
+    fn envelope(name: &str, date: &str, bytes: &[u8]) -> Vec<u8> {
+        use base64::Engine;
+        serde_json::to_vec(
+            &serde_json::json!({"data":{"filename":name,"createdDate":date,
+            "wenjian":base64::engine::general_purpose::STANDARD.encode(bytes)}}),
+        )
+        .unwrap()
+    }
+    #[test]
+    fn requests_twice_uses_returned_name_preserves_date_text_and_partial_success() {
+        let folder = TestFolder::new();
+        let mut calls = vec![];
+        let mut dates = vec![];
+        let result = update_with(
+            false,
+            &folder.0,
+            |name| {
+                calls.push(name.to_string());
+                match calls.len() {
+                    1 => Ok(b"ignored when file missing".to_vec()),
+                    2 => Ok(envelope("renamed.log", "000123", catalog())),
+                    _ => Err("offline".into()),
+                }
+            },
+            |_| None,
+            |name, date| {
+                dates.push((name.to_string(), date.to_string()));
+                Ok(())
+            },
+            |_| {},
+        )
+        .unwrap();
+        assert!(result.starts_with("1/3"));
+        assert_eq!(
+            calls,
+            [
+                "setup_modbus.log",
+                "setup_modbus.log",
+                "setup_pwm.log",
+                "setup.log"
+            ]
+        );
+        assert_eq!(dates, [("setup_modbus.log".into(), "000123".into())]);
+        assert_eq!(
+            std::fs::read(folder.0.join("renamed.log")).unwrap(),
+            catalog()
+        );
+        assert!(!folder.0.join("setup_modbus.log").exists());
+    }
+    #[test]
+    fn matching_date_accepts_metadata_without_file_and_needs_one_get() {
+        let folder = TestFolder::new();
+        std::fs::write(folder.0.join("setup_modbus.log"), catalog()).unwrap();
+        let mut calls = 0;
+        let result = update_with(
+            false,
+            &folder.0,
+            |_| {
+                calls += 1;
+                if calls == 1 {
+                    Ok(br#"{"data":"{\"createdDate\":\"000123\"}"}"#.to_vec())
+                } else {
+                    Err("offline".into())
+                }
+            },
+            |_| Some("000123".into()),
+            |_, _| panic!("date write"),
+            |_| {},
+        )
+        .unwrap();
+        assert!(result.starts_with("1/3"));
+        assert_eq!(calls, 3);
+    }
+    #[test]
+    fn null_retains_cache_and_retries_missing_file() {
+        let folder = TestFolder::new();
+        std::fs::write(folder.0.join("setup_modbus.log"), catalog()).unwrap();
+        let mut calls = vec![];
+        let result = update_with(
+            false,
+            &folder.0,
+            |name| {
+                calls.push(name.to_string());
+                Ok(br#"{"data":null}"#.to_vec())
+            },
+            |_| panic!("date read"),
+            |_, _| panic!("date write"),
+            |_| {},
+        )
+        .unwrap();
+        assert!(result.starts_with("1/3"));
+        assert_eq!(
+            calls,
+            [
+                "setup_modbus.log",
+                "setup_pwm.log",
+                "setup_pwm.log",
+                "setup.log",
+                "setup.log"
+            ]
+        );
+    }
+    #[test]
+    fn empty_response_does_not_retry_and_all_failures_are_error() {
+        let folder = TestFolder::new();
+        let mut calls = 0;
+        let result = update_with(
+            false,
+            &folder.0,
+            |_| {
+                calls += 1;
+                Ok(vec![])
+            },
+            |_| panic!("date read"),
+            |_, _| panic!("date write"),
+            |_| {},
+        );
+        assert!(result.unwrap_err().starts_with("0/3"));
+        assert_eq!(calls, 3);
+    }
+    #[test]
+    fn failed_date_write_does_not_fail_stored_catalog() {
+        let folder = TestFolder::new();
+        let path = folder.0.join("setup_modbus.log");
+        std::fs::write(&path, catalog()).unwrap();
+        let mut calls = 0;
+        let mut logs = vec![];
+        let result = update_with(
+            false,
+            &folder.0,
+            |_| {
+                calls += 1;
+                match calls {
+                    1 => Ok(br#"{"data":{"createdDate":"new"}}"#.to_vec()),
+                    2 => Ok(envelope("setup_modbus.log", "new", catalog())),
+                    _ => Err("offline".into()),
+                }
+            },
+            |_| Some("old".into()),
+            |_, _| Err("registry denied".into()),
+            |line| logs.push(line),
+        )
+        .unwrap();
+        assert!(result.starts_with("1/3"));
+        assert_eq!(
+            std::fs::read(path.with_extension("previous")).unwrap(),
+            catalog()
+        );
+        assert!(logs.iter().any(|line| line.contains("Date not saved")));
+    }
+    #[test]
+    fn invalid_payload_and_path_cannot_replace_existing_cache_or_date() {
+        let folder = TestFolder::new();
+        let path = folder.0.join("setup_modbus.log");
+        std::fs::write(&path, catalog()).unwrap();
+        for response in [
+            envelope("setup_modbus.log", "new", b"invalid"),
+            envelope("../escape.log", "new", catalog()),
+        ] {
+            let mut calls = 0;
+            let result = update_with(
+                false,
+                &folder.0,
+                |_| {
+                    calls += 1;
+                    match calls {
+                        1 => Ok(br#"{"data":{"createdDate":"new"}}"#.to_vec()),
+                        2 => Ok(response.clone()),
+                        _ => Err("offline".into()),
+                    }
+                },
+                |_| None,
+                |_, _| panic!("date write"),
+                |_| {},
+            );
+            assert!(result.is_err());
+            assert_eq!(std::fs::read(&path).unwrap(), catalog());
+        }
+    }
+}

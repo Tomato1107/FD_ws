@@ -1,0 +1,198 @@
+ACTION ["controls", {"status": 255, "packet_status": 255}]
+ACTION ["sleep", 1]
+ACTION ["shot", "154-final-fault-summary-en-960"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 128
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+e 2
+Te: g 2
+Bsue ES? =
+770? 7 也 本
+$3 5 g
+geeeacs gb_ 88 =
+十 EE3E ，
+二 28% - 2
+saci g lok
+二
+eter te eo Bes
+二 a=
+[ 4 : ig
+o s 8 i 加
+3 <
+5
+&
+2 3 |e
+s | & AE
+< O g .
+B g a
+5 a 3
+i g offs a
+g pee f ERS ECE | 8 2 ibe 8
+Pp 8 g 2 iia
+8 cect) ee gS |oe
+半生 生生 和 计生 计生 有。 25 3
+. 4
+a> > $
+a el el b 3 a §
+图 国 国 目 时
+2 _ 上 相国 i
+s = a mt fed fel ee S48
+ge GR? g = 2
+gS a5 E & 2 §
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Settings Select ID:1 Offline | TX 17710B/RX 54848 B - 42421 ps
+ACTION ["click", 815, 518]
+ACTION ["shot", "155-final-fault-details-en-960"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 129
+Device status details
+
+‘Over/undervoltage - Sensor error - Overheating - Overcurrent
+
+‘Overload - Other Fault (OxFF)
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Bs se gE
+be e888
+S$ . .
+ys gis
+8 8 gRG § |g °
+Set é 。
+二 > & 二
+Sop 28% - Z
+a-4- 上 上 二 ag | 回 各
+一 和
+-1 1 BO 3a ge 8
+二 ge 3
+crisper) 8 a
+[ 3 站 ig
+3 <
+5
+&
+2 3 |e
+三 一 a =
+< O g .
+B 总 a
+3 25
+! g es ie 4
+于- ECT B 2 Be 8
+了 £8 |e.
+Sie fSS8 e848 ° za 5
+s <
+, 各 和 e
+aa 8 gf2e
+2 2 a — 3 5
+a a &
+2 ¥ 和 Sm 33
+zt 8 = 2 F
+é é 2
+ola & S 5
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Settings Select ID:1 Offline | TX 18726 B /RX 57769 B - 47208 p's
+ACTION ["assert_text", "155-final-fault-details-en-960", "0xFF"]
+Traceback (most recent call last):
+  File "/home/fdtest/ui_ctl.py", line 120, in <module>
+    print('ACTION',json.dumps(a,ensure_ascii=False),flush=True);action(a)
+  File "/home/fdtest/ui_ctl.py", line 104, in action
+    assert a[2].casefold() in contents.casefold(),('Missing rendered OCR text',a)
+AssertionError: ('Missing rendered OCR text', ['assert_text', '155-final-fault-details-en-960', '0xFF'])

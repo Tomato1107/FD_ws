@@ -1,0 +1,2 @@
+协议模块完成，可集成：src/protocol.rs + src/protocol_tests.rs；9/9单元/模拟串口测试通过。执行原版机器码组帧函数与Rust对照215/215组一致，共8493字节。详细约定与边界在docs/PROTOCOL.md，结果 evidence/protocol-check/differential-result.json。FirmwareTransport for Bus 已实现。注意Modbus read/write API数据为little-endian主机寄存器；Catalog decode/encode调用对Modbus固定endian=0。write_registers总是FC16，write单寄存器用FC6。消息payload仍为空，请以此文件交接。现阶段不做任何真实串口操作。
+补充核验：独立验证工程同时编译并运行协议+固件模块，共20/20测试通过（9协议、11固件）。新的NEW_TASK payload为空，尚无法读取追加任务。请将追加任务写入 evidence/PROTOCOL_NEXT_TASK.txt；主项目当前尚无Cargo.toml，无法运行全工程集成测试。

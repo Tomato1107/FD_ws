@@ -1,0 +1,77 @@
+ACTION ["click", 105, 398]
+ACTION ["sleep", 0.4]
+ACTION ["click", 571, 36]
+ACTION ["mark", "final-invalid-firmware"]
+ACTION ["click", 925, 711]
+ACTION ["sleep", 1.5]
+ACTION ["click", 440, 295]
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/invalid.hex"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 0.6]
+ACTION ["assert_no_write", "final-invalid-firmware"]
+PASS no write final-invalid-firmware
+ACTION ["shot", "173-final-invalid-firmware"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+ 
+
+ 
+
+ 
+
+调试 编程
+通信 测试
+
+成 功 ”失败 ”响应 1s PHS kbit/s
+TX 34702 B/RX 103688 B .失败 0
+
+清除
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+woe — /devittyss ¥
+gee 115200 了
+wan «= «NONE
+fay 100
+关闭
+舵 机 搜索
+搜索
+ID 型 号
+2 STS3040
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+语言
+简体 中 文 了
+
+ 
+
+固件 升级
+
+ 
+
+@-of
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+
+ 
+
+设置 ”选中 D:1 MR | TX 347028 /RX 103688 B-42844 ps
+固件 无 法 载 入 或 传输 。 检 查 文件 格式 、 设 备 型 号 与 连接 ; 详 见 错误 详 博 。
+
+* 错误 详情

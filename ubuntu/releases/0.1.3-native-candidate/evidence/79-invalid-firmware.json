@@ -1,0 +1,1 @@
+[["click",105,398],["sleep",0.4],["click",571,36],["mark","final-invalid-firmware"],["click",925,711],["sleep",1.5],["click",440,295],["key","ctrl+l"],["paste","/home/fdtest/invalid.hex"],["key","Return"],["sleep",0.6],["assert_no_write","final-invalid-firmware"],["shot","173-final-invalid-firmware"]]

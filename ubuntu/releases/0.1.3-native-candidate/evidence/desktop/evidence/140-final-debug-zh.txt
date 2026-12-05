@@ -1,0 +1,150 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 123
+Detected 30 diacritics
+fC)
+v BAD
+V 速度 ( 绿 )
+电流 ( 青 )
+温度 6
+BERGE)
+水 平 位 移
+水 平 缩放
+0
+
+    
+
+2 二 二 二
+2
+
+1
+---H--r--H--H--r--r--H--r--r--r-
+
+“yuettbtbas
+
+ 
+
+123
+
+120V
+
+aE:
+
+25
+
+电流 :
+
+2500
+
+位 置 :
+
+36°C
+
+am
+
+2500
+
+Bir
+
+Bm
+
+通信 正常 (0x00)
+
+状态 :
+
+导出
+
+0
+
+bial)
+
+清空
+
+0
+
+文件 行 数 。 /home/fdtest/F
+
+ 
+
+ 
+
+ 
+
+ 
+
+同步 写 Ros 扭矩 输出
+
+普通 写
+
+行
+
+3
+
+目标
+
+加 速度
+
+ 
+
+ 
+
+自动 调试
+
+EHH) 2500
+
+0
+
+20
+
+1023 步 数 延 时
+
+结束
+
+ 
+
+ 
+
+通信 设置
+
+/dewttys4
+115200
+
+Os
+波 特 率
+校 验 位
+超时
+
+ID 型 号
+
+ 
+
+关闭
+搜索
+
+NONE
+100
+
+ 
+
+2 STS3040
+
+3 33(FT22)
+
+4 SM29BLMD
+
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+语言
+
+ 
+
+ 
+
+设置 ”运动 指令 已 发 送 离线 | TX 510B/RX 1171B .45630 hs

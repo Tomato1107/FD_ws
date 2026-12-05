@@ -1,0 +1,1 @@
+[["mark","final-calibration-cancel"],["key","Escape"],["assert_no_write","final-calibration-cancel"],["click",770,94],["mark","final-calibration-apply"],["click",587,444],["sleep",0.6],["shot","187-final-calibration-sent"],["click",660,94],["shot","188-final-restore-confirm"]]

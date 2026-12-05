@@ -1,0 +1,1 @@
+[["click",617,227],["key","ctrl+a"],["paste","/home/fdtest/final-013-export.xdat"],["key","Return"],["sleep",0.8],["shot","178-final-parameter-export"],["click",345,94],["sleep",1.5],["click",617,227],["key","ctrl+a"],["paste","/home/fdtest/final-013-export.xdat"],["key","Return"],["sleep",0.5],["shot","179-final-native-overwrite-confirm",true]]

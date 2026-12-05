@@ -1,0 +1,1 @@
+[["click",105,392],["sleep",0.5],["shot","109-partial-recovered"],["click",571,36],["controls",{"drop_every":3}],["click",984,375],["sleep",2],["click",984,375],["controls",{}],["shot","110-013-mixed-statistics"],["click",1070,375],["shot","111-013-statistics-cleared"],["click",925,711],["sleep",1],["shot","112-013-firmware-chooser",true]]

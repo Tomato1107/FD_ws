@@ -1,0 +1,1 @@
+[["controls",{"firmware_delay":0.08}],["mark","B-32k-cancel-real"],["click",527,450],["sleep",0.8],["click",1065,711],["sleep",0.6],["assert_kind","B-32k-cancel-real","firmware"],["assert_no_more_kind","firmware",0.8],["shot","213-B-32k-firmware-cancelled"],["controls",{}]]

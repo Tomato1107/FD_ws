@@ -1,0 +1,43 @@
+[
+  {
+    "check": "final-backup",
+    "command": 9,
+    "packets": [
+      "ffff010209f3"
+    ],
+    "result": "PASS"
+  },
+  {
+    "check": "final-calibration-apply",
+    "command": 11,
+    "packets": [
+      "ffff01020bf1"
+    ],
+    "result": "PASS"
+  },
+  {
+    "check": "final-restore-apply",
+    "command": 6,
+    "packets": [
+      "ffff010206f6"
+    ],
+    "result": "PASS"
+  },
+  {
+    "check": "export_segments_and_overwrite_cancel",
+    "segments": [
+      {
+        "address": 0,
+        "length": 40,
+        "hex": "03000009030104000100000000435028e80300252520200000000000000001000000285050206400"
+      },
+      {
+        "address": 80,
+        "length": 7,
+        "hex": "01143205050a01"
+      }
+    ],
+    "sha256": "180a6f269ddd1aea012104731d13b78107c59171f87f155e563e97f7223ee278",
+    "result": "PASS"
+  }
+]

@@ -1,0 +1,68 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 132
+Com /dewttys4 ‘Communication test
+
+<
+
+BaudR 115200 ¥ D OK Fall 点 Mean pis kbit/s
+rt
+
+‘TX 31496 B/RX 95555 B - Failures 1
+
+bpay NONE 了
+TimeOut 100
+
+Close
+
+ 
+
+Servo List
+
+Search
+
+ 
+
+ID Model Test Clear
+
+ 
+
+ 
+
+1 STS3215
+Firmware update
+
+ 
+
+2 STS3040
+3 3.3(Fr22)
+
+9 SCS215
+
+ 
+
+ 
+
+@-of
+
+ 
+
+ 
+
+Language
+
+Online Open Upgrade
+English v
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Settings Select D:4 Offline | TX 31496 B /RX 95555 B - 46793 ys

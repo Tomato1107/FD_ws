@@ -1,0 +1,20 @@
+PASS persisted English, sample interval 200ms and Ubuntu port
+Name=fdtest
+Type=x11
+Result=success
+ActiveState=inactive
+PRETTY_NAME="Ubuntu 22.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="22.04"
+VERSION="22.04.5 LTS (Jammy Jellyfish)"
+VERSION_CODENAME=jammy
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=jammy
+5.15.0-203-generic
+5b1d587bbb5810dcbb97e021bc2f7042b0ee0d5a3980497f1abef27dca26d563  /usr/bin/fd-ubuntu
+fd-ubuntu	0.1.3

@@ -1,0 +1,70 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 235
+Dec5 05:31
+
+HD FD Ubuntu
+
+Activities
+
+ 
+
+. | Com Settings
+Debug
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Programming Upgrade
+? Com
+r
+一 4000- (1000
+BaudR
+0 3600 800 V Postiton
+DPaity
+3200 600 Vv Torque
+A) TimeOut
+(A 2800 400 V Speed
+Current
+一 Close 2400 200
+这 m
+2000 0
+Voltage
+Servo List 1600 200
+Horizontal
+Search 1200 4002
+ZoomX
+i=} 800 6000)
+a
+400 -800 Up 0
+ID Model
+图 0 -1000 Low 0
+1 STS3215
+Servo Control Servo Feedback
+2 STS3040
+3 3:3(FT22) e Write Sync Write Reg Write Torque Enable
+4 SM29BLMD Voltage: 12.0V Torque: 123
+Sar O Current: 88 Speed: -25
+Tmp: 36°C Position: 2500
+Acc 0 Goal 2047
+Moving: 1 Goal: 2500
+Speed 0 Torque 0 Set State: Normal (0x00)
+Auto debug Data analysis
+Language Start 0 Delay(Sweep) 2500 Sweep time(s) 0 Export
+English v
+; home/fdtest/FD_data.c
+End 1023 Setp:Delay 4 20 Step file:rows / / /FD_ 0 Empty
+
+Settings
+
+Select ID:1 Offline
+
+TX 6038 B / RX 18537 B - 43248 ps

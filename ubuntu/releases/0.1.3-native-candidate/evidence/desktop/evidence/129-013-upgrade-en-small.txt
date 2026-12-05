@@ -1,0 +1,51 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 152
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+于 调试 编程 升级
+mane — /devtbs4 了 通信 测试
+aie = 115200 了 'D 成 功 ”失败 ”响应 hs 平均 1s kbit/s
+TX 23832 B /RX 66549 B 失败 1
+watt, © NONE 下
+超时 。 100
+关闭
+舵 机 搜索
+搜索
+pas 清除
+1 SrS3215 可
+2 sTs3040
+3 3.3(Fr22)
+9 scs21s
+三 om
+在 线 检测 打开 固件 升级 固件
+简体 中 文 ~
+
+ 
+
+ 
+
+设置 ”选中 D:4 离线
+
+TX 23832B/RX 66549B.43104 hs

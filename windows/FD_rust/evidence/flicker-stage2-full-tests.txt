@@ -1,0 +1,100 @@
+   Compiling fd-rust v0.1.0 (F:\HT_workspace\ida_ws\FD_rust)
+warning: methods `model_for_endian` and `debug_profile` are never used
+   --> src\catalog.rs:298:12
+    |
+ 96 | impl Catalog {
+    | ------------ methods in this implementation
+...
+298 |     pub fn model_for_endian(&self, major: u16, minor: u16, endian: u8) -> Option<&Model> {
+    |            ^^^^^^^^^^^^^^^^
+...
+305 |     pub fn debug_profile(&self, major: u16, minor: u16) -> Option<&DebugProfile> {
+    |            ^^^^^^^^^^^^^
+    |
+    = note: `#[warn(dead_code)]` (part of `#[warn(unused)]`) on by default
+
+warning: function `probe` is never used
+  --> src\communication.rs:90:8
+   |
+90 | pub fn probe(bus: &mut Bus, device: &Device, stats: &mut Stats) -> Result<(), String> {
+   |        ^^^^^
+
+warning: method `get` is never used
+  --> src\config_store.rs:17:12
+   |
+16 | impl Catalogs {
+   | ------------- method in this implementation
+17 |     pub fn get(&self, p: Protocol) -> &Catalog {
+   |            ^^^
+
+warning: function `identify_auto` is never used
+   --> src\device.rs:121:8
+    |
+121 | pub fn identify_auto(bus: &mut Bus, id: u8, english: bool) -> Result<(Protocol, Device), String> {
+    |        ^^^^^^^^^^^^^
+
+warning: function `write_value` is never used
+   --> src\parameters.rs:634:8
+    |
+634 | pub fn write_value(bus: &mut Bus, device: &Device, address: u16, value: i32) -> Result<(), String> {
+    |        ^^^^^^^^^^^
+
+warning: variants `ResponseLevel` and `Language` are never constructed
+  --> src\worker.rs:71:5
+   |
+44 | pub enum Command {
+   |          ------- variants in this enum
+...
+71 |     ResponseLevel(bool),
+   |     ^^^^^^^^^^^^^
+72 |     SequenceUpdate(Motion, WriteMode, Vec<u8>),
+73 |     Language(bool),
+   |     ^^^^^^^^
+
+warning: fields `1` and `2` are never read
+  --> src\worker.rs:79:36
+   |
+79 |     CommunicationStats(Vec<Stats>, u64, u64),
+   |     ------------------             ^^^  ^^^
+   |     |
+   |     fields in this variant
+   |
+help: consider changing the fields to be of unit type to suppress this warning while preserving the field numbering, or remove the fields
+   |
+79 -     CommunicationStats(Vec<Stats>, u64, u64),
+79 +     CommunicationStats(Vec<Stats>, (), ()),
+   |
+
+warning: field `1` is never read
+  --> src\worker.rs:84:19
+   |
+84 |     IdChanged(u8, u8),
+   |     ---------     ^^
+   |     |
+   |     field in this variant
+   |
+help: consider changing the field to be of unit type to suppress this warning while preserving the field numbering, or remove the field
+   |
+84 -     IdChanged(u8, u8),
+84 +     IdChanged(u8, ()),
+   |
+
+warning: fields `1`, `2`, and `3` are never read
+  --> src\worker.rs:87:24
+   |
+87 |     Feedback(Feedback, u128, u64, u64),
+   |     --------           ^^^^  ^^^  ^^^
+   |     |
+   |     fields in this variant
+   |
+help: consider changing the fields to be of unit type to suppress this warning while preserving the field numbering, or remove the fields
+   |
+87 -     Feedback(Feedback, u128, u64, u64),
+87 +     Feedback(Feedback, (), (), ()),
+   |
+
+warning: `fd-rust` (bin "FD_rust" test) generated 9 warnings
+error: could not compile `fd-rust` (bin "FD_rust" test); 9 warnings emitted
+
+Caused by:
+  process didn't exit successfully: `F:\HT_workspace\ida_ws\tools\rust\rustup\toolchains\stable-x86_64-pc-windows-msvc\bin\rustc.exe --crate-name FD_rust --edition=2021 src\main.rs --error-format=json --json=diagnostic-rendered-ansi,artifacts,future-incompat,unused-externs-silent --emit=dep-info,link -C opt-level=3 -C lto=thin --test --check-cfg cfg(docsrs,test) --check-cfg "cfg(feature, values())" -C metadata=cc054531a39f6850 -C extra-filename=-dc597a64dfa18cbe --out-dir F:\HT_workspace\ida_ws\FD_rust\target\release\build\fd-rust/dc597a64dfa18cbe\out -C strip=symbols -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\base64/3188aedc24513666\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\cfg-if/99347a1968df2173\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\core_detect/84273875d8293fc6\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\displaydoc/131774089e819bb9\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\form_urlencoded/59044a030844b881\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\icu_collections/aa43f00212892512\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\icu_locale_core/284ca246a9e6bbd8\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\icu_normalizer/21c6b71a8e563226\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\icu_normalizer_data/e6612b870690e3a0\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\icu_properties/9e5f3d715759e4b3\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\icu_properties_data/d2b1fb6ec660b8bb\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\icu_provider/d11ba2f31206d0d3\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\idna/4967a8e889a24b93\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\idna_adapter/49de1e94913cc6fc\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\itoa/3e75b6814b7b0c94\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\litemap/ddd5e61096dd1590\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\log/28e039010faf2cfe\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\memchr/fc8c7cc664365f54\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\multiversion_no_op/c28395efa3d2be6e\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\once_cell/5b617a30dc6d3b71\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\percent-encoding/2ea769d5ed8db41d\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\potential_utf/186bc373434a1972\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\scopeguard/766edf4507454ae4\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\serde_core/451719ca1f61610a\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\serde_derive/e7222118826b4971\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\simdutf8/2f1c4ca81e7de657\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\smallvec/3504e4547a52525f\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\stable_deref_trait/67403a462722425d\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\tinystr/a21aaa59e72f9073\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\url/d7598af031769c73\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\utf8_iter/c77a9a2e8c036c2e\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\utf_types/9ebad9c7f27c776c\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\windows-core/446c925c78e1960f\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\windows-implement/8b7a0c76ced0e43d\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\windows-interface/8c01b4cce99fe002\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\windows-result/e9f6419a419a22f3\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\windows-strings/40cb970bb1db0d21\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\windows-sys/e010d6fd960b36ac\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\windows-targets/fcbc77eedee856b6\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\windows_x86_64_msvc/d49bd06bc0e977dd\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\writeable/a5c74abc9e1b182e\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\yoke-derive/a184667b4db94ced\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\yoke/02493e3f8970fdff\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\zerofrom-derive/4925e531e77926b7\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\zerofrom/9602211168dc7f13\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\zerotrie/a7c969b99255eb7e\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\zerovec-derive/50701f91ef5f8fc3\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\zerovec/faa3ab373d07f8f1\out -L dependency=F:\HT_workspace\ida_ws\FD_rust\target\release\build\zmij/eeb2a7eea8d86d8f\out --extern base64=F:\HT_workspace\ida_ws\FD_rust\target\release\build\base64/3188aedc24513666\out\libbase64-3188aedc24513666.rlib --extern encoding_rs=F:\HT_workspace\ida_ws\FD_rust\target\release\build\encoding_rs/84f2695daa915954\out\libencoding_rs-84f2695daa915954.rlib --extern serde=F:\HT_workspace\ida_ws\FD_rust\target\release\build\serde/d1c6f165d9e10f3b\out\libserde-d1c6f165d9e10f3b.rlib --extern serde_json=F:\HT_workspace\ida_ws\FD_rust\target\release\build\serde_json/aac9d9d72d9bbf97\out\libserde_json-aac9d9d72d9bbf97.rlib --extern serialport=F:\HT_workspace\ida_ws\FD_rust\target\release\build\serialport/4ff0c71754969197\out\libserialport-4ff0c71754969197.rlib --extern ureq=F:\HT_workspace\ida_ws\FD_rust\target\release\build\ureq/f0e4ffeca3d8effe\out\libureq-f0e4ffeca3d8effe.rlib --extern windows=F:\HT_workspace\ida_ws\FD_rust\target\release\build\windows/0ed439849204b433\out\libwindows-0ed439849204b433.rlib --extern windows_sys=F:\HT_workspace\ida_ws\FD_rust\target\release\build\windows-sys/573151ca53e087fd\out\libwindows_sys-573151ca53e087fd.rlib --force-warn=unused_crate_dependencies -L native=F:\HT_workspace\ida_ws\tools\rust\cargo\registry\src\index.crates.io-1949cf8c6b5b557f\windows_x86_64_msvc-0.52.6\lib -C link-arg=F:\HT_workspace\ida_ws\FD_rust\target\release\build\fd-rust/f0543ee18b3f38b7\out\fd.res` (exit code: 0xc0000005, STATUS_ACCESS_VIOLATION)

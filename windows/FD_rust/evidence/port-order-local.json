@@ -1,0 +1,136 @@
+{
+  "captured_utc": "2026-11-16T08:19:53.929128+00:00",
+  "action": "Registry and SetupAPI metadata only; no serial open or probe",
+  "RegEnumValueA": [
+    {
+      "index": 0,
+      "name": "\\Device\\Serial2",
+      "data": "COM5",
+      "type": 1
+    },
+    {
+      "index": 1,
+      "name": "\\Device\\BthModem2",
+      "data": "COM3",
+      "type": 1
+    },
+    {
+      "index": 2,
+      "name": "\\Device\\BthModem3",
+      "data": "COM6",
+      "type": 1
+    },
+    {
+      "index": 3,
+      "name": "\\Device\\BthModem1",
+      "data": "COM4",
+      "type": 1
+    },
+    {
+      "index": 4,
+      "name": "\\Device\\BthModem0",
+      "data": "COM7",
+      "type": 1
+    }
+  ],
+  "ansi_end_status": 259,
+  "winreg_EnumValue": [
+    {
+      "index": 0,
+      "name": "\\Device\\Serial2",
+      "data": "COM5",
+      "type": 1
+    },
+    {
+      "index": 1,
+      "name": "\\Device\\BthModem2",
+      "data": "COM3",
+      "type": 1
+    },
+    {
+      "index": 2,
+      "name": "\\Device\\BthModem3",
+      "data": "COM6",
+      "type": 1
+    },
+    {
+      "index": 3,
+      "name": "\\Device\\BthModem1",
+      "data": "COM4",
+      "type": 1
+    },
+    {
+      "index": 4,
+      "name": "\\Device\\BthModem0",
+      "data": "COM7",
+      "type": 1
+    }
+  ],
+  "original_fallback_order": [
+    "COM7",
+    "COM4",
+    "COM6",
+    "COM3",
+    "COM5"
+  ],
+  "previous_numerical_order": [
+    "COM3",
+    "COM4",
+    "COM5",
+    "COM6",
+    "COM7"
+  ],
+  "usb_metadata": [
+    {
+      "device": "COM5",
+      "description": "USB-SERIAL CH340 (COM5)",
+      "vid": 6790,
+      "pid": 29987
+    },
+    {
+      "device": "COM4",
+      "description": "蓝牙链接上的标准串行 (COM4)",
+      "vid": null,
+      "pid": null
+    },
+    {
+      "device": "COM7",
+      "description": "蓝牙链接上的标准串行 (COM7)",
+      "vid": null,
+      "pid": null
+    },
+    {
+      "device": "COM3",
+      "description": "蓝牙链接上的标准串行 (COM3)",
+      "vid": null,
+      "pid": null
+    },
+    {
+      "device": "COM6",
+      "description": "蓝牙链接上的标准串行 (COM6)",
+      "vid": null,
+      "pid": null
+    }
+  ],
+  "current_python_order": [
+    "COM5",
+    "COM7",
+    "COM4",
+    "COM6",
+    "COM3"
+  ],
+  "current_rust_order": [
+    "COM5",
+    "COM7",
+    "COM4",
+    "COM6",
+    "COM3"
+  ],
+  "rust_evidence": "FD_rust/evidence/port-order-tests.txt",
+  "sources": {
+    "FD_rust/src/protocol.rs": "1946773df882703cc895422c8c7b2568dd52e6a12138fdfbccbd3c3762f39246",
+    "FD_rust/src/protocol_tests.rs": "e2d22569eb2e0f7e38d5bc385669645b83893b19a5e17c73a9fe486b83210b99",
+    "FD_python/protocol.py": "b387d0c9420dbb4130a5d0b3d1161349317bf8a180df8995a81d8cbab12ed28e",
+    "FD_python/tests/test_protocol.py": "08fe0c35b910d0a2b5c43d6a98b2ad60ef2944c65bd34625ef2ff8a99ce03972"
+  }
+}

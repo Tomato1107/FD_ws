@@ -1,0 +1,15 @@
+{
+  "target_sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "firmware_source_sha256": "87126287211e076d9b6f2433317372642a3726fec226dd52bfbdd67da7c6fc29",
+  "files": {
+    "compare.py": "4e6a68145d1174e0bab315e2e1813326277e4fe8ae9478770a6f03562548fc68",
+    "compare_loop.py": "8bf80ca8171152bb82f042a6d310a8cf1b16b9a7639e9553996d0e900b115513",
+    "compare.rs": "614b89b79de3b7439158b72d58f42fba918668e460df7253545de500dec9c38e",
+    "compare_loop.rs": "26b85eeaed493cc70077a773402f8f1a60beb5b7c39fa25b38a9353220a0cd9c",
+    "frame-results.json": "748907ff00a2252cdc867150200982186630975ac3781d362e4b0b61aeef4870",
+    "loop-results.json": "41d4aa43d634217daa8f0d90727b3e1a80780147d85d63897c5bbd5d2a3199ad",
+    "message-maps.json": "64f544ac5c0834f9a49159405dcbd95bd7d840ec0b5a8a9f5482c6a78d64f929",
+    "ui-handlers.asm.txt": "4ee50660c7406627cce939272b7f923b30f6545f92471e21f1441b33f318d17b"
+  },
+  "limits": "Saved original-machine-code comparisons, not hardware, UART, GUI or vendor HTTP validation."
+}

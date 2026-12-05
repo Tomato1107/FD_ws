@@ -1,0 +1,23 @@
+{
+  "observed_at": "2026-11-15T16:24:58.8583811+08:00",
+  "native": {
+    "pid": 8764,
+    "handle": 8130992,
+    "title": "FT SCServo Debug V1.9.8.5 (offline) — Rust",
+    "path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD_rust.exe",
+    "arguments": "--offline --language zh",
+    "sha256": "C80AA27BD412808F15360354481A27CE36207A903F38353EFC3B35A7F0339432",
+    "responding": true,
+    "exited": false
+  },
+  "original": {
+    "responding": true,
+    "pid": 53176,
+    "title": "FT SCServo Debug V1.9.8.5",
+    "path": "F:\\HT_workspace\\ida_ws\\FD1985-250729\\FD.exe"
+  },
+  "screenshot_observed": false,
+  "native_controls_tested": "Both languages, all 218 resource controls, tab notifications, idle enable states, defaults, close",
+  "desktop_blocker": "failed to launch codex app-server: 拒绝访问。 (os error 5)",
+  "hardware_verified": false
+}

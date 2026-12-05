@@ -1,0 +1,10 @@
+[Desktop Entry]
+Type=Application
+Name=FD Ubuntu
+Name[zh_CN]=FD 舵机调试助手
+Comment=FT SCServo Debug for Ubuntu
+Exec=fd-ubuntu
+Icon=fd-ubuntu
+Terminal=false
+Categories=Development;Electronics;
+StartupWMClass=FD Ubuntu

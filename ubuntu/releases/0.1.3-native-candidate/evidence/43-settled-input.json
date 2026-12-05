@@ -1,0 +1,1 @@
+[["key","Escape"],["sleep",0.5],["click",450,94],["sleep",2],["shot","89-settled-load-dialog",true],["key","ctrl+l"],["paste","/home/fdtest/原版布局参数.xdat"],["key","Return"],["sleep",1],["shot","90-settled-import-review"]]

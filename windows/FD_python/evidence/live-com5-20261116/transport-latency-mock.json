@@ -1,0 +1,195 @@
+{
+  "cases": [
+    {
+      "candidate": false,
+      "elapsed_us": 57,
+      "flushes": 1,
+      "injected_flush_delay_ms": 0,
+      "injected_flush_error": false,
+      "injected_zero_write": false,
+      "port_timeout_ms": 10,
+      "result": {
+        "Ok": [
+          18,
+          52
+        ]
+      },
+      "rx_bytes": 8,
+      "sent": [
+        255,
+        255,
+        9,
+        4,
+        2,
+        56,
+        2,
+        182
+      ],
+      "tx_bytes": 8
+    },
+    {
+      "candidate": true,
+      "elapsed_us": 12,
+      "flushes": 0,
+      "injected_flush_delay_ms": 0,
+      "injected_flush_error": false,
+      "injected_zero_write": false,
+      "port_timeout_ms": 10,
+      "result": {
+        "Ok": [
+          18,
+          52
+        ]
+      },
+      "rx_bytes": 8,
+      "sent": [
+        255,
+        255,
+        9,
+        4,
+        2,
+        56,
+        2,
+        182
+      ],
+      "tx_bytes": 8
+    },
+    {
+      "candidate": false,
+      "elapsed_us": 40272,
+      "flushes": 1,
+      "injected_flush_delay_ms": 40,
+      "injected_flush_error": false,
+      "injected_zero_write": false,
+      "port_timeout_ms": 10,
+      "result": {
+        "Ok": [
+          18,
+          52
+        ]
+      },
+      "rx_bytes": 8,
+      "sent": [
+        255,
+        255,
+        9,
+        4,
+        2,
+        56,
+        2,
+        182
+      ],
+      "tx_bytes": 8
+    },
+    {
+      "candidate": true,
+      "elapsed_us": 13,
+      "flushes": 0,
+      "injected_flush_delay_ms": 40,
+      "injected_flush_error": false,
+      "injected_zero_write": false,
+      "port_timeout_ms": 10,
+      "result": {
+        "Ok": [
+          18,
+          52
+        ]
+      },
+      "rx_bytes": 8,
+      "sent": [
+        255,
+        255,
+        9,
+        4,
+        2,
+        56,
+        2,
+        182
+      ],
+      "tx_bytes": 8
+    },
+    {
+      "candidate": false,
+      "elapsed_us": 28,
+      "flushes": 1,
+      "injected_flush_delay_ms": 0,
+      "injected_flush_error": true,
+      "injected_zero_write": false,
+      "port_timeout_ms": 10,
+      "result": {
+        "Err": "Serial flush failed: scripted drain failure"
+      },
+      "rx_bytes": 0,
+      "sent": [
+        255,
+        255,
+        9,
+        4,
+        2,
+        56,
+        2,
+        182
+      ],
+      "tx_bytes": 8
+    },
+    {
+      "candidate": true,
+      "elapsed_us": 5,
+      "flushes": 0,
+      "injected_flush_delay_ms": 0,
+      "injected_flush_error": true,
+      "injected_zero_write": false,
+      "port_timeout_ms": 10,
+      "result": {
+        "Ok": [
+          18,
+          52
+        ]
+      },
+      "rx_bytes": 8,
+      "sent": [
+        255,
+        255,
+        9,
+        4,
+        2,
+        56,
+        2,
+        182
+      ],
+      "tx_bytes": 8
+    },
+    {
+      "candidate": false,
+      "elapsed_us": 2,
+      "flushes": 0,
+      "injected_flush_delay_ms": 0,
+      "injected_flush_error": false,
+      "injected_zero_write": true,
+      "port_timeout_ms": 10,
+      "result": {
+        "Err": "Serial write returned zero bytes"
+      },
+      "rx_bytes": 0,
+      "sent": [],
+      "tx_bytes": 0
+    },
+    {
+      "candidate": true,
+      "elapsed_us": 1,
+      "flushes": 0,
+      "injected_flush_delay_ms": 0,
+      "injected_flush_error": false,
+      "injected_zero_write": true,
+      "port_timeout_ms": 10,
+      "result": {
+        "Err": "Serial write returned zero bytes"
+      },
+      "rx_bytes": 0,
+      "sent": [],
+      "tx_bytes": 0
+    }
+  ],
+  "checks": "same request bytes; partial writes and Interrupted retry; response available upon complete request; zero-write rejection; delayed/erroring flush; candidate never flushes",
+  "kind": "scripted serial peer; not a hardware measurement"
+}

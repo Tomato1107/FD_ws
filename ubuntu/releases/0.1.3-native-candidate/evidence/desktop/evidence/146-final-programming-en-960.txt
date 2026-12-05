@@ -1,0 +1,88 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 124
+‘Com Settings
+
+Com /Aevittys4-v
+BaudR 115200 ¥
+bpaty NONE ¥
+
+TimeOut 100
+
+Close
+
+ 
+
+Servo List
+Search
+
+ 
+
+ID Model
+
+2 STS3040
+3 33(Fr22)
+4 SM29BLMD
+9 scs21s
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language
+English a
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+Debug Upgrade
+save Load Online RE Offset
+[Address Memory Value Area RW
+0 Firmare Main Version 3 EPROM RO
+1 Firmware Secondary Version 0 EPROM RO
+3 Servo Main Version 9 EPROM RO
+4 Servo Sub Version 3 EPROM Default
+sD 1 EPROM RW
+6 Baud Rate 4 EPROM RW
+7 Reserved 0 EPROM RW
+8 Status Return Level 1 EPROM RW
+9 Min Position Limit 0 EPROM RW
+11 Max Position Limit 0 EPROM RW
+13 MaxTemperaturelimit 67 EPROM RW
+14 Maxinput Voltage 80 EPROM RW
+15 Mininput Voltage 40 EPROM RW
+16 Max Torque Limit 1000 EPROM RW
+18 Setting Byte 0 EPROM RW
+19 Protection Switch 37 EPROM RW
+20 LED Alarm Condition 37 EPROM RW
+21___ Position P Gain 32____ EPROM RW
+
+ 
+
+ 
+
+Normal (0x00)
+
+Filter
+
+Read parameters
+Edit defaults
+Back up in device
+
+Save
+
+ 
+
+Settings Select ID:1 Offline
+
+TX 6038 B /RX 18537 B- 43248 ys

@@ -1,0 +1,1 @@
+[["mark","B-firmware-cancel"],["click",527,450],["sleep",0.8],["click",1065,711],["sleep",0.5],["assert_kind","B-firmware-cancel","firmware"],["assert_no_more_kind","firmware",0.5],["shot","208-final-B-firmware-cancelled"],["controls",{}],["click",175,200],["sleep",0.3],["click",175,200],["click",174,283],["sleep",4],["shot","209-final-B-recovered-after-cancel"]]

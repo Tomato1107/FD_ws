@@ -1,0 +1,288 @@
+{
+  "format": "craft-anything-evidence-bundle",
+  "records": [
+    {
+      "authority": "original-files",
+      "confidence": "observed",
+      "coverage": {
+        "examined": 41,
+        "status": "complete",
+        "total": 41
+      },
+      "environment": {
+        "clean_room": false,
+        "engine": "builtin",
+        "engine_version": "0.6.1",
+        "host": "windows-x86_64"
+      },
+      "id": "ev_538288496cc6e77599509786b80e5e991a5109d208fe9687c01ee37b53695279",
+      "limitations": [
+        {
+          "code": "text_as_stored",
+          "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+        }
+      ],
+      "links": [],
+      "locations": [
+        {
+          "kind": "path",
+          "value": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-closure-20261205\\ACCEPTANCE_MATRIX.md"
+        }
+      ],
+      "operation": "core_text_read",
+      "params": {
+        "limit": 100,
+        "offset": 0,
+        "path": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-closure-20261205\\ACCEPTANCE_MATRIX.md"
+      },
+      "result": {
+        "cut_lines": [],
+        "encoding": "utf8",
+        "file_size": 6129,
+        "lines": 41,
+        "more": false,
+        "offset": 0,
+        "path": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-closure-20261205\\ACCEPTANCE_MATRIX.md",
+        "replaced_sequences": 0,
+        "text": "# 原版 GUI 与 Ubuntu 0.1.3 验收矩阵\n\n日期：2026-12-05。界面输入通过独立 Ubuntu 22.04.5、5.15.0-203-generic、GNOME X11 的安装程序执行；通信经过模拟 UART /dev/ttyS4 和独立 Python 对端。无实物设备、无厂家网络请求。\n\n构建 A：0.1.3 ELF `22fc68b536baaf64c50f2bb327ace15bb701dae90b64771f2e800f699f82fc34`。构建 B（交付包）：`5b1d587bbb5810dcbb97e021bc2f7042b0ee0d5a3980497f1abef27dca26d563`。B 在 A 上增加故障摘要/详情显示；A 的功能测试不冒充 B 的重新执行结果。\n\n截图均在 desktop/evidence；日志和动作 JSON 在本目录。表中“通过”仅指写明的条件。\n\n| 项目 | 实际证据 | 状态与限制 |\n|---|---|---|\n| 原版来源 | original-native 三页实开截图；原版 SHA256 8518f15b…；NATIVE_CONTROL_MAP.md/json | 原版资源 218 项对应通过，含标签/容器；不是全部操作等价证明 |\n| 构建/安装 | check-013-final.log、build-013-final.log、install-013-final.log | B：fmt、Clippy -D warnings、106 测试通过；deb 实装，已安装 ELF 摘要一致 |\n| 原版三页布局 | B：140–143、190–193；原版截图并排见 GUI_COMPARE.html | 左栏、三页、图表/控制/反馈、参数表与编辑器、通信测试/升级结构已恢复；Linux 皮肤不同 |\n| 中英文/小窗口 | B：143、146、147、153–155、160–161 | 960×700 摘要与完整故障详情实际可读，V、°C、负速度、Moving 非零已显示；并非所有动态文本穷举 |\n| GNOME 200% | B：148 升级、151 编程、152 调试，66-scale-correct.log | 三页主体可见；根桌面 3840×2160，窗口 3700×2069。标题边缘受窗口位置影响，不算所有 DPI/桌面组合通过；已恢复100% |\n| 搜索/设备类型 | A：107/109、133–135；B：90-final-three-pages.log 搜索与选中 ID1 | A 实际显示五个 SC/PWM/Modbus 模拟设备；B 重新搜索。所有型号/真实识别未验 |\n| 目标写入/回读 | B：64-final-native-desktop.log、140 | GUI 目标2500，实际地址41写帧、独立对端target=2500通过 |\n| 写入模式/停止 | B：93日志前半、96-B-valid-sync-csv.log、200；A：58/60/61日志 | B普通2520、异步2525+Action、两个设备同步2530的帧与对端状态通过，停止后可重启；无物理运动证明 |\n| 参数写入/部分失败 | A：53/54 日志，108/109 | 地址13写67的43字节、丢ACK后部分写入警告、重新选择回读67；B表中仍显示67 |\n| 只读/筛选/ID | B：72/73 日志，162/163 | 非空已选设备，地址56当前值2500只读，Enter不写且保留选择；重复ID2显示错误且无写入 |\n| 文件选择/导入取消 | B：166、169–171，77-final-cancels.log | 桌面选择器置前；中文路径文件两段导入确认可见；取消选择器/确认窗均无写入。窗口焦点标题断言不适合GNOME门户内部弹窗，不据此判定产品失败/通过 |\n| 导入执行 | A：53-import-and-partial.log，107 | 设备实际写入地址0的40字节和地址80的7字节；原错误预期地址5的失败断言保留且已纠正 |\n| 坏参数/固件 | B：175/176、173；79/80/81 日志 | 坏XDAT显示Truncated parameter segment payload；无写入；坏HEX显示错误，升级禁用。172未形成有效坏参数错误证据，不引用 |\n| 导出/覆盖取消 | B：178、182–184，86日志，final-wire-check.json | 新XDAT共51字节，分段(0,40)/(80,7)，地址13=67；覆盖确认取消后内容逐字节不变 |\n| 备份/中位校准/恢复 | B：185–189，87/88/89日志，final-wire-check.json | 实际SC命令9/11/6和正确校验帧；校准/恢复取消无写入；恢复清选择并提示重新搜索。对端仅应答，真实内部备份、校准、恢复效果未验 |\n| CSV/时长 | B：96-B-valid-sync-csv.log，final-B-fresh-200ms.csv、201；A：61日志 | B新文件200ms/1秒实际5行；之后1秒无增长。B未重新跑清空全流程 |\n| 通信统计 | B：97-B-stats-firmware.log，202/203；A：110/111 | B成功/丢应答混合：ID1成功17失败9、ID2成功17失败8、总失败17；清零后表格及总数同步归零 |\n| 固件有效载入/传输/取消 | B：98-B-fresh-firmware.log、206；101-B-32k-select.log、102-B-32k-cancel-real.log、211–213；A：56/57、115/117 | B本次新事件4条，128字节逐字节一致；32KB中途取消，后续0.8秒无新事件，明确显示bootloader恢复警告。55日志旧接收文件及B的99脚本128字节已完成状态，不作中途取消证据 |\n| 断开/退出/设置 | B：194/195、91日志、final-environment.txt、196重启截图 | 断开清列表及参数状态；正常关闭、重启和设置保留已记录。忙时退出/断电恢复未穷举 |\n| 安全边界 | ../fd-ubuntu-20261205/SECURITY_REVIEW.md、最终106项测试 | 私有XDG存储/链接拒绝/长度限制保留；HTTP来源认证风险未解决；无新全面审计结论 |\n| Windows边界 | windows-boundary-013-final.json | 45个记录文件SHA256零变化；Ubuntu独立目录 |\n| 未验项目 | 无相应实物或外部运行证据 | 实物USB、扭矩/运动、物理刷机/断线恢复、所有型号、厂家服务、Wayland、其他主机、完整原版行为等价 |\n\n失败或误操作证据保留：124–131文件名en但实际中文；139是文字越界修复前；144/145没有故障；149/150实际都是升级页；157–159切语言后没有重选设备；68的OCR把0xFF识别为OxFF，155人工实看可读；74/76的窗口标题断言不适合门户弹窗；179没有覆盖确认，182/183才是有效证据。所有条目均不得作相应功能成功证明。\n\n这是原版控件恢复和所列真实 Ubuntu GUI 流程的候选验收，**不是整应用/实物/所有环境全部通过**。历史评审文件保留其原检查基线与限制，不把旧ship结论用于本版。\n\n\n\n最终补记：B的93脚本同步段因错误点击了扭矩字段（2530超范围）而失败；有效同步/CSV证据为96。B的99脚本仍载入128字节旧选择，只得到已完成状态；有效32KB中途取消证据为101/102。测试误操作和原始日志均保留。\n\n",
+        "total_lines": 41
+      },
+      "subject": {
+        "kind": "text",
+        "name": "ACCEPTANCE_MATRIX.md",
+        "sha256": "67882427e1486277838cb8207165fa1888ee751629b3440afa44b8e845b4a06b"
+      },
+      "summary": "ACCEPTANCE_MATRIX.md: lines 1–41 of 41 (UTF-8)."
+    },
+    {
+      "authority": "original-files",
+      "confidence": "observed",
+      "coverage": {
+        "examined": 20,
+        "status": "complete",
+        "total": 20
+      },
+      "environment": {
+        "clean_room": false,
+        "engine": "builtin",
+        "engine_version": "0.6.1",
+        "host": "windows-x86_64"
+      },
+      "id": "ev_67a9ef3ebd959b36365900baf8b022fb8e7c632df34bbf0253d8b2feb3f8086b",
+      "limitations": [
+        {
+          "code": "text_as_stored",
+          "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+        }
+      ],
+      "links": [],
+      "locations": [
+        {
+          "kind": "path",
+          "value": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-closure-20261205\\final-environment.txt"
+        }
+      ],
+      "operation": "core_text_read",
+      "params": {
+        "limit": 80,
+        "offset": 0,
+        "path": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-closure-20261205\\final-environment.txt"
+      },
+      "result": {
+        "cut_lines": [],
+        "encoding": "utf8",
+        "file_size": 645,
+        "lines": 20,
+        "more": false,
+        "offset": 0,
+        "path": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-closure-20261205\\final-environment.txt",
+        "replaced_sequences": 0,
+        "text": "PASS persisted English, sample interval 200ms and Ubuntu port\nName=fdtest\nType=x11\nResult=success\nActiveState=inactive\nPRETTY_NAME=\"Ubuntu 22.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy\n5.15.0-203-generic\n5b1d587bbb5810dcbb97e021bc2f7042b0ee0d5a3980497f1abef27dca26d563  /usr/bin/fd-ubuntu\nfd-ubuntu\t0.1.3\n",
+        "total_lines": 20
+      },
+      "subject": {
+        "kind": "text",
+        "name": "final-environment.txt",
+        "sha256": "7793b56f38c683f7c36e13c7ef16501ad99e2ab3223628237d3714086cfd7d8e"
+      },
+      "summary": "final-environment.txt: lines 1–20 of 20 (UTF-8)."
+    },
+    {
+      "authority": "original-files",
+      "confidence": "observed",
+      "coverage": {
+        "examined": 60,
+        "status": "complete",
+        "total": 60
+      },
+      "environment": {
+        "clean_room": false,
+        "engine": "builtin",
+        "engine_version": "0.6.1",
+        "host": "windows-x86_64"
+      },
+      "id": "ev_fe16711d72a95fef0fa70ecb996ba438a21039a51816b90dd9e261d57f541653",
+      "limitations": [
+        {
+          "code": "text_as_stored",
+          "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+        }
+      ],
+      "links": [],
+      "locations": [
+        {
+          "kind": "path",
+          "value": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-20261205\\VALIDATION.md"
+        }
+      ],
+      "operation": "core_text_read",
+      "params": {
+        "limit": 150,
+        "offset": 0,
+        "path": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-20261205\\VALIDATION.md"
+      },
+      "result": {
+        "cut_lines": [],
+        "encoding": "utf8",
+        "file_size": 5944,
+        "lines": 60,
+        "more": false,
+        "offset": 0,
+        "path": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-20261205\\VALIDATION.md",
+        "replaced_sequences": 0,
+        "text": "# FD Ubuntu 22.04 交付验证\n\n目标：Ubuntu 22.04 x86_64，应用版本 0.1.0。独立 Rust 桌面适配，沿用既有 FD 重建协议核心；不是原厂发布版，也不声称完整实物等价。\n\n## Windows / Ubuntu 边界\n\n| 项目 | Windows | Ubuntu |\n|---|---|---|\n| 原件 | `FD1985-250729/FD.exe` 只读基线 | 不打包、不运行 |\n| 重建源码 | `FD_rust`、`FD_python`，未修改 | 仅 `FD_ubuntu`，独立 Cargo 清单与锁文件 |\n| 程序产物 | 既有 `.exe` 保留 | `releases/FD-ubuntu22.04` 内 `.deb`、便携包、源码包 |\n| 窗口实现 | 原有 Win32 / RT_DIALOG / GDI | 原生 Linux eframe + GTK 文件选择 |\n| 串口 | Windows COM | Linux `/dev/ttyUSB*`、`/dev/ttyACM*`、`/dev/serial/by-id/*` |\n| 设置与缓存 | 原有位置不变 | XDG 私有 `fd-ubuntu` 目录 |\n| 构建缓存 | 原有位置不变 | Linux 用户目录 `.cache/fd-ubuntu-build/target` |\n\n`windows-boundary-final.json` 已逐文件核对 3 个 EXE 和 42 个记录在案的 Windows 源码文件，45/45 SHA-256 均与基线相同。原版 FD.exe 的 SHA-256 为 `8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a`。Ubuntu 包不包含 Windows 可执行程序或 Win32 模块；运行无需 Wine、Python 或 Windows 源码。\n\n## 验证环境与结果\n\n真实 Ubuntu 22.04.5 用户空间运行于 WSL2 x86_64；Rust 1.91.1；依赖固定于 Cargo.lock。GUI 使用 X11/Xvfb 软件显示，未声称裸机 GPU 或 Wayland 验收。构建记录以 `checks-final.log`、`release-build.log` 和 `linux-binary-check.txt` 为准。Cargo.toml 的最低版本声明未单独回测；本次实际编译器为 1.91.1。\n\n| 验证 | 结果 | 证据 |\n|---|---|---|\n| 格式、Clippy（警告视为失败） | 通过 | `checks-final.log` |\n| Cargo 测试 | 100/100：核心92、UI/CLI4、文件1、Linux PTY3 | `checks-final.log` |\n| 本地安全探针 | 16/16 | `security-local-probes.json` |\n| 原 x86 协议生成 | 215/215一致，8493字节 | `protocol-differential.json` |\n| 原 x86 运动/反馈 | 315/315 + 128/128一致 | `device-differential.json` |\n| 原 x86 固件帧 | 288/288一致，20160字节 | `firmware-differential.json` |\n| 原 x86 升级循环 | 96/96一致，4358次交换 | `firmware-loop-differential.json` |\n| 最终中英文窗口 | 1180×820三页×两种语言；960×700英文三页 | `gui-accepted-zh`、`gui-accepted-en`、`gui-accepted-small` |\n| 文件选择与键盘 | GTK固件选择打开、Escape取消、Tab焦点；未选择文件 | `gui-small/file-dialog.png`、`keyboard-focus.png`、`gui-interaction.log` |\n| 包内程序 | deb与便携包解压后的程序摘要一致、0755、版本输出及三页离线启动通过 | `package-verification.json` |\n| 安装依赖 | apt模拟安装通过；未向用户发行版实际安装应用 | `package-verification.json` |\n| 源码包 | 仅FD_ubuntu，排除dist/target和所有exe；关键源码与当前工程一致 | `package-verification.json` |\n\n机器码对照合计 1,042 组。Unicorn 执行原 FD.exe 的指定纯计算或协议循环函数，串口、锁、窗口和设备准备由测试桩替代；不等于原程序整机运行、真实舵机或完整 UI 回放。协议差分用例使用实际 Ubuntu Rust 库；最后界面改动未改协议核心。\n\n最终窗口修复顶部连接设置在小窗口的截断，并提高轴刻度文字可读性。独立复核对唯一列出的P2修复评分为resolved，disposition为ship；960×700横轴文字抽样对比度约6.3–6.9:1。该结论仅覆盖列出的修复，具体范围见 `UI_REVIEW.md`。早期 `gui-zh`、`gui-en`、`gui-final-*`、`gui-release-*` 及 `gui-small-final` 是历史版本，仅最终 `gui-accepted-*` 对应交付程序。`gui-small` 中的文件选择/焦点检查使用刻度调整前版本，刻度调整未修改文件选择代码。\n\n## 安全与工具证据\n\nLinux 私有设置/缓存按0700目录、0600文件隔离；有界读取、拒绝末端符号链接和非普通文件；私有写入为同目录原子替换。参数/固件导入保留长度和格式校验，用户导出不修改用户目录权限。安全检查方法和原有风险见 `SECURITY_REVIEW.md`。\n\nREA 检查原PE、最终ELF依赖、二进制加固和deb容器；完整原生证据在 `rea-evidence.json`，以交付 SHA-256 选择最终记录，早期构建记录仍保留。最终ELF需GLIBC最高2.35；PIE、NX、完整RELRO启用，无RPATH/RUNPATH。栈保护和FORTIFY未知，CET未启用；这些静态字段不能证明不存在漏洞。deb无维护脚本，未验证发布签名。\n\nRust Anything 5.1.0 分析Python参考源码（28源文件、11测试、23单元），报告 `rust-anything-analyze.json`。本次复用已有Rust核心做Linux适配，没有新建Python桥接替换单元，未执行或宣称 Rust Anything gate/whole-app lift。Craft调查保存在 `FD-Ubuntu.cany`，外部REA证据保持独立ID，不冒用为Craft证据。\n\n## 未覆盖与已知限制\n\n- 未连接真实舵机；未验证Linux USB驱动、运动、全部型号、刷机、实物断线恢复和厂家服务。没有访问厂家服务。\n- 在线配置/固件仍是厂家HTTP接口，无来源签名；CRC只检查传输完整性。默认启动不请求服务，`--offline` 禁止本次在线操作。\n- 参数写入不能回滚已发送部分。首次实物验收应使用可恢复测试设备，并逐项确认型号和参数。\n- 未验证屏幕阅读器、Wayland合成器、不同显卡、ARM64或其他Ubuntu版本；便携包仍依赖系统GTK/OpenGL等库。\n- 未完成完整供应链许可证/漏洞数据库扫描，也未发布到公共仓库或应用商店。\n\n## 重复验证\n\n源码内运行 `bash build.sh check` 与 `bash build.sh build`。安装包目录运行 `sha256sum -c SHA256SUMS`；首次启动用 `fd-ubuntu --offline --language zh`。详细安装和串口权限说明见交付目录 `README.md`。文件摘要与包尺寸见 `DELIVERY.json`。\n",
+        "total_lines": 60
+      },
+      "subject": {
+        "kind": "text",
+        "name": "VALIDATION.md",
+        "sha256": "eee8d381566568593083376cdaf1ec26867012d1a178b8fe0960372d3ec907b4"
+      },
+      "summary": "VALIDATION.md: lines 1–60 of 60 (UTF-8)."
+    },
+    {
+      "authority": "original-files",
+      "confidence": "observed",
+      "coverage": {
+        "examined": 40,
+        "status": "complete",
+        "total": 40
+      },
+      "environment": {
+        "clean_room": false,
+        "engine": "builtin",
+        "engine_version": "0.6.1",
+        "host": "windows-x86_64"
+      },
+      "id": "ev_e4461672c20a81857ef7e8ce81856104fc6989a94befee61c66a7c13132e8466",
+      "limitations": [
+        {
+          "code": "text_as_stored",
+          "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+        }
+      ],
+      "links": [],
+      "locations": [
+        {
+          "kind": "path",
+          "value": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-20261205\\DELIVERY.json"
+        }
+      ],
+      "operation": "core_text_read",
+      "params": {
+        "limit": 100,
+        "offset": 0,
+        "path": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-20261205\\DELIVERY.json"
+      },
+      "result": {
+        "cut_lines": [],
+        "encoding": "utf8",
+        "file_size": 1357,
+        "lines": 40,
+        "more": false,
+        "offset": 0,
+        "path": "F:\\HT_workspace\\ida_ws\\analysis\\fd-ubuntu-20261205\\DELIVERY.json",
+        "replaced_sequences": 0,
+        "text": "{\n  \"product\": \"FD Ubuntu\",\n  \"version\": \"0.1.0\",\n  \"target\": \"Ubuntu 22.04 amd64\",\n  \"built_on\": \"Ubuntu 22.04.5 under WSL2\",\n  \"rust\": \"1.91.1\",\n  \"binary_sha256\": \"ea57dfea033036c109012511577f29e9faf483f72b9b3b9d356ad63bc226e59e\",\n  \"packages\": {\n    \"FD-Ubuntu-0.1.0-source.tar.gz\": {\n      \"sha256\": \"a4aa4ec3e039b60575f2348aac2117d2eb728ea84d11d37b60bac3f51cfa7e31\",\n      \"bytes\": 228252\n    },\n    \"FD-Ubuntu-0.1.0-ubuntu22.04-x86_64.tar.gz\": {\n      \"sha256\": \"a933885df9ddb23a9f332fe651cf4106da542f34cfe4b3d8b2feaf69e7f4dda3\",\n      \"bytes\": 5628202\n    },\n    \"fd-ubuntu_0.1.0_amd64.deb\": {\n      \"sha256\": \"ff95adc874a8ba4937c88b9d60c1bde0969b647c6b088e94a9d9b0c12ce5ad49\",\n      \"bytes\": 4312722\n    }\n  },\n  \"checks\": {\n    \"vendor_service\": false,\n    \"security_probes\": 16,\n    \"hardware\": false,\n    \"actual_install\": false,\n    \"differential_cases\": 1042,\n    \"package_extraction_and_smoke\": true,\n    \"cargo_tests\": 100,\n    \"windows_baselines_unchanged\": 45\n  },\n  \"source_root\": \"FD_ubuntu\",\n  \"release_root\": \"releases/FD-ubuntu22.04\",\n  \"evidence_root\": \"analysis/fd-ubuntu-20261205\",\n  \"limitations\": [\n    \"X11/Xvfb verification only; no bare-metal GPU or Wayland acceptance\",\n    \"No hardware, all-model or vendor-service acceptance\",\n    \"Vendor HTTP content has no source signature\"\n  ]\n}\n",
+        "total_lines": 40
+      },
+      "subject": {
+        "kind": "text",
+        "name": "DELIVERY.json",
+        "sha256": "00da4275dda0296296f4ea0a3e73ecb2e40483a9e00e2069d1f30fc68693493d"
+      },
+      "summary": "DELIVERY.json: lines 1–40 of 40 (UTF-8)."
+    },
+    {
+      "authority": "original-files",
+      "confidence": "observed",
+      "coverage": {
+        "examined": 7,
+        "status": "complete",
+        "total": 7
+      },
+      "environment": {
+        "clean_room": false,
+        "engine": "builtin",
+        "engine_version": "0.6.1",
+        "host": "windows-x86_64"
+      },
+      "id": "ev_b4afd21b9a5d8e7ed3f24ebeccdf726ba7fa2cf9e0fe694d492e93981dd9fa53",
+      "limitations": [
+        {
+          "code": "text_as_stored",
+          "message": "The file is read as text as it is stored: nothing is run, rendered or formatted, and text a program builds or downloads while it runs isn't here."
+        }
+      ],
+      "links": [],
+      "locations": [
+        {
+          "kind": "path",
+          "value": "F:\\HT_workspace\\ida_ws\\FD_ubuntu\\PRODUCT.md"
+        }
+      ],
+      "operation": "core_text_read",
+      "params": {
+        "limit": 30,
+        "offset": 0,
+        "path": "F:\\HT_workspace\\ida_ws\\FD_ubuntu\\PRODUCT.md"
+      },
+      "result": {
+        "cut_lines": [],
+        "encoding": "utf8",
+        "file_size": 754,
+        "lines": 7,
+        "more": false,
+        "offset": 0,
+        "path": "F:\\HT_workspace\\ida_ws\\FD_ubuntu\\PRODUCT.md",
+        "replaced_sequences": 0,
+        "text": "# FD Ubuntu\n\nIndependent Ubuntu 22.04 x86_64 desktop adaptation of FD 1.9.8.5. It reuses the verified Rust protocol, firmware, parameters, recording and worker implementation from the Windows reconstruction as a copied baseline. It never launches FD.exe, Python or Wine.\n\nScope: SCServo, PWM and Modbus; serial discovery; movement and feedback; eight plots and CSV; parameter files; firmware; Chinese and English. The three working pages remain Debug, Programming and Firmware. Hardware compatibility remains subject to physical-device validation.\n\nBoundary: all source, dependencies, Linux settings, build caches and packages are separate from FD_rust, FD_python and FD1985-250729. Windows sources and executables are read-only references in this task.\n",
+        "total_lines": 7
+      },
+      "subject": {
+        "kind": "text",
+        "name": "PRODUCT.md",
+        "sha256": "030979025c4b9421ed9355141d06bf8f44771421b1500d56e3ccf1c1dc695840"
+      },
+      "summary": "PRODUCT.md: lines 1–7 of 7 (UTF-8)."
+    }
+  ],
+  "unknowns": [
+    {
+      "domain": "acceptance",
+      "evidence_against": [],
+      "evidence_for": [],
+      "id": "unk_a0bd540e16a8132e",
+      "probes": [
+        "Perform paired original/Ubuntu workflows under matching state with approved physical devices and retained wire and device outcome evidence.",
+        "Repeat platform checks on Wayland and other supported machines; record every tested model and adapter.",
+        "Do not replace physical outcomes or full behavior coverage with the emulated UART, 218 resource count, static analysis, unit tests or historical ship verdicts."
+      ],
+      "question": "Does final Ubuntu ELF 5b1d587b... match every original FD.exe behavior and work with physical USB adapters, all servo models, actual motion, firmware/recovery, vendor services, Wayland and other hosts?",
+      "revision": 1,
+      "severity": "high",
+      "status": "open"
+    }
+  ],
+  "version": 1
+}

@@ -1,0 +1,520 @@
+ACTION ["sleep", 2]
+ACTION ["activate"]
+ACTION ["resize", 1180, 820]
+ACTION ["click", 30, 74]
+ACTION ["click", 60, 160]
+ACTION ["sleep", 5]
+ACTION ["click", 80, 227]
+ACTION ["click", 291, 107]
+ACTION ["field", 550, 178, "ID"]
+ACTION ["click", 230, 254]
+ACTION ["shot", "51-final-id-register"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+BO /devittys4
+
+下
+
+/dewttys4
+
+出 新
+
+波 特 率
+
+115200
+
+y
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+Scservo
+
+关闭 。 简体 中 文
+
+Y
+
+HAMAR
+
+-
+
+et (BW) mene
+
+ID
+
+1
+
+9
+
+谈 取 参数 保存 参数 MASK EHD
+
+恢复 参数 。。 中 位 校准
+
+STEER
+
+设备 内 备份 编辑 默认 参数 筛选 ID
+
+停止
+
+设备 状态 通信 正常 (0x00)
+
+地 址
+
+名 称
+
+值
+
+默认
+
+大 小
+
+区 域
+
+权限
+
+范围
+
+[sszsl
+
+2 STS3040
+
+8
+
+ID
+
+1
+
+0
+
+1
+
+EPROM ik
+
+0
+
+253
+
+3 33(FT22)
+
+SID
+
+1
+
+写 入 并 回 读
+
+4 SM29BLMD
+
+9 SCS215
+
+ID 1.STS3215
+
+国 件 3.0
+
+型 号 93
+
+字 节 序 0
+
+乞 选 设备 用 于 同步 写 。
+
+更 新 型 号 配置
+
+导入 离线 配置
+
+使 用 当前 目录 配置
+
+使 用 组 存 配置
+
+选中 ID:1 离线 | TX 240B/RX 429B.45565 hs
+ACTION ["mark", "id-collision"]
+ACTION ["field", 270, 295, "2"]
+ACTION ["sleep", 1]
+ACTION ["assert_no_write", "id-collision"]
+PASS no write id-collision
+ACTION ["shot", "52-id-collision-no-write"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+BO /devittys4
+
+下
+
+/dewttys4
+
+出 新
+
+波 特 率
+
+115200
+
+y
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+Scservo
+
+关闭 。 简体 中 文
+
+Y
+
+HAMAR
+
+-
+
+et (BW) mene
+
+ID
+
+1
+
+9
+
+谈 取 参数 保存 参数 MASK EHD
+
+恢复 参数 。。 中 位 校准
+
+STEER
+
+设备 内 备份 编辑 默认 参数 筛选 ID
+
+停止
+
+设备 状态 通信 正常 (0x00)
+
+地 址
+
+名 称
+
+值
+
+默认
+
+大 小
+
+区 域
+
+权限
+
+范围
+
+[sszsl
+
+2 STS3040
+
+B
+
+ID
+
+1
+
+0
+
+1
+
+EPROM ik
+
+0
+
+253
+
+3 3.3(FT22)
+
+so (2) saxae
+
+4 SM29BLMD
+
+9 SCS215
+
+ID 1.STS3215
+
+国 件 3.0
+
+型 号 93
+
+字 节 序 0
+
+乞 选 设备 用 于 同步 写 。
+
+更 新 型 号 配置
+
+导入 离线 配置
+
+使 用 当前 目录 配置
+
+使 用 组 存 配置
+
+选中 ID:1 离线 | TX 240B/RX 429B.45565 hs
+
+总 线 已 经 存在 此 ID。 请 选择 其 他 ID。
+
+* 错误 详情
+ACTION ["field", 550, 178, "56"]
+ACTION ["click", 230, 254]
+ACTION ["mark", "read-only"]
+ACTION ["field", 350, 295, "222"]
+ACTION ["click", 420, 295]
+ACTION ["sleep", 1]
+ACTION ["assert_no_write", "read-only"]
+PASS no write read-only
+ACTION ["shot", "53-readonly-disabled"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+BO /devittys4
+
+下
+
+/dewttys4
+
+出 新
+
+波 特 率
+
+115200
+
+y
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+Scservo
+
+关闭 。 简体 中 文
+
+Y
+
+HAMAR
+
+-
+
+et (BW) mene
+
+ID
+
+1
+
+9
+
+谈 取 参数 保存 参数 MASK EHD
+
+恢复 参数 。。 中 位 校准
+
+STEER
+
+设备 内 备份 编辑 默认 参数 筛选 56
+
+停止
+
+设备 状态 通信 正常 (0x00)
+
+地 址
+
+名 称
+
+值
+
+默认
+
+大 小
+
+区 域
+
+权限
+
+范围
+
+[sszsl
+
+2 STS3040
+
+国
+
+当前 位 置 2047
+
+0
+
+2
+
+SRAM
+
+RR
+
+—
+
+_
+
+3 3.3(FT22)
+
+56: 当前 位 置
+
+2047
+
+写 入 并 回 读
+
+4 SM29BLMD
+
+此 项 不 允许 普通 写 入 。
+
+9 SCS215
+
+ID 1.STS3215
+
+国 件 3.0
+
+型 号 93
+
+字 节 序 0
+
+乞 选 设备 用 于 同步 写 。
+
+更 新 型 号 配置
+
+导入 离线 配置
+
+使 用 当前 目录 配置
+
+使 用 组 存 配置
+
+选中 ID:1 离线 | TX 240B/RX 429B.45565 hs
+
+总 线 已 经 存在 此 ID。 请 选择 其 他 ID。
+
+* 错误 详情
+ACTION ["mark", "filter-enter-final"]
+ACTION ["field", 550, 178, "13"]
+ACTION ["assert_no_write", "filter-enter-final"]
+PASS no write filter-enter-final
+ACTION ["click", 230, 254]
+ACTION ["shot", "54-writable-parameter-selected"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+BO /devittys4
+
+下
+
+/dewttys4
+
+出 新
+
+波 特 率
+
+115200
+
+y
+
+115200
+
+无 核验
+
+超时 ms
+
+100
+
+Scservo
+
+关闭 。 简体 中 文
+
+Y
+
+HAMAR
+
+-
+
+et (BW) mene
+
+ID
+
+1
+
+9
+
+谈 取 参数 保存 参数 MASK EHD
+
+恢复 参数 。。 中 位 校准
+
+STEER
+
+设备 内 备份 编辑 默认 参数 筛选 13
+
+停止
+
+设备 状态 通信 正常 (0x00)
+
+地 址
+
+名 称
+
+值
+
+默认
+
+大 小
+
+区 域
+
+权限
+
+范围
+
+[sszsl
+
+2 STS3040
+
+(3) awaste a0
+
+80
+
+1
+
+EPROM ik
+
+0
+
+100
+
+3 3.3(FT22)
+
+13: 最 高 温度 上 限 80
+
+写 入 并 回 读
+
+4 SM29BLMD
+
+9 SCS215
+
+ID 1.STS3215
+
+国 件 3.0
+
+型 号 93
+
+字 节 序 0
+
+乞 选 设备 用 于 同步 写 。
+
+更 新 型 号 配置
+
+导入 离线 配置
+
+使 用 当前 目录 配置
+
+使 用 组 存 配置
+
+选中 ID:1 离线 | TX 240B/RX 429B.45565 hs
+
+总 线 已 经 存在 此 ID。 请 选择 其 他 ID。
+
+* 错误 详情

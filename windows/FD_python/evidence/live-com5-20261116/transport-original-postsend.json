@@ -1,0 +1,17 @@
+{
+  "original_sha256": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
+  "scservo_vtable_address": "0x455A14",
+  "entries": [
+    "0x416170",
+    "0x416150",
+    "0x416130",
+    "0x416190",
+    "0x401000"
+  ],
+  "post_send_slot": "0x401000",
+  "post_send_bytes": "c3cccccccccccccc",
+  "flush_imports": [
+    "FlushFileBuffers",
+    "OleFlushClipboard"
+  ]
+}

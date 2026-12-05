@@ -1,0 +1,23 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 148
+面 Foubuntu
+
+FD Ubuntu — FT SCServo Debug 1.9.8.5
+
+通信 设置
+
+设备 内 备
+确认 设备 操作
+meena yhomeyFdtest/ 原 版 布局 参数 xdat
+1 STS3215 将 写 入 设备 参数 2 段
+2 sTs3040 取消 。 确认 执行
+
+3 3.3(FT22)
+
+ 
+
+ 
+
+SM29BLMD
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 103688 B .42844 hs

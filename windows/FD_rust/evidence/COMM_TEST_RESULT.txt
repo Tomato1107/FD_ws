@@ -1,0 +1,22 @@
+COMMUNICATION TEST MODULE COMPLETE (2026-11-15)
+
+New source only: src/communication.rs. Parent must add mod communication; and wire the scheduler/UI. No other source files edited.
+
+Public API:
+Stats: Clone + Debug + Default
+{id:u8,successes:u64,failures:u64,last_us:u128,average_us:f64,kbps:f64}
+compatible(selected:&Device,candidate:&Device)->bool
+probe(bus:&mut Bus,device:&Device,stats:&mut Stats)->Result<(),String>
+test_step(bus:&mut Bus,selected:&Device,device:&Device,stats:&mut Stats)->Result<(),String>
+
+Use test_step for the group test. It applies selected.debug.feedback_start/end to every compatible candidate, exactly as 0x410D60. probe uses the target's own range and is only a convenience for a single-device test. Caller owns protocol, per-ID Stats storage, group iteration, cancellation, and UI. Do not propagate one member Err with ? from the whole scheduling loop: its stats have already been updated, so keep testing the next member. Validation errors before I/O do not increment counters.
+
+Compatible compares identity[0] firmware major, identity[3] model major, identity[2] endian only. Firmware and model minor versions are ignored. Original did not compare record protocol byte; parent should choose the selected protocol once for the group, not silently switch per-member protocols.
+
+SC/PWM read selected configured start/count without the debug-display 17-byte clamp. Modbus always reads256 count10. Original throughput still uses selected configured_count+14 even for Modbus: floor(8_000_000*(configured_count+14)/elapsed_us)/1000, decimal kbit/s. Rust preserves that estimate, uses u128 to avoid overflow and clamps a zero elapsed denominator to1. Failed reads set kbps0. This is not actual UART utilization.
+
+Original per-cycle output shows ID,last elapsed microseconds,cumulative failure count,kbit/s. It has no mean/min/max or success counter. Rust adds success count and running mean of ALL attempted reads, including failures. Never label the mean as success-only or the original displayed value.
+
+Evidence: original functions0x410D60 (group/read/timer),0x410B90 (successful result/formula),0x410C80 (failure counter/rate0),0x40FA50 (display and clear this cycle's accumulated output). Docs: docs/COMMUNICATION.md.
+
+Validation: 5/5 isolated tests passed using actual communication.rs with scripted Bus/Device test types, no serial hardware or network. Tests cover original integer truncation, failure count and mean, zero timer resolution, compatible group/minor versions, selected range, fixed Modbus range, timeout followed by success, invalid group/range with no I/O, single-device probe. Harness: evidence/communication-check/check.rs. This is a unit/contract test, NOT original machine-code or real UART acceptance. Full application compilation remains parent responsibility.

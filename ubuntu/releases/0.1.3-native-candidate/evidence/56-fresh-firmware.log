@@ -1,0 +1,132 @@
+ACTION ["mark", "013-fresh-firmware"]
+ACTION ["click", 525, 444]
+ACTION ["sleep", 2]
+ACTION ["assert_kind", "013-fresh-firmware", "firmware"]
+PASS fresh wire events firmware 4
+ACTION ["assert_firmware", "/home/fdtest/firmware.bin"]
+PASS actual firmware bytes 128
+ACTION ["shot", "115-013-fresh-firmware-complete"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+ 
+
+ 
+
+ 
+
+调试 编程 升级
+通信 测试
+
+ID ah FR WARE os 平均 hs kbits
+TX0B/RX0B- 失 败 0
+
+测试 清除
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID we
+1 SrS3215
+2 STS3040
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+语言
+简体 中 文 a
+
+ 
+
+固件 升级
+
+ 
+
+在 线 检测 打开 固件 升级 固件
+
+ 
+
+ 
+
+ 
+
+设置 ”传输 完成 ; 重新 搜索 并 核验 设备 版 本 离线 | TXOB/RXOB-Ops
+ACTION ["click", 174, 301]
+ACTION ["sleep", 4]
+ACTION ["click", 105, 420]
+ACTION ["sleep", 0.5]
+ACTION ["click", 925, 711]
+ACTION ["sleep", 1]
+ACTION ["click", 440, 321]
+ACTION ["key", "ctrl+l"]
+ACTION ["paste", "/home/fdtest/native-cancel.bin"]
+ACTION ["key", "Return"]
+ACTION ["sleep", 1]
+ACTION ["shot", "116-013-cancel-file-loaded"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+ 
+
+ 
+
+ 
+
+调试 编程
+通信 测试
+
+ID 成 功 ”失败 ”响应 1s FH] ps kbit/s
+TX0B/RX0B- 失 败 0
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID we
+2 STS3040
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+语言
+简体 中 文 a
+
+ 
+
+ 
+
+ 
+
+清除
+固件 升级
+home/fdtest/native canceLbin
+Bus - 32768 $45 -0x0000
+@-op
+在 线 检测 打开 固件 升级 固件
+
+ 
+
+设置 ”固件 已 载 和 入， 请 核对 型 号 后 升级 离线 | TX 0B/RX0B.0hs

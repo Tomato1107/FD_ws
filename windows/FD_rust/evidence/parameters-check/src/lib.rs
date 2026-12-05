@@ -1,0 +1,12 @@
+#[path = "../../../src/protocol.rs"]
+pub mod protocol;
+#[path = "../../../src/firmware.rs"]
+pub mod firmware;
+#[path = "../../../src/catalog.rs"]
+pub mod catalog;
+#[path = "../../../src/formats.rs"]
+pub mod formats;
+#[path = "../../../src/device.rs"]
+pub mod device;
+#[path = "../../../src/parameters.rs"]
+pub mod parameters;

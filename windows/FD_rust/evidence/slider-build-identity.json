@@ -1,0 +1,13 @@
+{
+  "path": "F:/HT_workspace/ida_ws/FD_rust/target/release/FD_rust.exe",
+  "bytes": 1701888,
+  "sha256": "2e36e092a26215b89abfc90a9009bd1e77f6cad05716574e300d09efb0af0681",
+  "mtime_utc": "2026-11-16T07:31:00.280004+00:00",
+  "sources": {
+    "FD_rust\\src\\native.rs": "137df7eb0130b8c05a1749187b1858aff2519e678381c79c08f39514c33b7140",
+    "FD_rust\\src\\worker.rs": "60ba70b18266c9ae73e63a04dc52fbd705fe2386b7f718f23a3ba7c9a30c54a4",
+    "FD_rust\\src\\protocol.rs": "00b554d941f126c25207df3a86d580d260dca5d0e7a10f9c856be4f56dc613bf",
+    "FD_rust\\build.ps1": "93642b75db3065ab395d7146206b173d6d054572a6930905c3acbfd8602a77f6"
+  },
+  "workspace_alias_path": "/home/uce27b180/workspace/FD_rust/target/release/FD_rust.exe"
+}

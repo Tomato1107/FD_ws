@@ -1,0 +1,26 @@
+test_auto_scan_restores_protocol_on_failure (FD_python.tests.test_data.DataTests.test_auto_scan_restores_protocol_on_failure) ... ok
+test_cache_sources_and_all_files_validated_before_import (FD_python.tests.test_data.DataTests.test_cache_sources_and_all_files_validated_before_import) ... ok
+test_catalog_rejects_invalid_and_disambiguates_endian (FD_python.tests.test_data.DataTests.test_catalog_rejects_invalid_and_disambiguates_endian) ... ok
+test_communication_original_rate_and_failure (FD_python.tests.test_data.DataTests.test_communication_original_rate_and_failure) ... ok
+test_config_validation_precedes_replace (FD_python.tests.test_data.DataTests.test_config_validation_precedes_replace) ... ok
+test_feedback_fields_and_csv_units (FD_python.tests.test_data.DataTests.test_feedback_fields_and_csv_units) ... ok
+test_full_parameter_reads_update_response_and_packet_status (FD_python.tests.test_data.DataTests.test_full_parameter_reads_update_response_and_packet_status) ... ok
+test_hex_vectors_and_firmware_modes (FD_python.tests.test_data.DataTests.test_hex_vectors_and_firmware_modes) ... ok
+test_identity_and_motion_golden_vectors (FD_python.tests.test_data.DataTests.test_identity_and_motion_golden_vectors) ... ok
+test_identity_guard_and_timeout_restore_on_failure (FD_python.tests.test_data.DataTests.test_identity_guard_and_timeout_restore_on_failure) ... ok
+test_import_all_protocols_preserves_id_and_factory_unlock (FD_python.tests.test_data.DataTests.test_import_all_protocols_preserves_id_and_factory_unlock) ... ok
+test_internal_operations_original_codes_and_restore_timeout (FD_python.tests.test_data.DataTests.test_internal_operations_original_codes_and_restore_timeout) ... ok
+test_invalid_last_segment_prevents_all_io (FD_python.tests.test_data.DataTests.test_invalid_last_segment_prevents_all_io) ... ok
+test_online_envelopes_and_rejection (FD_python.tests.test_data.DataTests.test_online_envelopes_and_rejection) ... ok
+test_online_strict_base64_and_timestamp (FD_python.tests.test_data.DataTests.test_online_strict_base64_and_timestamp) ... ok
+test_parameter_golden_files_and_roundtrip (FD_python.tests.test_data.DataTests.test_parameter_golden_files_and_roundtrip) ... ok
+test_parameter_invalid_data (FD_python.tests.test_data.DataTests.test_parameter_invalid_data) ... ok
+test_recording_resume_and_gbk_header (FD_python.tests.test_data.DataTests.test_recording_resume_and_gbk_header) ... ok
+test_signed_values_and_limits (FD_python.tests.test_data.DataTests.test_signed_values_and_limits) ... ok
+test_six_complete_original_tables (FD_python.tests.test_data.DataTests.test_six_complete_original_tables) ... ok
+test_write_permissions_new_id_and_baud (FD_python.tests.test_data.DataTests.test_write_permissions_new_id_and_baud) ... ok
+
+----------------------------------------------------------------------
+Ran 21 tests in 0.081s
+
+OK

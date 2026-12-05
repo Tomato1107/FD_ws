@@ -1,0 +1,20 @@
+{
+  "meta": null,
+  "content": [
+    {
+      "type": "text",
+      "text": "{\"result\":{\"path\":\"F:\\\\HT_workspace\\\\ida_ws\\\\FD_rust\\\\evidence\\\\rea-final-bundle.json\",\"bytes\":15587,\"records\":3,\"unknowns\":0}}",
+      "annotations": null,
+      "meta": null
+    }
+  ],
+  "structuredContent": {
+    "result": {
+      "path": "F:\\HT_workspace\\ida_ws\\FD_rust\\evidence\\rea-final-bundle.json",
+      "bytes": 15587,
+      "records": 3,
+      "unknowns": 0
+    }
+  },
+  "isError": false
+}

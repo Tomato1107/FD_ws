@@ -1,0 +1,21 @@
+{
+  "date": "2026-11-16",
+  "tests": {
+    "rust_worker": 19,
+    "python_worker": 25,
+    "rust_native_scripted": 1,
+    "python_native_scripted": 1
+  },
+  "real_hardware": false,
+  "desktop_automation": false,
+  "frida": false,
+  "release_rebuilt": false,
+  "source_sha256": {
+    "FD_rust/src/worker.rs": "60ba70b18266c9ae73e63a04dc52fbd705fe2386b7f718f23a3ba7c9a30c54a4",
+    "FD_rust/src/native.rs": "0491742e1090280d00ac335f0136d968fc60bc913d211c16151ba910b1fec0bc",
+    "FD_python/worker.py": "8acb99fff38447a33e80a24f86b8274c2a4ca1686cf40be67dd525270ace3554",
+    "FD_python/native.py": "ce6c15bb8a4ac9cd9654bc823a4faf48dde8abdedf3ea92ea8b439970bc676ac",
+    "FD_python/tests/test_worker.py": "1f376032348ac0075d7d5b19c8933db32d24d0982c6ad9ea52bf5dc442256332",
+    "FD_python/tests/test_native.py": "50473dddeca8a1c1920102c1d2d88bcee91b01bc5e58ac847eb31634f1eaeebe"
+  }
+}

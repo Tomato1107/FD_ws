@@ -1,0 +1,14 @@
+Python data/backend implementation complete, 2026-11-15.
+
+Owned files: catalog.py, formats.py, device.py, parameters.py, config_store.py, recording.py, communication.py; tests/test_data.py; docs/PY_DATA_API.md.
+
+No Rust binary invocation or subprocess. All seven modules operate independently in Python. Actual protocol.py and firmware.py enum and Bus APIs aligned. Shared worker integration was exercised through test discovery while its agent's tests were present: 56 tests passed before four additional data cases were added. Current focused data suite: 21/21 passed; output in evidence/data-tests.txt.
+
+Coverage: six original GBK catalogs and all model/profile/register counts; signed register conversions and byte order; all original firmware and parameter file extensions; strict HEX checks/limits/stable overlap ordering; XDAT/MDAT headers and identity; bounded Base64 envelopes and timestamp parsing; three protocol identity/feedback/motion; automatic scanner fallback; torque/calibration/restore/backup; parameter read/save/import/single-write and permission checks; identity recheck before writes, ID migration for re-lock, serial timeout restoration and partial-write errors; independent config cache with prior validation and backup; GBK append/resume CSV; communication grouping and original truncated rate formula.
+
+Behavior preserved from current Rust unless noted: Python JSON now explicitly rejects NaN/Infinity, Base64 noncanonical padding/trailing bits, and noninteger timestamps. Cache location is FD_python rather than FD_rust; Source has EMBEDDED/CACHE/CURRENT_DIRECTORY and CACHED/LOCAL aliases. Python timeout-restoration errors are retained even if the parameter operation also failed. No hardware writes, online server fetches or UI screenshots performed by this agent.
+
+Focused verification command from workspace: python -m unittest FD_python.tests.test_data -v
+All-source integration command: python -m unittest discover -s FD_python/tests -v
+Final integrated discovery after the four additional data cases: 60/60 passed in0.180s, evidence/data-integration-tests.txt.
+Follow-up cache/poll completed2026-11-15: both Rust/Python cache semantics now match retained original temp root/HKCU dates/doubleGET/server filename/partial overall success; read_poll helpers match original region order and partial principal-success gate. Detailed evidence in CONFIG_CACHE_STATUS.txt and cache-poll-result.json. Full test run after worker integration: Python83 passed and Rust82 passed. Release must rebuild. No native UI edited. See docs/ORIGINAL_CONFIG_CACHE.md and ORIGINAL_PARAMETER_POLL.md for remaining unverified boundaries and deliberate bundled fallback.

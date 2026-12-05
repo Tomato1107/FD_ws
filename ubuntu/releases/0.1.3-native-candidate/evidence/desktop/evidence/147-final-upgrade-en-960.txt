@@ -1,0 +1,76 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 131
+Com Settings
+Com /dewtbysa v
+BaudR 115200 Y
+bpaiy NONE ¥
+TimeOut 100
+
+Close
+
+ 
+
+Servo List
+Search
+
+ 
+
+ID Model
+
+ 
+
+Debug Programming
+
+ 
+
+‘Communication test
+ID OK Fail = us. Mean ps kbit/s.
+
+‘TX 6038 B /RX 18537 B - Failures O
+
+Test
+
+Clear
+
+ 
+
+2 sTs3040
+
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language
+English a
+
+ 
+
+ 
+
+ 
+
+Firmware update
+
+ 
+
+Online
+
+‘Open
+
+Upgrade
+
+ 
+
+ 
+
+Settings Select ID:1 Offline
+
+‘TX 6038 B /RX 18537 B- 43248 ps

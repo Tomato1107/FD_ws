@@ -1,0 +1,109 @@
+ACTION ["mark", "final-calibration-cancel"]
+ACTION ["key", "Escape"]
+ACTION ["assert_no_write", "final-calibration-cancel"]
+PASS no write final-calibration-cancel
+ACTION ["click", 770, 94]
+ACTION ["mark", "final-calibration-apply"]
+ACTION ["click", 587, 444]
+ACTION ["sleep", 0.6]
+ACTION ["shot", "187-final-calibration-sent"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 154
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ait ‘i HB
+端口 号 jdewtbys4 v
+这 二 115200 了 RP BASE HRA tre
+warty = NONE 了 a a a ee
+fm 100 5 bp 1 EPROM aR
+关闭
+se
+am
+10 ae
+2 STS3040
+3 3.3(FT22)
+4 sM29BLvD
+9 scs215
+as
+fates Y
+
+ 
+
+ 
+
+设置 ”中 位 校准 指 兮 已 发 送 离线
+
+TX 34702 B/RX 103688 B .42844 hs
+
+通信 正常 (0x00)
+ACTION ["click", 660, 94]
+ACTION ["shot", "188-final-restore-confirm"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 156
+通信 设置
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+调试 编程 升级
+端 D 号 Mevityst v
+wee 115200 二 保存 参数 RASH 在 线 载 入 恢复 参数 中 位 校准
+waety NONE 了 了 地 址 AR 值 ae ee
+ay 100 51 PROM ee
+关闭
+舵 机 搜索
+搜索
+oes 确认 设备 操作
+[srssz15] 恢复 设备 参数 可 能 改变 |D 和 波 特 率 。 完 成 后 需 重 新 搜索 。
+2 sTs3040 取消 ATT
+3 3.3(FT22)
+4 sw298LMD
+9 scsots
+we
+简体 中 文 v
+
+设置 ”中 位 校准 指 兮 已 发 送 离线
+
+ 
+
+ 
+
+ 
+
+TX 34702B/RX 103688 B .42844 hs
+
+通信 正常 (0x00)
+
+筛选
+
+编辑 默认 参数
+设备 内 备份

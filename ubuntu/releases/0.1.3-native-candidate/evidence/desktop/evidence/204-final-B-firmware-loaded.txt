@@ -1,0 +1,70 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 132
+‘Com Settings
+
+com /dewtbys4 ¥
+BaudR 115200 ¥
+DPaity NONE ¥
+Timeout 100
+
+Close
+
+ 
+
+Servo List
+
+Search
+
+ 
+
+ID Model
+
+2 sTs3040
+
+3 33(FT22)
+4 SM29BLMD
+9 SCS215
+
+ 
+
+Debug Programming Upgrade
+
+‘Communication test
+
+ 
+
+ID OK Fail 上 由 Mean ps bits.
+TX0B/RX0B-FailuresO
+
+ 
+
+ 
+
+ 
+
+ 
+
+Language
+
+ 
+
+English 内
+
+ 
+
+ 
+
+ 
+
+Test Clear
+Firmware update
+/home/fdtest/Firmware.bin
+Bus- 128 bytes -0x0000
+@-op
+Online Open Upgrade
+
+ 
+
+ 
+
+Settings Firmware loaded; verify the model before upgrading Offline | TX0B/RXOB-Oys

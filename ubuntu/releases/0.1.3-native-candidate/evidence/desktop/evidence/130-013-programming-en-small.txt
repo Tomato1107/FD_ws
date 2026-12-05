@@ -1,0 +1,52 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 153
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+—_ om na
+mom — /dev/ttys4
+wee 1152007 eek MAK aN 恢复 参 数 。。 中 位 校准
+位 ONE 了 地 由。 内 存 表 值 。 区域。 读 写 通信 正常 (0x00)
+超时 。 100 0 国人 版 村 2000 ”INFO 。 只 读
+关闭 1 人 BR 版 本 号 2005 INFO. BA
+2 。。 国 伯 发布 日 期 年 2026 。 INFO RR 司
+般 机 搜索 一 | | 3 固件 发 布 B 期 B) 12 INFO RR
+fd 10D 4 EPROM 计时 Pcs
+11 aha 2 EPROM RE seater
+型 号 12 SIEREBY 500 EPROM 3k 设备 内 备份
+| | | 93 Rv 0 EPROM ik
+0 14 最 大 角度 限制 。 0 EPROM RE
+3 3.3(FT22) 15 位 置 校正 0 EPROM j<5
+[Sa 16 运行 模式 0 EPROM RE
+9 scs215 17 位 置 环 P 比例 系数 32 EPROM it
+18 位 置 环 D 微分 系数 0 EPROM j<5
+19 aR RAK 0 EPROM RE
+20 SRBEERP LOB 32 EPROM ie
+_ 21 。。 速 席 环 | 积 分 系数 0 EPROM RE
+简体 中 文 人 128 Benfica 0 SRAM 。 读 写 ar
+129 OBER 0 SRAM 。 读 写
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+设置 ”选中 D:4 离线 | TX 23832B/RX 66549B.43104 hs

@@ -1,0 +1,7 @@
+{
+  "date": "2026-11-15",
+  "tests_passed": 2,
+  "tests_failed": 0,
+  "scope": "actual offscreen GDI pixels, system colors, inverse text, no extra border, state restoration, progress percentage arithmetic",
+  "not_tested": ["desktop screenshot comparison", "hardware upgrade", "whole-app equivalence"]
+}

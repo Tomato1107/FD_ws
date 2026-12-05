@@ -1,0 +1,11 @@
+**/target/
+**/build/
+**/__pycache__/
+**/.pytest_cache/
+**/.venv/
+**/*.pyc
+**/*.pdb
+**/.env
+**/.env.*
+**/id_ed25519
+**/id_rsa

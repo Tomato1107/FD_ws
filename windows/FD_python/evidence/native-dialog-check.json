@@ -1,0 +1,32 @@
+[
+  {
+    "english": false,
+    "controls": 109,
+    "window": [
+      931,
+      727
+    ],
+    "client": [
+      0,
+      0,
+      915,
+      688
+    ],
+    "evidence": "Real hidden Win32 controls; no screenshot or hardware acceptance"
+  },
+  {
+    "english": true,
+    "controls": 109,
+    "window": [
+      931,
+      727
+    ],
+    "client": [
+      0,
+      0,
+      915,
+      688
+    ],
+    "evidence": "Real hidden Win32 controls; no screenshot or hardware acceptance"
+  }
+]

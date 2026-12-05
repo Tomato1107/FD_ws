@@ -1,0 +1,58 @@
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 157
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+设备 状态 详情 we Hu
+sR eam 出 流 . 过载- 其 他 玫 障 0xFP)
+wee 115200 保存 参数 mash RA ee
+pant = NONE 了 地 址 。 内 存 表 RE
+jest 100 (zinta 2500 seam ik
+关闭
+sem
+搜索
+ID 型 号
+2 STS3040
+3 3.3(FT22)
+4 sMz9BLVD
+9 scs215
+we
+简体 中 文 ~
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+通信 正常 (0x00)
+
+56
+
+编辑 默认 参数
+设备 内 备份
+范围 一 … 一
+默认 0
+
+56: 当前 位 置
+
+ 
+
+设置 ”选中 D:1 离线 | TX 34702 B/RX 103688B .42844 hs

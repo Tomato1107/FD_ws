@@ -1,0 +1,228 @@
+ACTION ["click", 125, 405]
+ACTION ["sleep", 1]
+ACTION ["mark", "native-motion"]
+ACTION ["field", 565, 561, "2345"]
+ACTION ["sleep", 0.5]
+ACTION ["assert_write", "native-motion", {"id": 1, "address": 41}]
+PASS actual wire write {'id': 1, 'address': 41}
+ACTION ["assert_state", 1, "target", 2345]
+PASS peer state [1, 'target', 2345]
+ACTION ["shot", "64-native-motion-feedback"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 123
+Detected 22 diacritics
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+@SSe@ ke | z #
+PaRERGE © 29 88 ao
+pines °
+a 5
+gaaae sdf
+. hoz
+pois
+z .
+£0 g -
+rt,
+§ 5 ie
+“Vueetbttes. 4
+oo? BE ,
+mo
+eigg a Beer i
+a 一 =
+
+ 
+
+ 
+
+ 
+
+ 
+
+设 杆 ”运动 指令 已 发 送 离线 | TX 6868/RX 1677B- 39528 ys
+ACTION ["click", 446, 36]
+ACTION ["sleep", 1]
+ACTION ["shot", "65-native-populated-programming"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 151
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+a = om
+端口 号 jdewtbys4 v
+
+wee 115200 SRE msm HRA
+
+warty = NONE 下 ok era 值 ce Re
+
+100 0 固件 主 版 本 号 3 EPROM Rit
+
+1 mR = «0 EPROM.
+
+a 3 femEHRS «= 9 CEPROM aR
+
+4 == «3 EPROM: BRA
+
+5 ID 1 EPROM 读 写
+
+=a 6 波 特 率 4 EPROM i=
+
+7 预 留 地 址 0 EPROM 读 写
+
+we 8 (ERAN 1 EPROM GRE
+
+a er EPROM 读 写
+
+[ssss] ee a 0。 EpROM 读 写
+
+2 STS3040 13 。。 最 高 浊 度 上 限 。。 80。 EPROM RE
+
+Seize 14 RAGE 80 EPROM RE
+
+4 SMZSBLMD. 15 HEAR = 40 EPROM. GR
+
+8 Scs2ts 16 RAHBE 1000 EPROM aR
+
+18 相位 0 EPROM j<&
+
+19 oma 37 EPROM aR
+
+20 。 ED 报警 条 件 37 EPROM aR
+
+21 Pe 32 EPROM RS
+
+22 aos 32. EPROM GR
+
+a 23 1 积分 系数 0 EPROM 恋 写
+
+id < 24 UNE 0 EPROM. kt
+
+ 
+
+ 
+
+通信 正常 (0x00)
+
+编辑 默认 参数
+设备 内 备份
+
+ 
+
+设置 ”运动 指令 已 发 送 离线
+
+TX1086B/RX 2827B.48871hs
+ACTION ["click", 571, 36]
+ACTION ["controls", {"drop_every": 3}]
+ACTION ["click", 984, 375]
+ACTION ["sleep", 2]
+ACTION ["click", 984, 375]
+ACTION ["controls", {}]
+ACTION ["shot", "66-native-communication-results"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 148
+ 
+
+ 
+
+ 
+
+调试 编程
+通信 测试
+
+ 
+
+ID 成 功 ”失败 ”响应 Ms 平均 hs kbit/s
+1 15 8 112398 551099 0.00
+
+2 1 了 42756 53120.0 5.80
+‘TX 3006 B/RX 9757 B - ERK 15
+
+清除
+
+ 
+
+ 
+
+ 
+
+ 
+
+ 
+
+端 D 号 /devttys4 Y
+波 竺 率 115200
+位 NONE 了
+
+jeep 100
+关闭
+舵 机 搜索
+搜索
+ID we
+2 STS3040
+3 3.3(Fr22)
+4 SM29BLMD
+9 scs21s
+语言
+简体 中 文 a
+
+固件 升级
+
+ 
+
+@-of
+
+ 
+
+ 
+
+在 线 检测
+
+打开 固件
+
+升级 固件
+
+ 
+
+设置 ”通信 测试 已 停止 离线 TX 3006 B/RX 9757 B- 112398 ys

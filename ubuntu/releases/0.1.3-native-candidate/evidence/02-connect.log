@@ -1,0 +1,179 @@
+ACTION ["activate"]
+ACTION ["resize", 1180, 820]
+ACTION ["sleep", 1]
+ACTION ["click", 32, 74]
+ACTION ["sleep", 1]
+ACTION ["click", 60, 160]
+ACTION ["sleep", 5]
+ACTION ["shot", "03-search-results"]
+Warning: Invalid resolution 0 dpi. Using 70 instead.
+Estimating resolution as 129
+Port
+
+ydevptso
+
+下
+
+/dewptso
+
+Refresh
+
+Baud
+
+115200 v
+
+115200
+
+None
+
+Timeout ms
+
+100 ScServo
+
+v
+
+‘Open
+
+English
+
+Devices
+
+Firmware
+
+(Bebig]) Parameters
+
+ID
+
+1
+
+一
+
+9
+
+Search devices
+
+© Normal write
+
+‘Syne write
+
+Deferred write Execute deferred
+
+Torque enable
+
+Target position
+
+2047 Acceleration
+
+0
+
+Speed
+
+0
+
+Torque
+
+0
+
+Write target
+
+Stop
+
+2047
+
+Oo
+
+Target
+
+‘Open a serial port and search,
+
+Live Feedback Sample interval ms
+
+50
+
+Write acknowledgement
+
+Checked devices receive sync
+
+Y Position 一
+
+Target — V Torque — V Speed —
+
+Current 一
+
+Temperature —
+
+Voltage —
+
+Goal speed — Moving — Status—
+
+writes.
+
+Update catalog
+
+Import offline catalogs
+
+Local catalogs
+
+Cached catalogs
+
+10
+
+Time spans
+
+10 Offsets
+
+0
+
+V Auto
+
+0
+
+4095
+
+Lower reference
+
+0
+
+Upper reference
+
+0
+
+Plot: temperature/voltage x10; position x modelscale; speed x model scale/10
+
+‘Sweep Start
+
+0
+
+End
+
+1023 ms
+
+2500
+
+Sweep
+
+‘Stop sequence
+
+step
+
+4
+
+ms
+
+20
+
+Step
+
+Data file /home/fdtest/FD_data.csv
+
+0
+
+Browse Duration s (0 unlimited)
+
+Export/record Orows Empty data file
+
+Clear plot
+
+Operation failed Offline | TXOB/RXOB-Oys
+
+Not a typewriter.

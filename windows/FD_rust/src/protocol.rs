@@ -572,9 +572,20 @@ impl Bus {
             let mut byte = [0];
             self.read_until(&mut byte, start)?;
             if previous == 255 && byte[0] == 255 {
-                let mut frame = vec![255, 255];
-                frame.resize(count + 6, 0);
-                self.read_until(&mut frame[2..], start)?;
+                let mut header = [0; 2];
+                self.read_until(&mut header, start)?;
+                if header[1] < 2 {
+                    return Err("SCServo response has an invalid length".into());
+                }
+                let mut frame = vec![255, 255, header[0], header[1]];
+                frame.resize(usize::from(header[1]) + 4, 0);
+                self.read_until(&mut frame[4..], start)?;
+                // Action has no required ACK. A valid late empty ACK can race the
+                // next read; consume it without treating it as register data.
+                if count > 0 && header[1] == 2 && parse_sc_response(&frame, id, 0)?.0 == 0 {
+                    previous = 0;
+                    continue;
+                }
                 let (status, data) = parse_sc_response(&frame, id, count)?;
                 self.last_status = status;
                 return Ok(data);

@@ -12,6 +12,11 @@ if ! command -v cargo >/dev/null; then
   export RUSTUP_HOME="$private_toolchain/rustup"
   export PATH="$CARGO_HOME/bin:$PATH"
 fi
+# User-local development headers are used when administrator installation is unavailable.
+private_pkgconfig="$HOME/.local/share/fd-ubuntu-build/sysroot/usr/lib/$(gcc -dumpmachine)/pkgconfig"
+if [[ -d "$private_pkgconfig" ]]; then
+  export PKG_CONFIG_PATH="$private_pkgconfig${PKG_CONFIG_PATH:+:$PKG_CONFIG_PATH}"
+fi
 # Keep Linux build output off Windows/NTFS and away from the Windows Rust cache.
 export CARGO_TARGET_DIR="${CARGO_TARGET_DIR:-$HOME/.cache/fd-ubuntu-build/target}"
 case "${1:-build}" in

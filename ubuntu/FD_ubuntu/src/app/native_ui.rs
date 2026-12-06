@@ -380,17 +380,24 @@ impl App {
         if self.settings.protocol != Protocol::ScServo {
             self.mode = WriteMode::Normal;
         }
+        let mut requested_torque = self.torque_state.unwrap_or(false);
         let torque = ui
             .scope_builder(egui::UiBuilder::new().max_rect(p.control(d, 1169)), |ui| {
                 if !(ready) {
                     ui.disable();
                 }
-                ui.checkbox(&mut self.torque_on, t(e, "扭矩输出", "Torque Enable"))
+                ui.add(egui::Checkbox::new(&mut requested_torque, t(e, "扭矩输出", "Torque Enable"))
+                    .indeterminate(self.torque_state.is_none()))
+                    .on_hover_text(t(e, "勾选表示设备已读回使能；横线表示状态未知。异步写需执行后生效。", "Checked means enable was read from the device; a dash means unknown. Deferred writes require Action."))
                     .changed()
             })
             .inner;
-        if torque && !self.send(Command::Torque(self.torque_on, self.mode, self.ids.clone())) {
-            self.torque_on = !self.torque_on;
+        if torque {
+            self.send(Command::Torque(
+                requested_torque,
+                self.mode,
+                self.ids.clone(),
+            ));
         }
         let slider = ui
             .scope_builder(egui::UiBuilder::new().max_rect(p.control(d, 1105)), |ui| {
@@ -717,10 +724,13 @@ impl App {
                     continue;
                 }
                 let point = egui::pos2(x, y(value));
-                if let Some(before) = previous {
-                    graph_painter.line_segment([before, point], Stroke::new(1.2, COLORS[channel]));
+                if let Some((before, prior_value)) = previous {
+                    if crate::plot_continuity::connect(channel, prior_value, value) {
+                        graph_painter
+                            .line_segment([before, point], Stroke::new(1.2, COLORS[channel]));
+                    }
                 }
-                previous = Some(point);
+                previous = Some((point, value));
             }
         }
     }
@@ -777,6 +787,7 @@ impl App {
             .as_ref()
             .map(|d| d.profile.registers.clone())
             .unwrap_or_default();
+        let mut inline_submit = false;
         ui.scope_builder(egui::UiBuilder::new().max_rect(rect.shrink(3.)), |ui| {
             egui::ScrollArea::both()
                 .id_salt("native_parameters")
@@ -798,32 +809,59 @@ impl App {
                                     || r.name.to_lowercase().contains(&self.filter.to_lowercase())
                                     || r.address.to_string().contains(&self.filter)
                             }) {
-                                if ui
+                                let selected = self.register == Some(r.address);
+                                let value = self
+                                    .values
+                                    .get(&r.address)
+                                    .map(|v| v.to_string())
+                                    .unwrap_or_else(|| "—".into());
+                                let editable = ready
+                                    && (r.writable() || (self.allow_defaults && r.default_only()));
+                                // Render every cell before combining clicks: short-circuit
+                                // boolean expressions would omit columns on a clicked frame.
+                                let address_clicked = ui
+                                    .selectable_label(selected, r.address.to_string())
+                                    .clicked();
+                                let name_clicked =
+                                    ui.selectable_label(selected, r.name.as_str()).clicked();
+                                let value_clicked = if selected && editable {
+                                    let response = ui
+                                        .add(egui::DragValue::new(&mut self.edit_value))
+                                        .on_hover_text(t(
+                                            e,
+                                            "双击输入数值，回车或点击保存/设置",
+                                            "Double-click to type; Enter or Save/Set to apply",
+                                        ));
+                                    inline_submit |= entered(ui, &response);
+                                    response.clicked()
+                                } else {
+                                    ui.selectable_label(selected, value.as_str()).clicked()
+                                };
+                                let region_clicked =
+                                    ui.selectable_label(selected, r.region.as_str()).clicked();
+                                let access_clicked = ui
                                     .selectable_label(
-                                        self.register == Some(r.address),
-                                        r.address.to_string(),
+                                        selected,
+                                        if r.writable() {
+                                            t(e, "读写", "RW")
+                                        } else if r.default_only() {
+                                            t(e, "默认", "Default")
+                                        } else {
+                                            t(e, "只读", "RO")
+                                        },
                                     )
-                                    .clicked()
+                                    .clicked();
+                                if (address_clicked
+                                    || name_clicked
+                                    || value_clicked
+                                    || region_clicked
+                                    || access_clicked)
+                                    && !selected
                                 {
                                     self.register = Some(r.address);
                                     self.edit_value =
                                         self.values.get(&r.address).copied().unwrap_or(0);
                                 }
-                                ui.label(&r.name);
-                                ui.label(
-                                    self.values
-                                        .get(&r.address)
-                                        .map(|v| v.to_string())
-                                        .unwrap_or_else(|| "—".into()),
-                                );
-                                ui.label(&r.region);
-                                ui.label(if r.writable() {
-                                    t(e, "读写", "RW")
-                                } else if r.default_only() {
-                                    t(e, "默认", "Default")
-                                } else {
-                                    t(e, "只读", "RO")
-                                });
                                 ui.end_row();
                             }
                         });
@@ -834,15 +872,26 @@ impl App {
             .and_then(|a| registers.iter().find(|r| r.address == a))
         {
             ui.put(
-                p.control(d, 1280),
+                p.rect([287., 271., 105., 19.]),
                 egui::Label::new(format!("{}: {}", register.address, register.name)).wrap(),
             );
-            let submitted = number(ui, p.control(d, 1277), &mut self.edit_value);
             let writable =
                 ready && (register.writable() || (self.allow_defaults && register.default_only()));
-            if (submitted && writable)
-                || button(ui, p.control(d, 1278), writable, t(e, "保存", "Save"))
-            {
+            let submitted = ui
+                .add_enabled_ui(writable, |ui| {
+                    number(ui, p.control(d, 1277), &mut self.edit_value)
+                })
+                .inner;
+            let action_label = if matches!(
+                register.region.as_str(),
+                "EPROM" | "EPROM1" | "DEFAULT" | "INFO"
+            ) {
+                t(e, "保存", "Save")
+            } else {
+                t(e, "设置", "Set")
+            };
+            let clicked = button(ui, p.control(d, 1278), writable, action_label);
+            if writable && (submitted || inline_submit || clicked) {
                 self.send(Command::Write(
                     register.address,
                     self.edit_value,
@@ -852,6 +901,13 @@ impl App {
         } else {
             button(ui, p.control(d, 1278), false, t(e, "保存", "Save"));
         }
+        ui.put(
+            p.rect([287., 235., 105., 35.]),
+            egui::Label::new(t(e,
+                "点击参数行，双击数值编辑；回车或保存/设置后写入。只读参数不能修改。",
+                "Select a row, double-click its value to edit. Enter or Save/Set applies it. Read-only values cannot be changed.",
+            )).wrap(),
+        );
         ui.scope_builder(
             egui::UiBuilder::new().max_rect(p.rect([287., 80., 105., 150.])),
             |ui| {

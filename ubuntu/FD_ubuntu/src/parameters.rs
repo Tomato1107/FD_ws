@@ -440,6 +440,18 @@ fn import_plan(
     Ok(operations)
 }
 
+/// Validate without touching the bus, so the editor can retain a rejected draft.
+/// The worker still constructs and validates its own plan before performing writes.
+pub fn validate_write(
+    protocol: Protocol,
+    device: &Device,
+    address: u16,
+    value: i32,
+    allow_defaults: bool,
+) -> Result<(), String> {
+    write_plan(protocol, device, address, value, allow_defaults).map(|_| ())
+}
+
 fn write_plan(
     protocol: Protocol,
     device: &Device,

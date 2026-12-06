@@ -20,7 +20,7 @@ def named(profile, names):
 
 
 def lock_address(protocol, device):
-    register = named(device.profile, ['Lock','锁标志'])
+    register = named(device.profile, ['Lock','EPROM Lock Sign','锁标志'])
     return 133 if protocol == Protocol.MODBUS else register.address if register else None
 
 
@@ -74,7 +74,7 @@ def _decode_regions(protocol, device, regions):
 
 
 def _response_level(bus, device, values):
-    register = named(device.profile,['Ack Level','应答状态级别'])
+    register = named(device.profile,['Ack Level','Status Return Level','应答状态级别'])
     if register:
         for address,value in values:
             if address == register.address:
@@ -219,7 +219,7 @@ def import_plan(protocol, device, file):
             adjusted.values[id_register.address-start] = device.id
         baud = named(device.profile,['baud rate','波特率'])
         settings = baud_settings(adjusted.values[baud.address-start],protocol) if baud and baud.region == region else None
-        response = named(device.profile,['Ack Level','应答状态级别'])
+        response = named(device.profile,['Ack Level','Status Return Level','应答状态级别'])
         response = adjusted.values[response.address-start] != 0 if response and response.region == region else None
         unlock(operations,protocol,device,region in ('INFO','DEFAULT'))
         if response is not None:
@@ -255,7 +255,7 @@ def write_plan(protocol, device, address, value, allow_defaults=False):
         torque = named(device.profile,['Torque Enable','扭矩开关'])
         if torque:
             operations.append(write(torque.address,0,protocol))
-    if register.name.lower() == 'ack level' or register.name == '应答状态级别':
+    if register.name.lower() in ('ack level', 'status return level') or register.name == '应答状态级别':
         operations.append(Operation('response',value=value != 0))
     operations.append(Operation('write',address,data))
     if is_id:

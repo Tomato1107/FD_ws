@@ -1,6 +1,7 @@
 """Original FD GDI chart and percentage progress rendering."""
 import ctypes as C
 import math
+from .plot_data import connect
 import win32gui as g
 from ctypes import wintypes as W
 G = C.WinDLL('gdi32')
@@ -89,8 +90,9 @@ def draw_plot(dc,rect,samples,enabled,offset=0,scale=8,upper=0,lower=0,position_
                         val = samples[-1-age][channel]
                         if val is None or not math.isfinite(val): previous=None; continue
                         pt = (w+offset-age*max(1,scale),h-25-math.trunc(val*sy))
-                        if previous is not None: segment(memory,w,h,previous,pt)
-                        previous = pt
+                        if previous is not None and connect(channel,previous[1],val):
+                            segment(memory,w,h,previous[0],pt)
+                        previous = (pt,val)
                 using_pen(0,3,COLORS[channel],curve)
         finally:
             g.SelectObject(memory,prevfont); g.DeleteObject(font)

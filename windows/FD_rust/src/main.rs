@@ -14,6 +14,8 @@ mod parameters;
 mod protocol;
 mod recording;
 mod worker;
+mod torque;
+mod plot_continuity;
 fn main() {
     let args: Vec<String> = std::env::args().collect();
     if let Some(index) = args.iter().position(|arg| arg == "--scan-check") {

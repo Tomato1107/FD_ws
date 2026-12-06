@@ -44,6 +44,7 @@ class Native:
         self.ready = False; self.dispatching = False; self.closing = False
         self.connected = self.busy = self.searching = self.moving = self.uploading = False
         self.selected = None; self.devices = []; self.protocols = {}; self.values = {}
+        self.torque_state = None
         self.register = None; self.protocol = Protocol.SC; self.mode = WriteMode.NORMAL
         self.allow_defaults = False; self.sequence = None; self.testing = False
         self.firmware = None; self.firmware_name = ''; self.hex_mode = FirmwareMode.BUS; self.hex_enabled = False
@@ -83,6 +84,9 @@ class Native:
         text(self.main,1298,'25'); si(self.main,1298,0xc5,3)
         columns(item(self.main,1172),[(self.say('ID号','ID'),40),(self.say('型号','Modle'),110)])
         d,p,f = self.pages
+        torque_control = item(d,1169)
+        gui.SetWindowLong(torque_control,con.GWL_STYLE,(gui.GetWindowLong(torque_control,con.GWL_STYLE)&~15)|6)
+        self.show_torque_state(None)
         for ident,value in {1258:0,1259:2047,1263:0,1264:0,1282:0,1283:1023,1284:2500,1286:4,1294:20,1288:0,1289:0,1290:0,1292:'record.txt',1295:0}.items(): text(d,ident,value)
         for ident in [1165,1167,1168,1077,1170,1247,1172]: text(d,ident,0)
         text(d,1166,'0.0 V'); text(d,1173,self.say('通信超时','Timeout'))
@@ -114,6 +118,9 @@ class Native:
     def post(self,name,*args): self.worker.post(name,*args)
     def queue(self,name,*args):
         if self.busy or self.closing: return
+        if name == 'write' and self.selected:
+            try: parameters.write_plan(self.protocol,self.selected,*args)
+            except ValueError as error: self.info(str(error),True); return
         self.popup = name in ['online_firmware','config_source','import_catalog']
         self.online_popup = name == 'online_firmware'
         if self.online_popup:
@@ -132,7 +139,12 @@ class Native:
             self.queue('select',ident)
         else: return
         text(self.main,1178,f'Select ID:{ident}' if self.en else f'选中ID:{ident}')
+    def show_torque_state(self,state):
+        self.torque_state=state
+        value=2 if state is None else int(state)
+        if si(self.pages[0],1169,0xf0) != value: si(self.pages[0],1169,0xf1,value)
     def clear_device(self):
+        self.show_torque_state(None); self.samples.clear(); self.invalidate_plot()
         self.pending_motion = None; self.pending_scan_selection=None; self.selected=None; self.register=None; self.values.clear()
         self.sequence=None; self.testing=False; self.stop_recording()
         text(self.pages[1],1277,''); text(self.pages[1],1280,'--'); text(self.pages[1],1031,self.say('通信超时','Timeout'))
@@ -201,7 +213,10 @@ class Native:
                     self.mode={1222:WriteMode.DEFERRED,1223:WriteMode.SYNC,1224:WriteMode.NORMAL}[ident]
                     for r in [1222,1223,1224]: check(h,r,r==ident)
                     self.update_enabled()
-                elif ident==1169: self.queue('torque',checked(h,ident),self.mode,self.sync_ids())
+                elif ident==1169:
+                    requested=not bool(self.torque_state)
+                    self.show_torque_state(self.torque_state)
+                    self.queue('torque',requested,self.mode,self.sync_ids())
                 elif ident==1260:
                     motion=self.motion(); si(h,1105,0x405,1,motion.position)
                     self.queue('move',motion,self.mode,self.sync_ids())
@@ -296,7 +311,7 @@ class Native:
     def render_parameters(self):
         h=item(self.pages[1],1276); send(h,0x1009)
         if self.selected:
-            for i,r in enumerate(self.selected.profile.registers): row(h,i,[r.address,r.name,'—',r.region,r.access])
+            for i,r in enumerate(self.selected.profile.registers): row(h,i,[r.address,r.name,'—',r.region,self.say('读写','RW') if r.writable() else self.say('默认','Default') if r.default_only() else self.say('只读','RO')])
     def update_parameter_values(self):
         if self.selected:
             for i,r in enumerate(self.selected.profile.registers): cell(item(self.pages[1],1276),i,2,self.values.get(r.address,'—'))
@@ -351,6 +366,7 @@ class Native:
                 else:
                     self.devices[existing]=device;cell(item(self.main,1172),existing,1,device.name)
             elif name=='device':
+                self.show_torque_state(None); self.samples.clear(); self.invalidate_plot()
                 protocol,device=args; self.stop_recording(); self.pending_motion=None; self.firmware=None; self.firmware_name=''
                 text(f,1266,''); self.protocol=protocol
                 self.hex_mode={Protocol.SC:FirmwareMode.BUS,Protocol.PWM:FirmwareMode.PWM,Protocol.MODBUS:FirmwareMode.MODBUS}[protocol]
@@ -366,6 +382,7 @@ class Native:
                 if index>=si(self.main,1172,0x1004): row(item(self.main,1172),index,[device.id,device.name])
                 else: cell(item(self.main,1172),index,1,device.name)
                 selected_row(item(self.main,1172),index); self.render_parameters()
+            elif name=='torque_state': self.show_torque_state(args[0])
             elif name=='device_cleared': self.clear_device()
             elif name=='id_changed':
                 old,new=args; self.devices=[x for x in self.devices if x.id!=old]; self.protocols.pop(old,None); self.render_devices()
@@ -483,6 +500,13 @@ class Native:
                 elif h==self.main and hdr.id==1172 and code==-2:
                     n=C.cast(l,C.POINTER(NMLISTVIEW)).contents
                     self.select_device_row(n.row)
+                elif h==self.pages[1] and hdr.id==1276 and code==-3:
+                    n=C.cast(l,C.POINTER(NMLISTVIEW)).contents
+                    if n.row>=0:
+                        self.select_register(n.row)
+                        editor=item(h,1277)
+                        if gui.IsWindowEnabled(editor):
+                            gui.SetFocus(editor); send(editor,0xb1,0,-1)
                 elif code==-101:
                     n=C.cast(l,C.POINTER(NMLISTVIEW)).contents
                     if n.row>=0 and n.new&2 and not n.old&2:

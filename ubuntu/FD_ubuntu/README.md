@@ -1,5 +1,7 @@
 # FD Ubuntu 22.04
 
+2026-12-06：最新对齐版可执行文件位于 [../bin/fd-ubuntu](../bin/fd-ubuntu)，本轮检查见 [功能对齐记录](../../FUNCTION_AUDIT_20261206.md)。下面的 0.1.3 deb 和便携安装包属于历史候选，尚未包含本轮修复。
+
 独立的 Ubuntu 22.04 x86_64 舵机调试版本。使用 Rust 实现，不需要 Windows、Wine、Python 或原版 FD.exe。三页为调试、编程、升级，支持中英文、SCServo/PWM/Modbus、曲线与 CSV、参数文件和固件文件。
 
 ## 安装

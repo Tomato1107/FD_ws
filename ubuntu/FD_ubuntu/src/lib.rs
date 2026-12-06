@@ -10,6 +10,8 @@ pub mod firmware;
 pub mod formats;
 pub mod parameters;
 pub mod platform;
+pub mod plot_continuity;
 pub mod protocol;
 pub mod recording;
+pub mod torque;
 pub mod worker;

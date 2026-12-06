@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-06",
+  "platform": "Ubuntu 22.04.5 x86_64, local Xvfb :98 (no independent guest)",
+  "binary": "/home/tomato/.local/opt/fd-ubuntu-0.1.3-parameter-fix/fd-ubuntu",
+  "sha256": "6f9f874b2f1db86e40300d817b2b4b31aeb594a3bf6379848f2c10476a0228b3",
+  "hardware_commands": false,
+  "ubuntu_tests": 106,
+  "windows_python_portable_tests": 103,
+  "windows_native_tests": false,
+  "final_simulated_p_gain": 48,
+  "checks": [
+    "row name and value selection",
+    "inline Enter write and readback",
+    "side editor Save write and readback",
+    "draft preserved during polling",
+    "read-only/default-edit gating",
+    "duplicate ID rejected without writes",
+    "out-of-range rejected without writes and without clearing selection",
+    "corrected draft accepted without reselection"
+  ]
+}

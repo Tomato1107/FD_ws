@@ -166,7 +166,7 @@ pub struct App {
     tab: usize,
     mode: WriteMode,
     motion: Motion,
-    torque_on: bool,
+    torque_state: Option<bool>,
     polling: bool,
     feedback: Option<Feedback>,
     feedback_failed: bool,
@@ -305,7 +305,7 @@ impl App {
                 speed: 0,
                 torque: 0,
             },
-            torque_on: false,
+            torque_state: None,
             polling: false,
             feedback: None,
             feedback_failed: false,
@@ -389,8 +389,18 @@ impl App {
             ));
             return false;
         }
-        if let Command::Write(address, value, _) = &command {
+        if let Command::Write(address, value, allow_defaults) = &command {
             if let Some(device) = &self.selected {
+                if let Err(error) = crate::parameters::validate_write(
+                    self.settings.protocol,
+                    device,
+                    *address,
+                    *value,
+                    *allow_defaults,
+                ) {
+                    self.error = Some(error);
+                    return false;
+                }
                 let index = self.devices.iter().position(|d| d.id == device.id);
                 if let Err(error) = crate::parameters::check_id_collision(
                     self.settings.protocol,
@@ -480,6 +490,7 @@ impl App {
                     self.status = "串口已打开 / Serial port open".into();
                 }
                 Event::Closed => {
+                    self.torque_state = None;
                     self.feedback_failed = false;
                     self.parameter_status = None;
                     self.parameter_feedback_failed = false;
@@ -516,6 +527,8 @@ impl App {
                     self.status = format!("ID {old} → {new}");
                 }
                 Event::Device(p, d) => {
+                    self.torque_state = None;
+                    self.samples.clear();
                     self.feedback_failed = false;
                     self.clear_firmware();
                     self.hex_mode = firmware_mode(p);
@@ -542,6 +555,8 @@ impl App {
                     self.feedback = None;
                 }
                 Event::DeviceCleared => {
+                    self.torque_state = None;
+                    self.samples.clear();
                     self.feedback_failed = false;
                     let progress = self.progress;
                     self.clear_firmware();
@@ -601,6 +616,8 @@ impl App {
                     }
                     self.feedback = Some(f);
                 }
+                // Polling updates the measured values, never the user's edit draft.
+                Event::TorqueState(state) => self.torque_state = state,
                 Event::Parameters(data) => self.values.extend(data),
                 Event::ParameterStatus(status) => {
                     self.parameter_status = status;

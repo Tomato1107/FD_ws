@@ -305,7 +305,10 @@ class SessionTests(unittest.TestCase):
         s = session(); s.poll, s.last = True, 0
         with patch.object(w.device, 'feedback', side_effect=TimeoutError('timeout')):
             s.tick(1)
-        self.assertFalse(s.poll); self.assertIn('Feedback stopped', events(s)[0][1])
+        self.assertFalse(s.poll)
+        observed = events(s)
+        self.assertIn(('torque_state', None), observed)
+        self.assertTrue(any(e[0] == 'error' and 'Feedback stopped' in e[1] for e in observed))
         s.poll = s.parameter_poll = s.communication = True; s.cancel.set(); s.tick(2)
         self.assertFalse(s.poll or s.parameter_poll or s.communication)
 

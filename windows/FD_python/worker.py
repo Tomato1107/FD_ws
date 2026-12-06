@@ -9,7 +9,7 @@ from queue import Empty, Queue
 from threading import Event, Thread, Lock
 from time import monotonic, perf_counter_ns
 
-from . import communication, config_store, device, firmware, formats, parameters
+from . import communication, config_store, device, firmware, formats, parameters, torque
 from .device import Motion
 from .protocol import Bus, Protocol, WriteMode
 from .firmware import FirmwareMode, UploadOptions
@@ -117,6 +117,7 @@ class Session:
         self.bus = self.catalog = self.device = self.sequence = None
         self.english = self.poll = self.parameter_poll = self.communication = False
         self.interval, self.last = .05, monotonic()
+        self.last_torque_check = monotonic()
         self.sweep_position, self.parameter_failures = 0, 0
         self.parameter_cache = {}
 
@@ -306,16 +307,31 @@ class Session:
                 on, ms = args
                 self.poll, self.interval = bool(on), min(60000, max(5, ms)) / 1000
                 return ''
-            case 'move' | 'torque':
+            case 'move':
                 value, mode, ids = args
                 self.check_sync(mode, ids)
                 bus, selected = self.selected()
-                (device.motion if name == 'move' else device.torque)(bus, selected, value, mode, ids)
-                return '运动指令已发送 / Motion sent' if name == 'move' else '扭矩指令已发送 / Torque sent'
+                device.motion(bus, selected, value, mode, ids)
+                return '运动指令已发送 / Motion sent'
+            case 'torque':
+                value, mode, ids = args
+                self.check_sync(mode, ids)
+                bus, selected = self.selected()
+                state, ok, message = torque.apply(bus, selected, value, mode, ids, self.cancellation.is_set)
+                self.emit('torque_state', state)
+                if not ok: raise ValueError(message)
+                return message
             case 'action':
                 bus, selected = self.selected()
-                bus.action(selected.id)
-                return '异步动作已执行 / Deferred action sent'
+                try:
+                    bus.action(selected.id)
+                finally:
+                    try: state = torque.read(bus, selected)
+                    except Exception: state = None
+                    self.emit('torque_state', state)
+                if state is None:
+                    raise ValueError('异步指令已发送，但扭矩状态未确认 / Action sent; torque state unconfirmed')
+                return '异步指令已发送，扭矩状态已刷新 / Action sent; torque state refreshed'
             case 'communication':
                 on, = args
                 if on:
@@ -559,6 +575,11 @@ class Session:
                 self.parameter_result(result=result)
         if self.cancelled():
             return
+        if (self.poll or self.parameter_poll) and self.device and now - self.last_torque_check >= .5:
+            self.last_torque_check = now
+            try: state = torque.read(self.bus, self.device)
+            except Exception: state = None
+            self.emit('torque_state', state)
         if self.poll and self.device and now - self.last >= self.interval:
             self.last = now
             started = perf_counter_ns()
@@ -567,6 +588,7 @@ class Session:
                 feedback = device.feedback(bus, selected)
             except Exception as exc:
                 self.poll = False
+                self.emit('torque_state', None)
                 self.emit('error', f'反馈已停止 / Feedback stopped: {exc}')
             else:
                 self.emit('feedback', feedback, (perf_counter_ns() - started) // 1000, bus.tx_bytes, bus.rx_bytes)

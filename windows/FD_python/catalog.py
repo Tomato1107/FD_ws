@@ -127,6 +127,28 @@ class Catalog:
     debug: list[DebugProfile] = field(default_factory=list)
 
     @classmethod
+    def desktop(cls, protocol, english):
+        base = cls.embedded(protocol, False)
+        return base.translated(cls.embedded(protocol, True)) if english else base
+
+    def translated(self, labels):
+        import copy, json
+        result = copy.deepcopy(self)
+        fallback = json.loads((Path(__file__).parent/'assets/register-labels-en.json').read_text(encoding='utf-8'))
+        for model in result.models:
+            label = next((m for m in labels.models if
+                (m.major,m.minor_start,m.minor_end,m.endian)==(model.major,model.minor_start,model.minor_end,model.endian)),None)
+            if label: model.name = label.name
+        for profile in result.profiles:
+            for register in profile.registers:
+                label = next((r for p in labels.profiles if p.major==profile.major
+                    and p.minor_start<=profile.minor_start and p.minor_end>=profile.minor_end
+                    and (p.endian==255 or profile.endian==255 or p.endian==profile.endian)
+                    for r in p.registers if r.address==register.address and r.width==register.width),None)
+                register.name = label.name if label else fallback.get(register.name, register.name)
+        return result
+
+    @classmethod
     def embedded(cls, protocol, english):
         name = {Protocol.SC: 'setup', Protocol.PWM: 'setup_pwm', Protocol.MODBUS: 'setup_modbus'}[protocol]
         return cls.parse_gbk((Path(__file__).parent / 'assets' / (name + ('_en' if english else '') + '.log')).read_bytes())

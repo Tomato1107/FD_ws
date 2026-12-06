@@ -426,7 +426,7 @@ fn temporary_timeout(
 
 fn unlock(bus: &mut Bus, device: &Device) -> Result<Option<u16>, String> {
     let torque = named_address(device, &["扭矩开关", "Torque Enable"]);
-    let lock = named_address(device, &["锁标志", "Lock"]);
+    let lock = named_address(device, &["锁标志", "Lock", "EPROM Lock Sign"]);
     if let Some(address) = torque {
         bus.write(device.id, address, &[0], WriteMode::Normal)?;
     }

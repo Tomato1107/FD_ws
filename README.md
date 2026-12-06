@@ -1,6 +1,12 @@
 # FD_ws
 
-FD 1.9.8.5 原版及三个逆向复刻版本的源码、可执行程序和验证记录。快照日期：2026-12-05。
+FD 1.9.8.5 原版及三个逆向复刻版本的源码、可执行程序和验证记录。更新日期：2026-12-06。
+
+## 2026-12-06 功能对齐
+
+三版源码已对齐参数编辑校验、扭矩使能读回、同步/异步结果、迟到应答接收、中英文完整配置与位置回绕分段。325 项自动测试、29,104 组参数编码/解码比较通过，详见 [功能与验收记录](FUNCTION_AUDIT_20261206.md) 和 [可重复验证](verification/alignment/README.md)。
+
+**最新可下载的 Ubuntu 程序是 [ubuntu/bin/fd-ubuntu](ubuntu/bin/fd-ubuntu)**，与本轮实际安装、验证的程序一致，构建标识为 `0.1.3-aligned-20261206`。Windows 两份 EXE 和 `0.1.3-native-candidate` 下的 deb、便携包、源码归档仍是历史版本，未包含本轮修改。Windows 需从最新源码重新构建；旧包的虚拟机验收记录不适用于新版 Ubuntu 程序。
 
 ## 版本和可执行文件
 
@@ -9,7 +15,7 @@ FD 1.9.8.5 原版及三个逆向复刻版本的源码、可执行程序和验证
 | 原版 FD 1.9.8.5 | Windows | [FD.exe](windows/FD1985-250729/FD.exe) | 原版仅有发布程序和随附配置 |
 | Rust 复刻 | Windows | [FD_rust.exe](windows/FD1985-250729/FD_rust.exe) | [FD_rust](windows/FD_rust/) |
 | Python 复刻 | Windows | [FD_python.exe](windows/FD1985-250729/FD_python.exe) | [FD_python](windows/FD_python/) |
-| Rust Ubuntu 复刻 0.1.3 | Ubuntu 22.04 x86_64 | [fd-ubuntu](ubuntu/bin/fd-ubuntu) | [FD_ubuntu](ubuntu/FD_ubuntu/) |
+| Rust Ubuntu 复刻 0.1.3 对齐版 | Ubuntu 22.04 x86_64 | [fd-ubuntu](ubuntu/bin/fd-ubuntu) | [FD_ubuntu](ubuntu/FD_ubuntu/) |
 
 GitHub 文件页面点击 **Download raw file** 下载程序；也可以克隆整个仓库。Windows Python 单文件 EXE 已包含运行时。Ubuntu 程序不依赖 Windows、Wine 或 Python，系统库及字体依赖请使用下面的 deb 安装。
 
@@ -34,7 +40,14 @@ cargo build --release --locked --manifest-path .\windows\FD_rust\Cargo.toml
 
 ## Ubuntu 22.04
 
-当前版本是 **0.1.3 可复核候选**：
+当前对齐版下载 [fd-ubuntu](ubuntu/bin/fd-ubuntu)，赋予执行权限后运行：
+
+```bash
+chmod +x ./fd-ubuntu
+./fd-ubuntu --offline --language zh
+```
+
+以下是 **0.1.3 历史候选包**，可提供系统依赖安装参考，但程序和源码归档不包含 2026-12-06 的对齐修复：
 
 - [deb 安装包](ubuntu/releases/0.1.3-native-candidate/fd-ubuntu_0.1.3_amd64.deb)
 - [便携包](ubuntu/releases/0.1.3-native-candidate/FD-Ubuntu-0.1.3-ubuntu22.04-x86_64.tar.gz)
@@ -53,7 +66,9 @@ Ubuntu 源码、设置、缓存和发布包与 Windows 分开。源码构建说�
 
 ## 验证边界
 
-Ubuntu 已在独立 Ubuntu 22.04.5 GNOME X11 虚拟机实际安装并操作，中英文布局、部分缩放及模拟串口/文件流程有截图和日志，106 项测试通过。218 项是中英文资源条目，包含标签和容器，不能作为全部功能通过的计数。原版和两份 Windows EXE 的摘要保持不变。
+本轮 Ubuntu 对齐版通过 115 项测试和本机 Xvfb 中英文实际界面/模拟串口检查；Windows Rust 核心 96 项、Python 可移植测试 114 项通过。Windows Rust 完整 Windows 目标类型检查通过，但 Windows 新 EXE 和原生运行验收未完成。
+
+历史 0.1.3 候选包曾在独立 Ubuntu 22.04.5 GNOME X11 虚拟机实际安装并操作，中英文布局、部分缩放及模拟串口/文件流程有截图和日志，106 项测试通过。新版未在独立 guest 复验。218 项是中英文资源条目，包含标签和容器，不能作为全部功能通过的计数。原版和两份 Windows EXE 的摘要保持不变。
 
 各版均没有获得“与原版完整等价”的结论。Ubuntu 实物 USB、真实运动、物理刷机/恢复、全部型号、厂家服务、Wayland 和其他主机尚未验收。Windows 检查范围见各自 README 和 [复刻对照与未验收项目](windows/FD1985-250729/复刻对照与未验收项目.md)。历史验收结论只对应当时的构建和检查条件。
 

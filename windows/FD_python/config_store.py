@@ -64,6 +64,13 @@ def filename(protocol, english):
 
 
 def load(protocol, english, source=Source.CACHE):
+    base = _load_raw(protocol, False, source)
+    if not english: return base
+    labels = _load_raw(protocol, True, source)
+    return base.translated(labels)
+
+
+def _load_raw(protocol, english, source=Source.CACHE):
     source = Source(source)
     if source == Source.EMBEDDED:
         return Catalog.embedded(protocol,english)
@@ -73,7 +80,9 @@ def load(protocol, english, source=Source.CACHE):
     except FileNotFoundError:
         if source == Source.CACHE:
             return Catalog.embedded(protocol,english)
-        raise
+        if english:
+            return Catalog.embedded(protocol, True)
+        return Catalog.parse_gbk((Path.cwd()/filename(protocol,True)).read_bytes())
 
 
 def all(english, source=Source.CACHE):
@@ -94,10 +103,17 @@ def store(path, data):
 def import_catalog(folder, english):
     files = []
     for protocol in [Protocol.SC,Protocol.PWM,Protocol.MODBUS]:
-        name = filename(protocol,english)
-        data = (Path(folder)/name).read_bytes()
+        canonical,translation = filename(protocol,False),filename(protocol,True)
+        path = Path(folder)/canonical
+        if not path.exists(): path = Path(folder)/translation
+        data = path.read_bytes()
         Catalog.parse_gbk(data)
-        files.append((name,data))
+        files.append((canonical,data))
+        path = Path(folder)/translation
+        if path.exists():
+            data = path.read_bytes()
+            Catalog.parse_gbk(data)
+            files.append((translation,data))
     for name,data in files:
         store(directory()/name,data)
     return '三个协议的离线配置已导入 / Imported all three offline catalogs'
@@ -143,8 +159,10 @@ def update(english, report):
     from .formats import parse_online_response
     failures,successes = [],0
     folder = directory()
-    for protocol in [Protocol.MODBUS,Protocol.PWM,Protocol.SC]:
-        name = filename(protocol,english)
+    languages = [False,True] if english else [False]
+    total = len(languages)*3
+    for protocol,language in [(p,l) for l in languages for p in [Protocol.MODBUS,Protocol.PWM,Protocol.SC]]:
+        name = filename(protocol,language)
         try:
             response = fetch_online(name)
             path = folder/name
@@ -176,5 +194,5 @@ def update(english, report):
             report(f'{name}: {error}')
             failures.append(f'{name}: {error}')
     if not successes:
-        raise RuntimeError(f'{successes}/3 配置检查成功；其余保留现有数据 / Existing data retained: '+ '; '.join(failures))
-    return f'{successes}/3 配置更新检查完成 / Catalog checks complete' + ('; '+ '; '.join(failures) if failures else '')
+        raise RuntimeError(f'{successes}/{total} 配置检查成功；其余保留现有数据 / Existing data retained: '+ '; '.join(failures))
+    return f'{successes}/{total} 配置更新检查完成 / Catalog checks complete' + ('; '+ '; '.join(failures) if failures else '')

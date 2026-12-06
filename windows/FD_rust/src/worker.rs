@@ -85,6 +85,7 @@ pub enum Event {
     ConnectionSettings(u32, u8),
     ScanProgress(u8),
     Feedback(Feedback, u128, u64, u64),
+    TorqueState(Option<bool>),
     Parameters(Vec<(u16, i32)>),
     ParameterStatus(Option<u8>),
     Firmware(FirmwareImage, String, String),
@@ -516,14 +517,20 @@ impl Session {
             }
             Command::Torque(on, mode, ids) => {
                 self.check_sync(mode, &ids)?;
+                let shutdown = self.shutdown.clone();
                 let (b, d) = self.selected()?;
-                device::torque(b, &d, on, mode, &ids)?;
-                Ok("扭矩指令已发送 / Torque sent".into())
+                let (state, result) = crate::torque::apply(b, &d, on, mode, &ids, || cancel.load(Ordering::Relaxed) || shutdown.load(Ordering::Acquire));
+                let _ = events.send(Event::TorqueState(state));
+                result
             }
             Command::Action => {
                 let (b, d) = self.selected()?;
-                b.action(d.id)?;
-                Ok("异步动作已执行 / Deferred action sent".into())
+                let result = b.action(d.id);
+                let state = crate::torque::read(b, &d).ok();
+                let _ = events.send(Event::TorqueState(state));
+                result?;
+                state.ok_or("异步指令已发送，但扭矩状态未确认 / Action sent; torque state unconfirmed")?;
+                Ok("异步指令已发送，扭矩状态已刷新 / Action sent; torque state refreshed".into())
             }
             Command::Communication(on) => {
                 self.selected()?;
@@ -1006,6 +1013,7 @@ fn run(
         parameter_failures: 0,
         parameter_cache: BTreeMap::new(),
     };
+    let mut last_torque_check = Instant::now();
     loop {
         if shutdown.load(Ordering::Acquire) {
             break;
@@ -1165,6 +1173,12 @@ fn run(
         if s.cancelled(&cancel, &events) {
             continue;
         }
+        if (s.poll || s.parameter_poll) && s.device.is_some()
+            && now.duration_since(last_torque_check) >= Duration::from_millis(500) {
+            last_torque_check = now;
+            let state = s.selected().and_then(|(b, d)| crate::torque::read(b, &d)).ok();
+            let _ = events.send(Event::TorqueState(state));
+        }
         if s.poll && s.device.is_some() && now.duration_since(s.last) >= s.interval {
             s.last = now;
             let start = Instant::now();
@@ -1177,6 +1191,7 @@ fn run(
                 }
                 Err(e) => {
                     s.poll = false;
+                    let _ = events.send(Event::TorqueState(None));
                     let _ =
                         events.send(Event::Error(format!("反馈已停止 / Feedback stopped: {e}")));
                 }
@@ -1644,6 +1659,91 @@ mod tests {
         }
     }
 
+    #[test]
+    fn torque_reports_readback_even_when_ack_is_lost_or_value_disagrees() {
+        for (ack, value, expected_ok, expected_state) in [
+            (true, Some(1), true, Some(true)),
+            (true, Some(0), false, Some(false)),
+            (false, Some(1), false, Some(true)),
+            (true, None, false, None),
+            (true, Some(2), false, None),
+        ] {
+            let replies = vec![if ack { crate::protocol::sc_frame(1, 0, &[]).unwrap() } else { vec![] },
+                value.map(|v| crate::protocol::sc_frame(1,0,&[v]).unwrap()).unwrap_or_default()];
+            let (bus, sent) = wire::scripted(Protocol::ScServo,replies);
+            let mut s=session();s.bus=Some(bus);s.device=Some(device(1));
+            let (tx,rx)=mpsc::channel();
+            let result=s.execute(Command::Torque(true,WriteMode::Normal,vec![]),&tx,&AtomicBool::new(false));
+            assert_eq!(result.is_ok(),expected_ok,"{result:?}");
+            assert!(matches!(rx.try_recv().unwrap(),Event::TorqueState(state) if state==expected_state));
+            let mut expected=crate::protocol::sc_write_frame(1,40,&[1],false).unwrap();
+            expected.extend(crate::protocol::sc_read_frame(1,40,1).unwrap());
+            assert_eq!(sent(),expected);
+        }
+    }
+    #[test]
+    fn deferred_torque_is_observed_only_after_action() {
+        let replies=vec![crate::protocol::sc_frame(1,0,&[]).unwrap(),crate::protocol::sc_frame(1,0,&[0]).unwrap(),
+                         crate::protocol::sc_frame(1,0,&[]).unwrap(),crate::protocol::sc_frame(1,0,&[1]).unwrap()];
+        let (bus,_)=wire::scripted(Protocol::ScServo,replies);
+        let mut s=session();s.bus=Some(bus);s.device=Some(device(1));let (tx,rx)=mpsc::channel();
+        let result=s.execute(Command::Torque(true,WriteMode::Deferred,vec![]),&tx,&AtomicBool::new(false)).unwrap();
+        assert!(result.contains("queued"));
+        assert!(matches!(rx.try_recv().unwrap(),Event::TorqueState(Some(false))));
+        s.execute(Command::Action,&tx,&AtomicBool::new(false)).unwrap();
+        assert!(matches!(rx.try_recv().unwrap(),Event::TorqueState(Some(true))));
+    }
+    #[test]
+    fn action_readback_handles_optional_late_ack_and_rejects_corruption() {
+        for late_ack in [false, true] {
+            let mut response = if late_ack { crate::protocol::sc_frame(1, 0, &[]).unwrap() } else { vec![] };
+            response.extend(crate::protocol::sc_frame(1, 0, &[1]).unwrap());
+            let (bus, _) = wire::scripted(Protocol::ScServo, vec![vec![], response]);
+            let mut s = session(); s.bus = Some(bus); s.device = Some(device(1));
+            let (tx, rx) = mpsc::channel();
+            s.execute(Command::Action, &tx, &AtomicBool::new(false)).unwrap();
+            assert!(matches!(rx.try_recv().unwrap(), Event::TorqueState(Some(true))));
+        }
+        let mut bad = crate::protocol::sc_frame(1, 0, &[]).unwrap();
+        *bad.last_mut().unwrap() ^= 1;
+        bad.extend(crate::protocol::sc_frame(1, 0, &[1]).unwrap());
+        let (mut bus, _) = wire::scripted(Protocol::ScServo, vec![bad]);
+        assert!(crate::torque::read(&mut bus, &device(1)).is_err());
+    }
+    #[test]
+    fn sync_torque_requires_all_targets_and_reports_selected_device() {
+        let replies=vec![vec![],crate::protocol::sc_frame(1,0,&[1]).unwrap(),crate::protocol::sc_frame(2,0,&[0]).unwrap()];
+        let (bus,sent)=wire::scripted(Protocol::ScServo,replies);
+        let mut s=session();s.bus=Some(bus);s.device=Some(device(1));
+        for id in [1,2] {s.found.insert(id,Protocol::ScServo);s.known.insert(id,device(id));}
+        let (tx,rx)=mpsc::channel();
+        let error=s.execute(Command::Torque(true,WriteMode::Sync,vec![1,2]),&tx,&AtomicBool::new(false)).unwrap_err();
+        assert!(error.contains("ID 2"));
+        assert!(matches!(rx.try_recv().unwrap(),Event::TorqueState(Some(true))));
+        let mut expected=crate::protocol::sc_sync_frame(&[1,2],40,&[1]).unwrap();
+        expected.extend(crate::protocol::sc_read_frame(1,40,1).unwrap());
+        expected.extend(crate::protocol::sc_read_frame(2,40,1).unwrap());assert_eq!(sent(),expected);
+    }
+    #[test]
+    fn torque_unknown_register_and_cancellation_do_not_write() {
+        let (mut bus,sent)=wire::scripted(Protocol::ScServo,vec![]);
+        let mut d=device(1);d.debug.torque_switch=0;
+        assert!(crate::torque::apply(&mut bus,&d,true,WriteMode::Normal,&[],||false).1.is_err());
+        d.debug.torque_switch=40;
+        assert!(crate::torque::apply(&mut bus,&d,true,WriteMode::Normal,&[],||true).1.is_err());
+        assert!(sent().is_empty());
+    }
+    #[test]
+    fn torque_reads_pwm_bytes_and_modbus_words() {
+        let mut d=device(1);d.debug.torque_switch=160;
+        let (mut bus,sent)=wire::scripted(Protocol::Pwm,vec![crate::protocol::sc_frame(1,0,&[1]).unwrap()]);
+        assert!(crate::torque::read(&mut bus,&d).unwrap());
+        assert_eq!(sent(),crate::protocol::sc_read_frame(1,160,1).unwrap());
+        let mut response=vec![1,3,2,0,1];response.extend(crate::protocol::crc16_modbus(&response).to_le_bytes());
+        let (mut bus,sent)=wire::scripted(Protocol::Modbus,vec![response]);
+        assert!(crate::torque::read(&mut bus,&d).unwrap());
+        assert_eq!(sent(),crate::protocol::modbus_read_frame(1,129,1).unwrap());
+    }
     mod wire {
         use crate::protocol::{Bus, Protocol};
         use serialport::{ClearBuffer, DataBits, FlowControl, Parity, SerialPort, StopBits};

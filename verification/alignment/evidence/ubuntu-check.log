@@ -1,0 +1,173 @@
+    Checking fd-ubuntu v0.1.3 (/home/tomato/workspace/FD_ws/ubuntu/FD_ubuntu)
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.58s
+   Compiling fd-ubuntu v0.1.3 (/home/tomato/workspace/FD_ws/ubuntu/FD_ubuntu)
+    Finished `test` profile [unoptimized + debuginfo] target(s) in 3.35s
+     Running unittests src/lib.rs (/home/tomato/.cache/fd-ubuntu-build/target/debug/deps/fd_ubuntu-5c5ecc4899d91518)
+
+running 103 tests
+test catalog::tests::bad_configuration_never_becomes_a_partial_catalog ... ok
+test communication::tests::zero_timer_resolution_does_not_panic_or_make_infinite_rate ... ok
+test config_store::tests::empty_response_does_not_retry_and_all_failures_are_error ... ok
+test communication::tests::original_rate_truncation_and_cumulative_failure_count ... ok
+test config_store::tests::invalid_payload_and_path_cannot_replace_existing_cache_or_date ... ok
+test catalog::tests::byte_order_disambiguates_overlapping_firmware ... ok
+test config_store::tests::failed_date_write_does_not_fail_stored_catalog ... ok
+test config_store::tests::matching_date_accepts_metadata_without_file_and_needs_one_get ... ok
+test config_store::tests::names_match_six_original_files ... ok
+test config_store::tests::null_retains_cache_and_retries_missing_file ... ok
+test catalog::tests::all_six_original_tables_are_complete ... ok
+test catalog::tests::signed_values_and_original_display_conversion ... ok
+test device::tests::feedback_offsets_signs_and_voltage_units ... ok
+test device::tests::original_goal_speed_and_csv_do_not_use_display_voltage ... ok
+test config_store::tests::linux_catalog_io_refuses_symlinks_and_preserves_their_targets ... ok
+test config_store::tests::linux_dates_persist_exact_text_without_losing_other_catalogs ... ok
+test firmware::tests::cancellation_after_ack_stops_next_block_and_restores_settings ... ok
+test firmware::tests::crc_and_frames_match_independent_vectors ... ok
+test firmware::tests::missing_open_ready_stops_before_firmware_write ... ok
+test firmware::tests::nak_reuses_payload_increments_sequence_and_restores_settings ... ok
+test catalog::tests::desktop_language_preserves_every_model_and_register_constraint ... ok
+test firmware::tests::invalid_images_and_precancel_do_not_touch_device ... ok
+test device::tests::all_identity_formats_and_catalog_resolution ... ok
+test firmware::tests::pwm_skips_string_handshake_and_keeps_baud ... ok
+test firmware::tests::restore_failure_is_reported_after_success ... ok
+test firmware::tests::retry_limit_timeout_and_bad_response_restore_settings ... ok
+test firmware::tests::open_toggles_lines_waits_for_c_and_uses_open_handshake ... ok
+test formats::tests::dat_retains_raw_bytes_and_requires_external_address ... ok
+test firmware::tests::sequence_wraps_at_256 ... ok
+test formats::tests::firmware_extensions_preserve_bytes_and_select_the_transfer_mode ... ok
+test formats::tests::hex_rejects_corruption_and_original_unsafe_cases ... ok
+test formats::tests::mdat_is_little_endian_even_for_big_endian_devices ... ok
+test formats::tests::online_invalid_content_cannot_become_a_file ... ok
+test formats::tests::rejects_parameter_overflow_and_trailing_data ... ok
+test formats::tests::online_object_and_nested_json_have_identical_content ... ok
+test formats::tests::xdat_matches_original_save_layout ... ok
+test formats::tests::hex_is_sorted_rebased_and_ff_padded ... ok
+test parameters::tests::actual_baud_tables_and_little_endian_modbus ... ok
+test device::tests::original_motion_packing_and_mode_rules ... ok
+test config_store::tests::requests_twice_uses_returned_name_preserves_date_text_and_partial_success ... ok
+test parameters::tests::collision_low_byte_comparison_does_not_replace_write_validation ... ok
+test firmware::tests::online_names_and_size_limits ... ok
+test parameters::tests::collision_uses_cached_ids_excluding_only_the_selected_row ... ok
+test parameters::tests::collision_uses_modbus_address_ten_and_sc_pwm_configured_id_address ... ok
+test parameters::tests::collision_does_not_filter_cached_devices_by_protocol_or_identity ... ok
+test parameters::tests::default_only_gate_differs_between_sc_pwm_and_modbus ... ok
+test parameters::tests::default_switch_does_not_bypass_read_only_or_range_checks ... ok
+test parameters::tests::import_preserves_device_id_and_modbus_factory_unlock ... ok
+test parameters::tests::invalid_last_segment_cannot_produce_a_write_plan ... ok
+test parameters::tests::poll_all_failures_do_not_invent_first_read_values ... ok
+test config_store::tests::english_import_updates_canonical_schema_and_validates_before_replacement ... ok
+test parameters::tests::plans_all_protocols_without_hardware ... ok
+test platform::tests::directories_writable_by_other_users_are_refused ... ok
+test platform::tests::symlink_files_and_directories_are_refused_without_changing_the_target ... ok
+test platform::tests::xdg_paths_are_absolute_and_do_not_escape_the_application ... ok
+test plot_continuity::tests::wrap_gaps_preserve_normal_motion_other_channels_and_multiturn ... ok
+test parameters::tests::single_writes_enforce_permissions_limits_and_new_id_for_relock ... ok
+test protocol::io_tests::firmware_adapter_emits_original_boot_frames_and_extracts_pwm_byte ... ok
+test protocol::io_tests::fragmented_reads_and_writes_preserve_status_and_counters ... ok
+test platform::tests::private_files_are_atomic_bounded_and_mode_0600 ... ok
+test parameters::tests::poll_uses_original_order_and_continues_failed_regions_for_all_protocols ... ok
+test protocol::io_tests::timeouts_and_bad_arguments_do_not_hang_or_write ... ok
+test protocol::io_tests::modbus_streaming_exception_broadcast_and_echo ... ok
+test protocol::io_tests::write_ack_broadcast_and_response_disabled_behavior ... ok
+test protocol::tests::modbus_checks_echo_count_crc_function_and_exceptions ... ok
+test protocol::tests::scservo_rejects_invalid_packets_and_preserves_status ... ok
+test protocol::tests::original_modbus_golden_frames ... ok
+test protocol::tests::original_scservo_golden_frames ... ok
+test recording::tests::append_resume_and_gbk_header ... ok
+test parameters::tests::parameter_mismatch_marker_only_classifies_complete_sc_modbus_identities ... ok
+test worker::tests::cancelled_page_updates_destination_without_hardware_then_resumes_correct_page ... ok
+test worker::tests::cancellation_disables_every_background_source_and_rejects_pending_write ... ok
+test config_store::tests::english_online_updates_schema_and_labels ... ok
+test worker::tests::failed_selection_clears_previous_device_before_protocol_change ... ok
+test worker::tests::deferred_torque_is_observed_only_after_action ... ok
+test worker::tests::cancelled_page_change_cannot_restore_pwm_torque_or_restart_polling ... ok
+test worker::tests::completion_wakeup_follows_done_and_shutdown_and_can_detach ... ok
+test worker::tests::online_firmware_failure_messages_match_original_and_never_emit_image ... ok
+test worker::tests::action_readback_handles_optional_late_ack_and_rejects_corruption ... ok
+test parameters::tests::desktop_language_keeps_parameter_writes_and_import_operations_identical ... ok
+test worker::tests::online_firmware_text_preserves_version_identity_and_metadata ... ok
+test worker::tests::online_firmware_success_has_original_message_and_four_line_image_description ... ok
+test worker::tests::persistent_shutdown_discards_queued_move_and_page_without_cancel ... ok
+test worker::tests::parameter_timeout_retains_device_and100ms_timer_and_recovers_status ... ok
+test worker::tests::partial_parameter_poll_keeps_old_values_and_sc_default_only_waits ... ok
+test worker::tests::parameter_status_uses_packet_flags_except_modbus_named_register ... ok
+test worker::tests::normal_select_retains_original_bilingual_status ... ok
+test worker::tests::pwm_page_entry_and_exit_write_configured_torque_address_once ... ok
+test worker::tests::partial_modbus_status_uses_cached_register_and_context_reset_discards_values ... ok
+test worker::tests::scan_mailbox_api_keeps_latest_and_ignores_shutdown_requests ... ok
+test worker::tests::shutdown_flag_finishes_without_queue_space_or_shutdown_command ... ok
+test worker::tests::non_pwm_and_absent_torque_register_do_not_write_on_page_changes ... ok
+test worker::tests::pwm_toggle_failure_does_not_start_parameter_polling ... ok
+test worker::tests::shutdown_signals_completion_and_disconnected_sender_also_finishes ... ok
+test worker::tests::torque_reads_pwm_bytes_and_modbus_words ... ok
+test worker::tests::torque_unknown_register_and_cancellation_do_not_write ... ok
+test worker::tests::sync_targets_must_be_present_and_compatible ... ok
+test worker::tests::scan_has_no_implicit_selection_and_clears_stale_mailbox ... ok
+test worker::tests::sync_torque_requires_all_targets_and_reports_selected_device ... ok
+test worker::tests::torque_reports_readback_even_when_ack_is_lost_or_value_disagrees ... ok
+test worker::tests::scan_cancel_shutdown_restore_selection_without_poll_or_more_probes ... ok
+test worker::tests::scan_cached_latest_selection_continues_and_consumes_final_boundary ... ok
+test parameters::tests::collision_matches_original_machine_code_cases ... ok
+
+test result: ok. 103 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 2.59s
+
+     Running unittests src/main.rs (/home/tomato/.cache/fd-ubuntu-build/target/debug/deps/fd_ubuntu-fc4411101f579fde)
+
+running 8 tests
+test ui_text::tests::compound_results_keep_counts_filenames_and_partial_failures ... ok
+test app::tests::persisted_settings_cannot_escape_supported_serial_limits ... ok
+test tests::arguments_validate_language_and_reject_unknown_options ... ok
+test app::tests::confirmed_csv_clear_rejects_symlinks_without_changing_the_target ... ok
+test ui_text::tests::visible_error_preserves_partial_writes_and_recovery_failures ... ok
+test app::tests::offline_guard_covers_every_vendor_request_command ... ok
+test ui_text::tests::language_selection_keeps_dynamic_paths_and_ids ... ok
+test app::native_ui::tests::original_dialog_layout_and_dual_axis_values_are_retained ... ok
+
+test result: ok. 8 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.01s
+
+     Running tests/linux_files.rs (/home/tomato/.cache/fd-ubuntu-build/target/debug/deps/linux_files-0af96bc2d320cf5e)
+
+running 1 test
+test user_file_boundaries_reject_links_and_oversized_files_without_changing_targets ... ok
+
+test result: ok. 1 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running tests/linux_serial.rs (/home/tomato/.cache/fd-ubuntu-build/target/debug/deps/linux_serial-0e88876166e2b8ff)
+
+running 3 tests
+test modbus_real_pty_checks_crc_and_converts_wire_words ... ok
+test scservo_real_pty_preserves_status_and_handles_fragmented_noisy_response ... ok
+test silent_real_pty_returns_within_the_configured_timeout ... ok
+
+test result: ok. 3 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.03s
+
+     Running unittests examples/alignment_snapshot.rs (/home/tomato/.cache/fd-ubuntu-build/target/debug/examples/alignment_snapshot-b001ce91d319ed9c)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests examples/device_compare.rs (/home/tomato/.cache/fd-ubuntu-build/target/debug/examples/device_compare-843d426585d4fd22)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests examples/firmware_compare.rs (/home/tomato/.cache/fd-ubuntu-build/target/debug/examples/firmware_compare-aeed97cc6ba61c61)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests examples/firmware_loop.rs (/home/tomato/.cache/fd-ubuntu-build/target/debug/examples/firmware_loop-cc00653542804ece)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+
+     Running unittests examples/protocol_compare.rs (/home/tomato/.cache/fd-ubuntu-build/target/debug/examples/protocol_compare-eae47a84338a5fd6)
+
+running 0 tests
+
+test result: ok. 0 passed; 0 failed; 0 ignored; 0 measured; 0 filtered out; finished in 0.00s
+

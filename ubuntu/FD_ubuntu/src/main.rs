@@ -1,8 +1,8 @@
 mod app;
 mod ui_text;
 use fd_ubuntu::{
-    communication, config_store, device, firmware, formats, parameters, platform, protocol,
-    recording, worker,
+    communication, config_store, device, firmware, formats, parameters, platform, plot_continuity,
+    protocol, recording, worker,
 };
 use std::path::PathBuf;
 

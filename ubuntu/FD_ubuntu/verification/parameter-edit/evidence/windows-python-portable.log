@@ -1,0 +1,8 @@
+.....................................................................Online firmware request failed: detailed network cause
+Online firmware request failed: detailed network cause
+..................................
+----------------------------------------------------------------------
+Ran 103 tests in 0.521s
+
+OK
+Excluded Windows-only GetTempPathW test: FD_python.tests.test_config_cache.ConfigCacheTests.test_directory_is_windows_gettemppath_root

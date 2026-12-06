@@ -1,0 +1,25 @@
+// Portable checks import the actual Windows core; no copied business logic.
+#[path = "../../../src/protocol.rs"]
+pub mod protocol;
+#[path = "../../../src/firmware.rs"]
+pub mod firmware;
+#[path = "../../../src/catalog.rs"]
+pub mod catalog;
+#[path = "../../../src/formats.rs"]
+pub mod formats;
+#[path = "../../../src/device.rs"]
+pub mod device;
+#[path = "../../../src/parameters.rs"]
+pub mod parameters;
+#[path = "../../../src/config_store.rs"]
+pub mod config_store;
+#[path = "../../../src/communication.rs"]
+pub mod communication;
+#[path = "../../../src/recording.rs"]
+pub mod recording;
+#[path = "../../../src/worker.rs"]
+pub mod worker;
+#[path = "../../../src/torque.rs"]
+pub mod torque;
+#[path = "../../../src/plot_continuity.rs"]
+pub mod plot_continuity;

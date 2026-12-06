@@ -273,6 +273,7 @@ struct Native {
     register: Option<u16>,
     mode: WriteMode,
     allow_defaults: bool,
+    torque_state: Option<bool>,
     sequence: Option<bool>,
     testing: bool,
     firmware: Option<FirmwareImage>,
@@ -317,6 +318,7 @@ impl Native {
             register: None,
             mode: WriteMode::Normal,
             allow_defaults: false,
+            torque_state: None,
             sequence: None,
             testing: false,
             firmware: None,
@@ -396,6 +398,10 @@ impl Native {
             ],
         );
         let d = self.pages[0];
+        let torque_control = GetDlgItem(d, 1169);
+        SetWindowLongPtrW(torque_control, GWL_STYLE,
+            (GetWindowLongPtrW(torque_control, GWL_STYLE) & !0xf) | BS_AUTO3STATE as isize);
+        self.show_torque_state(None);
         (*self.runtime).debug.set(d);
         for (id, value) in [
             (1258, "0"),
@@ -494,6 +500,14 @@ impl Native {
         if self.busy || self.closing {
             return;
         }
+        if let Command::Write(address, value, allow_defaults) = &c {
+            if let Some(device) = &self.selected {
+                if let Err(error) = crate::parameters::validate_write(self.protocol, device, *address, *value, *allow_defaults) {
+                    info(self.main, &error, true);
+                    return;
+                }
+            }
+        }
         self.action_popup = Action::from_command(&c);
         self.completion_popup = matches!(
             &c,
@@ -549,7 +563,17 @@ impl Native {
         } else { return; }
         text(self.main, 1178, &if self.en { format!("Select ID:{id}") } else { format!("选中ID:{id}") });
     }
+    unsafe fn show_torque_state(&mut self, state: Option<bool>) {
+        self.torque_state = state;
+        let value = state.map(usize::from).unwrap_or(2);
+        if SendDlgItemMessageW(self.pages[0], 1169, BM_GETCHECK, 0, 0) as usize != value {
+            SendDlgItemMessageW(self.pages[0], 1169, BM_SETCHECK, value, 0);
+        }
+    }
     unsafe fn clear_device(&mut self) {
+        self.show_torque_state(None);
+        (*self.runtime).samples.borrow_mut().clear();
+        invalidate(GetDlgItem(self.pages[0], 1250));
         self.pending_motion = None;
         self.pending_scan_selection = None;
         self.selected = None;
@@ -818,7 +842,9 @@ impl Native {
                     self.update_enabled();
                 }
                 1169 if notification == BN_CLICKED as u16 => {
-                    self.queue(Command::Torque(checked(h, id), self.mode, self.sync_ids()))
+                    let requested = !self.torque_state.unwrap_or(false);
+                    self.show_torque_state(self.torque_state);
+                    self.queue(Command::Torque(requested, self.mode, self.sync_ids()))
                 }
                 1260 if notification == BN_CLICKED as u16 => {
                     let motion = self.motion()?;
@@ -1156,6 +1182,9 @@ impl Native {
                     }
                 }
                 Event::Device(p, d) => {
+                    self.show_torque_state(None);
+                    (*self.runtime).samples.borrow_mut().clear();
+                    invalidate(GetDlgItem(self.pages[0], 1250));
                     self.stop_recording();
                     self.firmware = None;
                     self.firmware_name.clear();
@@ -1201,6 +1230,7 @@ impl Native {
                     SendMessageW(list, LVM_SETITEMSTATE, index, &item as *const _ as isize);
                     self.render_parameters();
                 }
+                Event::TorqueState(state) => self.show_torque_state(state),
                 Event::DeviceCleared => self.clear_device(),
                 Event::IdChanged(old, _) => {
                     self.devices.retain(|d| d.id != old);
@@ -1490,7 +1520,7 @@ impl Native {
                         r.name.clone(),
                         "—".into(),
                         r.region.clone(),
-                        r.access.clone(),
+                        if r.writable() { say(self.en,"读写","RW") } else if r.default_only() { say(self.en,"默认","Default") } else { say(self.en,"只读","RO") },
                     ],
                 );
             }
@@ -1695,6 +1725,16 @@ unsafe extern "system" fn dialog_proc(h: HWND, msg: u32, w: WPARAM, l: LPARAM) -
             } else if h == app.main && header.idFrom == 1172 && header.code == NM_CLICK {
                 let n = &*(l as *const NMLISTVIEW);
                 app.select_device_row(n.iItem);
+            } else if h == app.pages[1] && header.idFrom == 1276 && header.code == NM_DBLCLK {
+                let n = &*(l as *const NMLISTVIEW);
+                if n.iItem >= 0 {
+                    app.select_register(n.iItem as usize);
+                    let editor = GetDlgItem(h, 1277);
+                    if IsWindowEnabled(editor) != 0 {
+                        SetFocus(editor);
+                        SendMessageW(editor, EM_SETSEL, 0, -1);
+                    }
+                }
             } else if header.code == LVN_ITEMCHANGED {
                 let n = &*(l as *const NMLISTVIEW);
                 if n.uNewState & LVIS_SELECTED != 0
@@ -2221,6 +2261,29 @@ mod tests {
                 let mut msg: MSG = zeroed();
                 while PeekMessageW(&mut msg, null_mut(), 0, 0, PM_REMOVE) != 0 {}
             }
+        }
+    }
+    #[test]
+    fn torque_checkbox_waits_for_readback_and_clears_with_device() {
+        unsafe {
+            let ui = HiddenUi::new();
+            ui.runtime.app.borrow_mut().connected = true;
+            ui.event(Event::Device(Protocol::ScServo, test_device()));
+            let page = ui.runtime.app.borrow().pages[0];
+            assert_eq!(SendDlgItemMessageW(page, 1169, BM_GETCHECK, 0, 0), 2);
+            ui.event(Event::TorqueState(Some(true)));
+            // Simulate the native button's automatic state change before BN_CLICKED.
+            SendDlgItemMessageW(page, 1169, BM_SETCHECK, 2, 0);
+            ui.runtime.app.borrow_mut().command(page, 1169, BN_CLICKED as u16).unwrap();
+            assert!(matches!(ui.requests.try_recv().unwrap(), Command::Torque(false, WriteMode::Normal, _)));
+            assert_eq!(SendDlgItemMessageW(page, 1169, BM_GETCHECK, 0, 0), 1);
+            ui.event(Event::TorqueState(None));
+            assert_eq!(SendDlgItemMessageW(page, 1169, BM_GETCHECK, 0, 0), 2);
+            ui.event(Event::TorqueState(Some(false)));
+            assert_eq!(SendDlgItemMessageW(page, 1169, BM_GETCHECK, 0, 0), 0);
+            ui.event(Event::DeviceCleared);
+            assert_eq!(SendDlgItemMessageW(page, 1169, BM_GETCHECK, 0, 0), 2);
+            assert!(ui.runtime.samples.borrow().is_empty());
         }
     }
     #[test]

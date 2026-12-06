@@ -126,12 +126,23 @@ pub fn filename(p: Protocol, english: bool) -> String {
     )
 }
 pub fn load(p: Protocol, english: bool, source: Source) -> Result<Catalog, String> {
-    let path = match source {
+    let base = load_raw(p, false, source)?;
+    if !english { return Ok(base); }
+    // A missing translation must not hide devices or change write permissions.
+    let labels = load_raw(p, true, source)?;
+    base.translated(&labels)
+}
+fn load_raw(p: Protocol, english: bool, source: Source) -> Result<Catalog, String> {
+    let mut path = match source {
         Source::Cached => directory()?.join(filename(p, english)),
         Source::Local => std::env::current_dir()
             .map_err(|e| e.to_string())?
             .join(filename(p, english)),
     };
+    if source == Source::Local && !path.try_exists().map_err(|e| e.to_string())? {
+        if english { return Catalog::embedded(p, true); }
+        path.set_file_name(filename(p, true));
+    }
     match std::fs::read(&path) {
         Ok(bytes) => Catalog::parse_gbk(&bytes).map_err(|e| format!("{}: {e}", path.display())),
         Err(e) if e.kind() == std::io::ErrorKind::NotFound && source == Source::Cached => {
@@ -159,15 +170,29 @@ fn store(path: &Path, bytes: &[u8]) -> Result<(), String> {
     }
     std::fs::rename(&temporary, path).map_err(|e| e.to_string())
 }
-pub fn import(folder: &Path, english: bool) -> Result<String, String> {
+pub fn import(folder: &Path, _english: bool) -> Result<String, String> {
+    import_into(folder, &directory()?)
+}
+fn import_into(folder: &Path, cache: &Path) -> Result<String, String> {
+    // Validate every file before replacing any cache. Imports carry schema in both languages.
     let mut files = vec![];
     for p in [Protocol::ScServo, Protocol::Pwm, Protocol::Modbus] {
-        let name = filename(p, english);
-        let bytes = std::fs::read(folder.join(&name)).map_err(|e| format!("{name}: {e}"))?;
+        let canonical = filename(p, false);
+        let translation = filename(p, true);
+        let mut path = folder.join(&canonical);
+        if !path.try_exists().map_err(|e| e.to_string())? {
+            path = folder.join(&translation);
+        }
+        let bytes = std::fs::read(&path).map_err(|e| format!("{}: {e}", path.display()))?;
         Catalog::parse_gbk(&bytes)?;
-        files.push((name, bytes));
+        files.push((canonical, bytes));
+        let path = folder.join(&translation);
+        if path.try_exists().map_err(|e| e.to_string())? {
+            let bytes = std::fs::read(&path).map_err(|e| format!("{}: {e}", path.display()))?;
+            Catalog::parse_gbk(&bytes)?;
+            files.push((translation, bytes));
+        }
     }
-    let cache = directory()?;
     for (name, bytes) in files {
         store(&cache.join(name), &bytes)?;
     }
@@ -221,8 +246,12 @@ fn update_with(
 ) -> Result<String, String> {
     let mut successes = 0;
     let mut failures = vec![];
-    for p in [Protocol::Modbus, Protocol::Pwm, Protocol::ScServo] {
-        let name = filename(p, english);
+    let languages = if english { vec![false, true] } else { vec![false] };
+    let total = languages.len() * 3;
+    for (p, language) in languages.into_iter().flat_map(|language| {
+        [Protocol::Modbus, Protocol::Pwm, Protocol::ScServo].map(|p| (p, language))
+    }) {
+        let name = filename(p, language);
         let result: Result<String, String> = (|| {
             let response = fetch(&name)?;
             if response.is_empty() {
@@ -265,7 +294,7 @@ fn update_with(
         }
     }
     let summary = format!(
-        "{successes}/3 配置更新检查完成 / Catalog checks complete{}",
+        "{successes}/{total} 配置更新检查完成 / Catalog checks complete{}",
         if failures.is_empty() {
             String::new()
         } else {
@@ -489,4 +518,37 @@ mod tests {
             assert_eq!(std::fs::read(&path).unwrap(), catalog());
         }
     }
+    #[test]
+    fn english_import_updates_canonical_schema_and_validates_before_replacement() {
+        let source = TestFolder::new();
+        let cache = TestFolder::new();
+        for p in [Protocol::ScServo, Protocol::Pwm, Protocol::Modbus] {
+            std::fs::write(source.0.join(filename(p, true)), catalog()).unwrap();
+        }
+        import_into(&source.0, &cache.0).unwrap();
+        for p in [Protocol::ScServo, Protocol::Pwm, Protocol::Modbus] {
+            assert_eq!(std::fs::read(cache.0.join(filename(p, false))).unwrap(), catalog());
+        }
+        std::fs::write(source.0.join("setup_pwm_en.log"), b"invalid").unwrap();
+        assert!(import_into(&source.0, &cache.0).is_err());
+        assert!(!cache.0.join("setup.previous").exists());
+        assert_eq!(std::fs::read(cache.0.join("setup.log")).unwrap(), catalog());
+    }
+    #[test]
+    fn english_online_updates_schema_and_labels() {
+        let folder = TestFolder::new();
+        let mut calls = Vec::new();
+        let result = update_with(true, &folder.0, |name| {
+            calls.push(name.to_string());
+            Ok(envelope(name, "new", catalog()))
+        }, |_| None, |_, _| Ok(()), |_| {}).unwrap();
+        assert!(result.starts_with("6/6"));
+        assert_eq!(calls.len(), 12);
+        for p in [Protocol::ScServo, Protocol::Pwm, Protocol::Modbus] {
+            for language in [false, true] {
+                assert!(folder.0.join(filename(p, language)).exists());
+            }
+        }
+    }
+
 }

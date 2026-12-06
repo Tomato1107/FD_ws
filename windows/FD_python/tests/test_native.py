@@ -220,3 +220,22 @@ def test_scan_check_cli_dispatches_without_starting_gui(monkeypatch):
     monkeypatch.setattr(native.Native,'run',lambda *args:(_ for _ in ()).throw(AssertionError('GUI must not start')))
     native.run()
     assert calls==[('COM5',1000000,'report.json',False)]
+
+def test_torque_checkbox_waits_for_readback_and_clears_with_device():
+    worker=IdleWorker();app=Native(False,worker);app.info=lambda *args:None;app.create(False)
+    try:
+        page=app.pages[0]
+        assert si(page,1169,0xf0)==2
+        worker.events.put(('torque_state',True));app.drain()
+        si(page,1169,0xf1,2)
+        app.command(page,1169,0)
+        assert worker.commands[-1][0:2]==('torque',False)
+        assert si(page,1169,0xf0)==1
+        worker.events.put(('torque_state',None));app.drain()
+        assert si(page,1169,0xf0)==2
+        worker.events.put(('torque_state',False));app.drain()
+        assert si(page,1169,0xf0)==0
+        app.clear_device()
+        assert si(page,1169,0xf0)==2 and not app.samples
+    finally:
+        app.busy=False;app.close();app.drain()

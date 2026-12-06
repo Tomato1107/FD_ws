@@ -1,0 +1,58 @@
+{
+  "result": "PASS",
+  "implementations": [
+    "Ubuntu Rust",
+    "Windows Rust actual core",
+    "Windows Python"
+  ],
+  "cases": [
+    {
+      "protocol": "ScServo",
+      "english": false,
+      "models": 77,
+      "profiles": 6,
+      "registers": 321,
+      "conversions": 5378
+    },
+    {
+      "protocol": "ScServo",
+      "english": true,
+      "models": 77,
+      "profiles": 6,
+      "registers": 321,
+      "conversions": 5378
+    },
+    {
+      "protocol": "Pwm",
+      "english": false,
+      "models": 12,
+      "profiles": 7,
+      "registers": 334,
+      "conversions": 5708
+    },
+    {
+      "protocol": "Pwm",
+      "english": true,
+      "models": 12,
+      "profiles": 7,
+      "registers": 334,
+      "conversions": 5708
+    },
+    {
+      "protocol": "Modbus",
+      "english": false,
+      "models": 17,
+      "profiles": 4,
+      "registers": 218,
+      "conversions": 3466
+    },
+    {
+      "protocol": "Modbus",
+      "english": true,
+      "models": 17,
+      "profiles": 4,
+      "registers": 218,
+      "conversions": 3466
+    }
+  ]
+}

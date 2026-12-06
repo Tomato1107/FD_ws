@@ -94,51 +94,56 @@ fn header(fields: &[&str], line: usize) -> Result<(u16, u16, u16, u8), String> {
 }
 
 impl Catalog {
-    /// Display language must not remove devices or change register addresses and limits.
+    /// Keep schema and model coverage independent of display language.
     pub fn desktop(protocol: Protocol, english: bool) -> Result<Self, String> {
-        let mut catalog = Self::embedded(protocol, false)?;
+        let catalog = Self::embedded(protocol, false)?;
         if english {
-            let labels = Self::embedded(protocol, true)?;
-            let fallback: std::collections::BTreeMap<String, String> =
-                serde_json::from_str(include_str!("../assets/register-labels-en.json"))
-                    .map_err(|error| error.to_string())?;
-            for model in &mut catalog.models {
-                if let Some(label) = labels.models.iter().find(|m| {
-                    m.major == model.major
-                        && m.minor_start == model.minor_start
-                        && m.minor_end == model.minor_end
-                        && m.endian == model.endian
-                }) {
-                    model.name.clone_from(&label.name);
-                }
+            catalog.translated(&Self::embedded(protocol, true)?)
+        } else {
+            Ok(catalog)
+        }
+    }
+
+    pub fn translated(mut self, labels: &Self) -> Result<Self, String> {
+        let fallback: std::collections::BTreeMap<String, String> =
+            serde_json::from_str(include_str!("../assets/register-labels-en.json"))
+                .map_err(|error| error.to_string())?;
+        for model in &mut self.models {
+            if let Some(label) = labels.models.iter().find(|m| {
+                m.major == model.major
+                    && m.minor_start == model.minor_start
+                    && m.minor_end == model.minor_end
+                    && m.endian == model.endian
+            }) {
+                model.name.clone_from(&label.name);
             }
-            for profile in &mut catalog.profiles {
-                for register in &mut profile.registers {
-                    if let Some(label) = labels
-                        .profiles
-                        .iter()
-                        .filter(|p| {
-                            p.major == profile.major
-                                && p.minor_start <= profile.minor_start
-                                && p.minor_end >= profile.minor_end
-                                && (p.endian == 255
-                                    || profile.endian == 255
-                                    || p.endian == profile.endian)
-                        })
-                        .find_map(|p| {
-                            p.registers.iter().find(|r| {
-                                r.address == register.address && r.width == register.width
-                            })
-                        })
-                    {
-                        register.name.clone_from(&label.name);
-                    } else if let Some(label) = fallback.get(&register.name) {
-                        register.name.clone_from(label);
-                    }
+        }
+        for profile in &mut self.profiles {
+            for register in &mut profile.registers {
+                let label = labels
+                    .profiles
+                    .iter()
+                    .filter(|p| {
+                        p.major == profile.major
+                            && p.minor_start <= profile.minor_start
+                            && p.minor_end >= profile.minor_end
+                            && (p.endian == 255
+                                || profile.endian == 255
+                                || p.endian == profile.endian)
+                    })
+                    .find_map(|p| {
+                        p.registers
+                            .iter()
+                            .find(|r| r.address == register.address && r.width == register.width)
+                    });
+                if let Some(label) = label {
+                    register.name.clone_from(&label.name);
+                } else if let Some(label) = fallback.get(&register.name) {
+                    register.name.clone_from(label);
                 }
             }
         }
-        Ok(catalog)
+        Ok(self)
     }
 
     pub fn embedded(protocol: Protocol, english: bool) -> Result<Self, String> {

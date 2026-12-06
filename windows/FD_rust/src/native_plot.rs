@@ -328,10 +328,12 @@ unsafe fn render(
                 previous = None;
                 continue;
             }
-            if let Some(start) = previous {
-                segment(hdc, rect, start, point);
+            if let Some((start, prior_value)) = previous {
+                if crate::plot_continuity::connect(channel, prior_value, value) {
+                    segment(hdc, rect, start, point);
+                }
             }
-            previous = Some(point);
+            previous = Some((point, value));
         }
     }
 }

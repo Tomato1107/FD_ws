@@ -221,7 +221,7 @@ def temporary_timeout(bus, action):
 
 def unlock(bus, device):
     torque_address = named_address(device, ['扭矩开关','Torque Enable'])
-    lock = named_address(device, ['锁标志','Lock'])
+    lock = named_address(device, ['锁标志','Lock','EPROM Lock Sign'])
     for address in [torque_address, lock]:
         if address is not None:
             bus.write(device.id, address, b'\0', WriteMode.NORMAL)

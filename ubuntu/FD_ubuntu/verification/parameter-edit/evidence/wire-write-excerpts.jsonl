@@ -1,0 +1,95 @@
+{"time": 1796488491.6430821, "kind": "rx", "hex": "ffff0107000300000903e8"}
+{"time": 1796488491.6431558, "kind": "tx", "hex": "ffff0104032800cf"}
+{"time": 1796488491.643173, "kind": "write", "id": 1, "protocol": "sc", "address": 40, "data": "00", "deferred": false}
+{"time": 1796488491.6434839, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488491.7468412, "kind": "tx", "hex": "ffff0104033700c0"}
+{"time": 1796488491.7469547, "kind": "write", "id": 1, "protocol": "sc", "address": 55, "data": "00", "deferred": false}
+{"time": 1796488491.7475588, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488491.8478608, "kind": "tx", "hex": "ffff010503097b0072"}
+{"time": 1796488491.8479378, "kind": "write", "id": 1, "protocol": "sc", "address": 9, "data": "7b00", "deferred": false}
+{"time": 1796488491.8482864, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488491.9484985, "kind": "tx", "hex": "ffff0104033701bf"}
+{"time": 1796488491.9485953, "kind": "write", "id": 1, "protocol": "sc", "address": 55, "data": "01", "deferred": false}
+{"time": 1796488491.9500475, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488492.0560038, "kind": "tx", "hex": "ffff0104020005f3"}
+{"time": 1796488492.0560775, "kind": "rx", "hex": "ffff0107000300000903e8"}
+{"time": 1796488492.056161, "kind": "tx", "hex": "ffff0104020028d0"}
+{"time": 1796488492.0561872, "kind": "rx", "hex": "ffff012a000300000903010400017b000000505028e80300252520200000000000000001000000285050206400ba"}
+{"time": 1796488492.056237, "kind": "tx", "hex": "ffff010402281fb1"}
+{"time": 1796488492.0562623, "kind": "rx", "hex": "ffff0121000000000000000000e803000000000001ff0719807b007824000001ff075800dc"}
+{"time": 1796488530.749363, "kind": "rx", "hex": "ffff0107000300000903e8"}
+{"time": 1796488530.7494113, "kind": "tx", "hex": "ffff0104032800cf"}
+{"time": 1796488530.749429, "kind": "write", "id": 1, "protocol": "sc", "address": 40, "data": "00", "deferred": false}
+{"time": 1796488530.7497144, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488530.849983, "kind": "tx", "hex": "ffff0104033700c0"}
+{"time": 1796488530.850059, "kind": "write", "id": 1, "protocol": "sc", "address": 55, "data": "00", "deferred": false}
+{"time": 1796488530.8504143, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488530.95148, "kind": "tx", "hex": "ffff010403152db5"}
+{"time": 1796488530.951565, "kind": "write", "id": 1, "protocol": "sc", "address": 21, "data": "2d", "deferred": false}
+{"time": 1796488530.9537814, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488531.0522082, "kind": "tx", "hex": "ffff0104033701bf"}
+{"time": 1796488531.0522804, "kind": "write", "id": 1, "protocol": "sc", "address": 55, "data": "01", "deferred": false}
+{"time": 1796488531.0526397, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488531.1572647, "kind": "tx", "hex": "ffff0104020005f3"}
+{"time": 1796488531.1573377, "kind": "rx", "hex": "ffff0107000300000903e8"}
+{"time": 1796488531.1574173, "kind": "tx", "hex": "ffff0104020028d0"}
+{"time": 1796488531.1574366, "kind": "rx", "hex": "ffff012a000300000903010400017b000000505028e8030025252d200000000000000001000000285050206400ad"}
+{"time": 1796488531.157461, "kind": "tx", "hex": "ffff010402281fb1"}
+{"time": 1796488531.1574745, "kind": "rx", "hex": "ffff0121000000000000000000e803000000000001ff0719807b007824000001ff075800dc"}
+{"time": 1796488631.158583, "kind": "rx", "hex": "ffff0107000300000903e8"}
+{"time": 1796488631.1586998, "kind": "tx", "hex": "ffff0104032800cf"}
+{"time": 1796488631.1587145, "kind": "write", "id": 1, "protocol": "sc", "address": 40, "data": "00", "deferred": false}
+{"time": 1796488631.159008, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488631.259216, "kind": "tx", "hex": "ffff0104033700c0"}
+{"time": 1796488631.2592905, "kind": "write", "id": 1, "protocol": "sc", "address": 55, "data": "00", "deferred": false}
+{"time": 1796488631.2598026, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488631.3652043, "kind": "tx", "hex": "ffff010403152eb4"}
+{"time": 1796488631.3653173, "kind": "write", "id": 1, "protocol": "sc", "address": 21, "data": "2e", "deferred": false}
+{"time": 1796488631.3658228, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488631.470385, "kind": "tx", "hex": "ffff0104033701bf"}
+{"time": 1796488631.4704716, "kind": "write", "id": 1, "protocol": "sc", "address": 55, "data": "01", "deferred": false}
+{"time": 1796488631.470918, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488631.573597, "kind": "tx", "hex": "ffff0104020005f3"}
+{"time": 1796488631.5738091, "kind": "rx", "hex": "ffff0107000300000903e8"}
+{"time": 1796488631.5739732, "kind": "tx", "hex": "ffff0104020028d0"}
+{"time": 1796488631.5740006, "kind": "rx", "hex": "ffff012a000300000903010400017b000000505028e8030025252e200000000000000001000000285050206400ac"}
+{"time": 1796488631.5740314, "kind": "tx", "hex": "ffff010402281fb1"}
+{"time": 1796488631.5740473, "kind": "rx", "hex": "ffff0121000000000000000000e803000000000001ff0719807b007824000001ff075800dc"}
+{"time": 1796488838.2897568, "kind": "rx", "hex": "ffff0107000300000903e8"}
+{"time": 1796488838.2898438, "kind": "tx", "hex": "ffff0104032800cf"}
+{"time": 1796488838.2898607, "kind": "write", "id": 1, "protocol": "sc", "address": 40, "data": "00", "deferred": false}
+{"time": 1796488838.2901611, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488838.3905792, "kind": "tx", "hex": "ffff0104033700c0"}
+{"time": 1796488838.3906827, "kind": "write", "id": 1, "protocol": "sc", "address": 55, "data": "00", "deferred": false}
+{"time": 1796488838.391186, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488838.491907, "kind": "tx", "hex": "ffff010403152fb3"}
+{"time": 1796488838.49199, "kind": "write", "id": 1, "protocol": "sc", "address": 21, "data": "2f", "deferred": false}
+{"time": 1796488838.4923637, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488838.5925045, "kind": "tx", "hex": "ffff0104033701bf"}
+{"time": 1796488838.5925882, "kind": "write", "id": 1, "protocol": "sc", "address": 55, "data": "01", "deferred": false}
+{"time": 1796488838.5929697, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488838.6936955, "kind": "tx", "hex": "ffff0104020005f3"}
+{"time": 1796488838.6937819, "kind": "rx", "hex": "ffff0107000300000903e8"}
+{"time": 1796488838.693886, "kind": "tx", "hex": "ffff0104020028d0"}
+{"time": 1796488838.693906, "kind": "rx", "hex": "ffff012a000300000903010400017b000000505028e8030025252f200000000000000001000000285050206400ab"}
+{"time": 1796488838.6939368, "kind": "tx", "hex": "ffff010402281fb1"}
+{"time": 1796488838.693952, "kind": "rx", "hex": "ffff0121000000000000000000e803000000000001ff0719807b007824000001ff075800dc"}
+{"time": 1796488883.207247, "kind": "rx", "hex": "ffff0107000300000903e8"}
+{"time": 1796488883.2073257, "kind": "tx", "hex": "ffff0104032800cf"}
+{"time": 1796488883.2073405, "kind": "write", "id": 1, "protocol": "sc", "address": 40, "data": "00", "deferred": false}
+{"time": 1796488883.2076707, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488883.3105187, "kind": "tx", "hex": "ffff0104033700c0"}
+{"time": 1796488883.3106163, "kind": "write", "id": 1, "protocol": "sc", "address": 55, "data": "00", "deferred": false}
+{"time": 1796488883.3133495, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488883.4112546, "kind": "tx", "hex": "ffff0104031530b2"}
+{"time": 1796488883.4113867, "kind": "write", "id": 1, "protocol": "sc", "address": 21, "data": "30", "deferred": false}
+{"time": 1796488883.411895, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488883.512043, "kind": "tx", "hex": "ffff0104033701bf"}
+{"time": 1796488883.5121324, "kind": "write", "id": 1, "protocol": "sc", "address": 55, "data": "01", "deferred": false}
+{"time": 1796488883.5126007, "kind": "rx", "hex": "ffff010200fc"}
+{"time": 1796488883.618214, "kind": "tx", "hex": "ffff0104020005f3"}
+{"time": 1796488883.6183162, "kind": "rx", "hex": "ffff0107000300000903e8"}
+{"time": 1796488883.6184428, "kind": "tx", "hex": "ffff0104020028d0"}
+{"time": 1796488883.6184788, "kind": "rx", "hex": "ffff012a000300000903010400017b000000505028e80300252530200000000000000001000000285050206400aa"}
+{"time": 1796488883.6185532, "kind": "tx", "hex": "ffff010402281fb1"}
+{"time": 1796488883.618569, "kind": "rx", "hex": "ffff0121000000000000000000e803000000000001ff0719807b007824000001ff075800dc"}

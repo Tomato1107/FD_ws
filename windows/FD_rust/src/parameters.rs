@@ -31,7 +31,7 @@ fn lock_address(protocol: Protocol, device: &Device) -> Option<u16> {
     if protocol == Protocol::Modbus {
         Some(133)
     } else {
-        named(&device.profile, &["Lock", "锁标志"]).map(|r| r.address)
+        named(&device.profile, &["Lock", "EPROM Lock Sign", "锁标志"]).map(|r| r.address)
     }
 }
 fn baud_settings(value: u16, protocol: Protocol) -> Result<(u32, u8), String> {
@@ -123,7 +123,10 @@ fn decode_regions(
     Ok(values)
 }
 fn response_level(bus: &mut Bus, device: &Device, values: &[(u16, i32)]) {
-    if let Some(register) = named(&device.profile, &["Ack Level", "应答状态级别"]) {
+    if let Some(register) = named(
+        &device.profile,
+        &["Ack Level", "Status Return Level", "应答状态级别"],
+    ) {
         if let Some((_, value)) = values
             .iter()
             .find(|(address, _)| *address == register.address)
@@ -398,9 +401,12 @@ fn import_plan(
             .filter(|r| r.region == region)
             .map(|r| baud_settings(adjusted.values[usize::from(r.address - start)], protocol))
             .transpose()?;
-        let response = named(&device.profile, &["Ack Level", "应答状态级别"])
-            .filter(|r| r.region == region)
-            .map(|r| adjusted.values[usize::from(r.address - start)] != 0);
+        let response = named(
+            &device.profile,
+            &["Ack Level", "Status Return Level", "应答状态级别"],
+        )
+        .filter(|r| r.region == region)
+        .map(|r| adjusted.values[usize::from(r.address - start)] != 0);
         unlock(
             &mut operations,
             protocol,
@@ -432,6 +438,18 @@ fn import_plan(
         operations.extend([Operation::Command(9), Operation::Command(8)]);
     }
     Ok(operations)
+}
+
+/// Validate without touching the bus, so the editor can retain a rejected draft.
+/// The worker still constructs and validates its own plan before performing writes.
+pub fn validate_write(
+    protocol: Protocol,
+    device: &Device,
+    address: u16,
+    value: i32,
+    allow_defaults: bool,
+) -> Result<(), String> {
+    write_plan(protocol, device, address, value, allow_defaults).map(|_| ())
 }
 
 fn write_plan(
@@ -485,7 +503,10 @@ fn write_plan(
             operations.push(write(torque.address, 0, protocol));
         }
     }
-    if r.name.eq_ignore_ascii_case("Ack Level") || r.name == "应答状态级别" {
+    if r.name.eq_ignore_ascii_case("Ack Level")
+        || r.name.eq_ignore_ascii_case("Status Return Level")
+        || r.name == "应答状态级别"
+    {
         operations.push(Operation::Response(value != 0));
     }
     operations.push(Operation::Write {
@@ -774,7 +795,7 @@ mod tests {
             &current,
             address,
             257,
-            &[current.clone()],
+            std::slice::from_ref(&current),
             None
         )
         .is_err());
@@ -888,6 +909,49 @@ mod tests {
                 Protocol::Pwm => ParameterKind::Dat,
             },
             segments,
+        }
+    }
+    #[test]
+    fn desktop_language_keeps_parameter_writes_and_import_operations_identical() {
+        for protocol in [Protocol::ScServo, Protocol::Pwm, Protocol::Modbus] {
+            let baseline = Catalog::desktop(protocol, false).unwrap();
+            let translated = Catalog::desktop(protocol, true).unwrap();
+            for (zh, en) in baseline.profiles.iter().zip(&translated.profiles) {
+                for names in [
+                    &["Lock", "EPROM Lock Sign", "锁标志"][..],
+                    &["Ack Level", "Status Return Level", "应答状态级别"][..],
+                    &["Torque Enable", "扭矩开关"][..],
+                ] {
+                    assert_eq!(
+                        named(zh, names).map(|r| r.address),
+                        named(en, names).map(|r| r.address)
+                    );
+                }
+            }
+            let zh = device(protocol);
+            let mut en = zh.clone();
+            en.profile = translated
+                .profile_for_endian(
+                    u16::from(zh.identity[0]),
+                    u16::from(zh.identity[1]),
+                    zh.endian,
+                )
+                .unwrap()
+                .clone();
+            let file = fixture(&zh, protocol);
+            assert_eq!(
+                import_plan(protocol, &zh, &file).unwrap(),
+                import_plan(protocol, &en, &file).unwrap()
+            );
+            for register in &zh.profile.registers {
+                let value = register.default.unwrap_or(0);
+                let first = write_plan(protocol, &zh, register.address, value, true);
+                let second = write_plan(protocol, &en, register.address, value, true);
+                assert_eq!(first.is_ok(), second.is_ok());
+                if let (Ok(first), Ok(second)) = (first, second) {
+                    assert_eq!(first, second, "{protocol:?} address {}", register.address);
+                }
+            }
         }
     }
     #[test]

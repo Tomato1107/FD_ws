@@ -347,7 +347,14 @@ class Bus:
         for _ in range(4096):
             byte = self._read_exact(1, deadline)[0]
             if previous == byte == 255:
-                status, data = parse_sc_response(b"\xff\xff" + self._read_exact(count + 4, deadline), device_id, count)
+                header = self._read_exact(2, deadline)
+                if header[1] < 2: raise ValueError("SCServo response has an invalid length")
+                frame = b"\xff\xff" + header + self._read_exact(header[1], deadline)
+                # Optional Action ACKs may arrive after the following read starts.
+                if count > 0 and header[1] == 2 and parse_sc_response(frame, device_id, 0)[0] == 0:
+                    previous = 0
+                    continue
+                status, data = parse_sc_response(frame, device_id, count)
                 self.last_status = status
                 return data
             previous = byte

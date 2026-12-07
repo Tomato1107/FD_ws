@@ -13,5 +13,6 @@ pub mod platform;
 pub mod plot_continuity;
 pub mod protocol;
 pub mod recording;
+pub mod serial_ports;
 pub mod torque;
 pub mod worker;

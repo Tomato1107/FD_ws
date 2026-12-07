@@ -181,6 +181,7 @@ impl App {
                 egui::ComboBox::from_id_salt(id)
                     .width(rect.width() - 8.)
                     .selected_text(match id {
+                        1174 if self.settings.port.is_empty() => t(e, "请选择串口", "Select port"),
                         1174 => self.settings.port.clone(),
                         1173 => self.settings.baud.to_string(),
                         _ => ["NONE", "ODD", "EVEN"][self.settings.parity.min(2) as usize].into(),
@@ -196,7 +197,7 @@ impl App {
                                 ui.selectable_value(&mut self.settings.port, port.clone(), port);
                             }
                             if ui.button(t(e, "刷新端口", "Refresh ports")).clicked() {
-                                self.ports = protocol::ports();
+                                self.refresh_ports(true, false);
                             }
                         }
                         1173 => {
@@ -228,7 +229,7 @@ impl App {
         if button(
             ui,
             p.control(d, 1175),
-            !self.busy,
+            !self.busy && (self.connected || crate::serial_ports::is_device(&self.settings.port)),
             t(
                 e,
                 if self.connected { "关闭" } else { "打开" },

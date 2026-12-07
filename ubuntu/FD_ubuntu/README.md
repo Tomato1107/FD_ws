@@ -17,7 +17,9 @@ fd-ubuntu --offline --language zh
 
 ## 串口
 
-以普通用户运行。Linux 端口通常是 `/dev/ttyUSB0` 或 `/dev/ttyACM0`，也可在端口输入框填写 `/dev/serial/by-id/...`。点击刷新，选择波特率后打开串口并搜索。多个适配器时请自行选择。
+以普通用户运行。Linux 端口通常是 `/dev/ttyUSB0` 或 `/dev/ttyACM0`，也可在端口输入框填写 `/dev/serial/by-id/...`。列表每秒自动刷新，USB 设备优先显示，也可点击底部“刷新串口”。旧路径失效时仅预选唯一的 USB 转接板；多个适配器时请自行选择。选择波特率后打开串口并搜索。
+
+设备拔出时停止通信并清空旧设备状态；重新接好后需要再次点击打开和搜索，不会自动恢复运动。不存在的路径不能打开；能打开串口但搜索不到舵机时，提示检查独立电源、总线转接板、接线、波特率和 ID 范围。[串口恢复验证记录](verification/hotplug/README.md)。
 
 如果提示没有串口权限，运行 `sudo usermod -aG dialout "$USER"`，注销并重新登录，再连接设备。不要以 root 运行整个应用，不要把所有串口改为全局可写。WSL 还需要自行将 USB 设备连接到对应发行版；Windows COM 端口不能直接当作 Linux 端口。
 

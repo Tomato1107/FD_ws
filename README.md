@@ -6,7 +6,7 @@ FD 1.9.8.5 原版及三个逆向复刻版本的源码、可执行程序和验证
 
 三版源码已对齐参数编辑校验、扭矩使能读回、同步/异步结果、迟到应答接收、中英文完整配置与位置回绕分段。325 项自动测试、29,104 组参数编码/解码比较通过，详见 [功能与验收记录](FUNCTION_AUDIT_20261206.md) 和 [可重复验证](verification/alignment/README.md)。
 
-**最新可下载的 Ubuntu 程序是 [ubuntu/bin/fd-ubuntu](ubuntu/bin/fd-ubuntu)**，与本轮实际安装、验证的程序一致，构建标识为 `0.1.3-aligned-20261206`。Windows 两份 EXE 和 `0.1.3-native-candidate` 下的 deb、便携包、源码归档仍是历史版本，未包含本轮修改。Windows 需从最新源码重新构建；旧包的虚拟机验收记录不适用于新版 Ubuntu 程序。
+**最新可下载的 Ubuntu 程序是 [ubuntu/bin/fd-ubuntu](ubuntu/bin/fd-ubuntu)**，与本轮实际安装、验证的程序一致，构建标识为 `0.1.3-hotplug-20261206`。Windows 两份 EXE 和 `0.1.3-native-candidate` 下的 deb、便携包、源码归档仍是历史版本，未包含本轮修改。Windows 需从最新源码重新构建；旧包的虚拟机验收记录不适用于新版 Ubuntu 程序。
 
 ## 版本和可执行文件
 
@@ -66,7 +66,7 @@ Ubuntu 源码、设置、缓存和发布包与 Windows 分开。源码构建说�
 
 ## 验证边界
 
-本轮 Ubuntu 对齐版通过 115 项测试和本机 Xvfb 中英文实际界面/模拟串口检查；Windows Rust 核心 96 项、Python 可移植测试 114 项通过。Windows Rust 完整 Windows 目标类型检查通过，但 Windows 新 EXE 和原生运行验收未完成。
+Ubuntu 串口恢复补丁通过 121 项测试（见 [串口验证记录](ubuntu/FD_ubuntu/verification/hotplug/README.md)），此前对齐版通过 115 项测试和本机 Xvfb 中英文实际界面/模拟串口检查；Windows Rust 核心 96 项、Python 可移植测试 114 项通过。Windows Rust 完整 Windows 目标类型检查通过，但 Windows 新 EXE 和原生运行验收未完成。
 
 历史 0.1.3 候选包曾在独立 Ubuntu 22.04.5 GNOME X11 虚拟机实际安装并操作，中英文布局、部分缩放及模拟串口/文件流程有截图和日志，106 项测试通过。新版未在独立 guest 复验。218 项是中英文资源条目，包含标签和容器，不能作为全部功能通过的计数。原版和两份 Windows EXE 的摘要保持不变。
 

@@ -6,13 +6,13 @@
     "windows/FD1985-250729/FD.exe": "8518f15ba9e2499996f4ba4571452c4cac465257a866e6a72edee5af7b28209a",
     "windows/FD1985-250729/FD_rust.exe": "df851f181d8fdbaf3baa2f66d2c1508998690d1aaeca8f084bba7851c740e894",
     "windows/FD1985-250729/FD_python.exe": "acc7de366ad7fa27120d4cfa8d51847ab1b07dc6a019a3b260128f63b0d73360",
-    "ubuntu/bin/fd-ubuntu": "5ad4455b84c8d558ddf59d25e20a9cb5b7ea246f998aee4a8351176ae276de57"
+    "ubuntu/bin/fd-ubuntu": "7614bb143954361614eeb8069cd64afa64d6f05f221ae564b9ff89569d81d8ec"
   },
   "source_preserved": "Original FD.exe and historical release packages are preserved. The three reconstruction sources include the 2026-12-06 alignment fixes; they no longer match the historical source archives.",
-  "acceptance": "325 automated tests and 29,104 cross-platform conversion vectors passed. The updated Ubuntu binary was checked on local Xvfb with simulated serial devices. Windows native runtime, updated independent Ubuntu guest and physical-device acceptance remain incomplete. See FUNCTION_AUDIT_20261206.md.",
-  "ubuntu_build": "0.1.3-aligned-20261206",
+  "acceptance": "325 automated tests and 29,104 cross-platform conversion vectors passed. The updated Ubuntu binary was checked on local Xvfb with simulated serial devices. Windows native runtime, updated independent Ubuntu guest and physical-device acceptance remain incomplete. See FUNCTION_AUDIT_20261206.md. Subsequent Ubuntu hotplug patch: 121 Ubuntu tests and simulated GUI recovery passed; user reported physical operation restored, without a new full physical acceptance run.",
+  "ubuntu_build": "0.1.3-hotplug-20261206",
   "build_status": {
-    "ubuntu/bin/fd-ubuntu": "Updated aligned binary; local Chinese/English GUI and simulated-device checks passed.",
+    "ubuntu/bin/fd-ubuntu": "Aligned binary plus serial hotplug recovery; 121 Ubuntu tests, local Chinese/English GUI and simulated disconnect/reopen passed. See ubuntu/FD_ubuntu/verification/hotplug/README.md.",
     "windows/FD1985-250729/FD_rust.exe": "Historical binary; aligned source is newer. Windows target typecheck passed; EXE rebuild and native runtime checks pending.",
     "windows/FD1985-250729/FD_python.exe": "Historical binary; aligned source is newer. Portable tests passed; EXE rebuild and native runtime checks pending.",
     "ubuntu/releases/0.1.3-native-candidate": "Historical deb, portable package, source archive and guest validation; alignment fixes are not included."

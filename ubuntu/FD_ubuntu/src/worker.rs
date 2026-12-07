@@ -190,6 +190,29 @@ struct Session {
     parameter_cache: BTreeMap<u16, i32>,
 }
 impl Session {
+    fn disconnect_if_lost(&mut self, events: &Sender<Event>, cancel: &AtomicBool) -> bool {
+        let Some(error) = self
+            .bus
+            .as_ref()
+            .and_then(|bus| bus.check_connected().err())
+        else {
+            return false;
+        };
+        cancel.store(true, Ordering::Relaxed);
+        self.close(events);
+        let _ = events.send(Event::Error(error));
+        true
+    }
+    fn close(&mut self, events: &Sender<Event>) {
+        *self.scan_selection.lock().unwrap() = None;
+        self.stop_background(events);
+        self.device = None;
+        self.parameter_cache.clear();
+        self.found.clear();
+        self.known.clear();
+        self.bus = None;
+        let _ = events.send(Event::Closed);
+    }
     fn apply_scan_selection(
         &mut self,
         catalogs: &config_store::Catalogs,
@@ -258,6 +281,9 @@ impl Session {
             order.insert(0, 253);
         }
         for id in order {
+            if self.disconnect_if_lost(events, cancel) {
+                return Err(crate::serial_ports::DISCONNECTED.into());
+            }
             self.apply_scan_selection(catalogs, events, cancel);
             if cancel.load(Ordering::Relaxed) || self.shutdown.load(Ordering::Acquire) {
                 break;
@@ -277,6 +303,9 @@ impl Session {
             }
         }
         // Consume a click made during the final probe, after its Found result is cached.
+        if self.disconnect_if_lost(events, cancel) {
+            return Err(crate::serial_ports::DISCONNECTED.into());
+        }
         self.apply_scan_selection(catalogs, events, cancel);
         self.resume_scan_selection(cancel);
         if self.found.is_empty()
@@ -287,6 +316,12 @@ impl Session {
             let _ = events.send(Event::Error(
                 unknown.into_iter().take(5).collect::<Vec<_>>().join("; "),
             ));
+        }
+        if self.found.is_empty()
+            && !cancel.load(Ordering::Relaxed)
+            && !self.shutdown.load(Ordering::Acquire)
+        {
+            return Err("串口已打开，但未收到有效舵机应答。检查舵机独立电源、总线转接板、接线、波特率和 ID 范围。 / Port opened, but no valid servo reply. Check servo power, bus adapter, wiring, baud rate and ID range.".into());
         }
         Ok(if self.english { "Stop" } else { "停止" }.into())
     }
@@ -420,12 +455,7 @@ impl Session {
                 Ok(String::new())
             }
             Command::Close => {
-                *self.scan_selection.lock().unwrap() = None;
-                self.stop_background(events);
-                self.device = None;
-                self.parameter_cache.clear();
-                self.bus = None;
-                let _ = events.send(Event::Closed);
+                self.close(events);
                 Ok(String::new())
             }
             Command::Scan(start, end) => {
@@ -1018,6 +1048,7 @@ fn run(
         if shutdown.load(Ordering::Acquire) {
             break;
         }
+        s.disconnect_if_lost(&events, &cancel);
         match commands.recv_timeout(Duration::from_millis(5)) {
             Ok(Command::Shutdown) | Err(mpsc::RecvTimeoutError::Disconnected) => break,
             Ok(command) => {
@@ -1072,6 +1103,7 @@ fn run(
                     let _ = events.send(Event::Done(result));
                     wake_ui(&wakeup);
                 }
+                s.disconnect_if_lost(&events, &cancel);
             }
             Err(mpsc::RecvTimeoutError::Timeout) => {}
         }
@@ -1250,6 +1282,54 @@ mod tests {
             pwm: Catalog::embedded(Protocol::Pwm, false).unwrap(),
             modbus: Catalog::embedded(Protocol::Modbus, false).unwrap(),
         }
+    }
+    #[test]
+    fn empty_scan_distinguishes_open_port_from_servo_detection() {
+        let mut s = session();
+        let (bus, sent) = wire::scripted(Protocol::ScServo, vec![]);
+        s.bus = Some(bus);
+        let (tx, _) = mpsc::channel();
+        let error = s
+            .scan_with(
+                13,
+                13,
+                &tx,
+                &AtomicBool::new(false),
+                &scan_catalogs(),
+                |_, _, _| Err("Serial response timed out".into()),
+            )
+            .unwrap_err();
+        assert!(error.contains("no valid servo reply"));
+        assert!(s.bus.is_some());
+        assert!(sent().is_empty());
+    }
+    #[test]
+    fn close_clears_search_cache_and_blocks_queued_motion_after_disconnect() {
+        let mut s = session();
+        let (bus, sent) = wire::scripted(Protocol::ScServo, vec![]);
+        s.bus = Some(bus);
+        s.device = Some(device(13));
+        s.known.insert(13, device(13));
+        s.found.insert(13, Protocol::ScServo);
+        s.poll = true;
+        s.parameter_poll = true;
+        s.communication = true;
+        *s.scan_selection.lock().unwrap() = Some(13);
+        let (tx, rx) = mpsc::channel();
+        s.close(&tx);
+        assert!(s.bus.is_none() && s.device.is_none());
+        assert!(s.known.is_empty() && s.found.is_empty());
+        assert!(!s.poll && !s.parameter_poll && !s.communication);
+        assert!(s.scan_selection.lock().unwrap().is_none());
+        assert!(rx.try_iter().any(|e| matches!(e, Event::Closed)));
+        assert!(s
+            .execute(
+                Command::Torque(true, WriteMode::Normal, vec![]),
+                &tx,
+                &AtomicBool::new(true)
+            )
+            .is_err());
+        assert!(sent().is_empty());
     }
     #[test]
     fn scan_cached_latest_selection_continues_and_consumes_final_boundary() {

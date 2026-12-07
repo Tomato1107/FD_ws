@@ -75,6 +75,22 @@ pub fn message(value: &str, english: bool) -> String {
 
 pub fn error(value: &str, english: bool) -> String {
     let lower = value.to_lowercase();
+    if lower.contains("fd_serial_disconnected") {
+        return (if english {
+            "Serial device disconnected. Communication stopped. Reconnect USB, select the available port, then Open and Search again."
+        } else {
+            "串口设备已断开，通信已停止。接好 USB 后，选择当前串口，重新打开并搜索舵机。"
+        }).into();
+    }
+    if lower.contains("fd_serial_missing")
+        || lower.starts_with("cannot open ") && lower.contains("no such file")
+    {
+        return (if english {
+            "The selected serial port no longer exists. Reconnect USB and select an available port; its number may have changed."
+        } else {
+            "所选串口已不存在。请接好 USB 并选择当前串口；设备重插后编号可能改变。"
+        }).into();
+    }
     if lower.contains("fd_duplicate_id") {
         return (if english {
             "This ID already exists on the bus. Choose another ID."
@@ -160,6 +176,20 @@ pub fn error(value: &str, english: bool) -> String {
 #[cfg(test)]
 mod tests {
     use super::*;
+    #[test]
+    fn missing_and_disconnected_serial_ports_have_actionable_messages_in_both_languages() {
+        for error_text in [
+            "FD_SERIAL_MISSING: /dev/ttyUSB0",
+            "Cannot open /dev/ttyUSB0: No such file or directory",
+        ] {
+            assert!(error(error_text, false).contains("编号可能改变"));
+            assert!(error(error_text, true).contains("number may have changed"));
+        }
+        assert!(error("FD_SERIAL_DISCONNECTED: /dev/ttyUSB0", false).contains("通信已停止"));
+        assert!(
+            error("FD_SERIAL_DISCONNECTED: /dev/ttyUSB0", true).contains("Communication stopped")
+        );
+    }
     #[test]
     fn language_selection_keeps_dynamic_paths_and_ids() {
         assert_eq!(

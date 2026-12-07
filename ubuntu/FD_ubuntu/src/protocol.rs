@@ -4,6 +4,7 @@ use serde::{Deserialize, Serialize};
 use serialport::{ClearBuffer, DataBits, FlowControl, Parity, SerialPort, StopBits};
 use std::{
     io::{self, Read, Write},
+    os::fd::AsRawFd,
     time::{Duration, Instant},
 };
 
@@ -30,6 +31,7 @@ pub struct Bus {
     pub last_status: u8,
     response_level: bool,
     timeout: Duration,
+    presence: Option<crate::serial_ports::Presence>,
 }
 
 fn sc_id(id: u8, broadcast: bool) -> Result<(), String> {
@@ -297,6 +299,9 @@ impl Bus {
         if baud == 0 {
             return Err("Baud rate must be positive".into());
         }
+        if !crate::serial_ports::is_device(name) {
+            return Err(format!("{}: {name}", crate::serial_ports::MISSING));
+        }
         // 0x415530 adds a baud-dependent allowance to the configured timeout.
         let timeout =
             Duration::from_millis(timeout_ms.saturating_add(0x157c00 / u64::from(baud)).max(1));
@@ -306,9 +311,11 @@ impl Bus {
             .flow_control(FlowControl::None)
             .parity(parity(parity_value)?)
             .timeout(timeout)
-            .open()
+            .open_native()
             .map_err(|e| format!("Cannot open {name}: {e}"))?;
-        let mut bus = Self::from_port(port, protocol);
+        let presence = crate::serial_ports::Presence::capture(name, port.as_raw_fd())?;
+        let mut bus = Self::from_port(Box::new(port), protocol);
+        bus.presence = Some(presence);
         bus.set_dtr(true)?;
         bus.set_rts(false)?;
         bus.port
@@ -328,7 +335,12 @@ impl Bus {
             last_status: 0,
             response_level: true,
             timeout,
+            presence: None,
         }
+    }
+
+    pub fn check_connected(&self) -> Result<(), String> {
+        self.presence.as_ref().map_or(Ok(()), |p| p.check())
     }
 
     pub fn set_response_level(&mut self, enabled: bool) {
@@ -378,6 +390,7 @@ impl Bus {
             .map_err(|e| e.to_string())
     }
     pub fn clear_rx(&mut self) -> Result<(), String> {
+        self.check_connected()?;
         self.port
             .clear(ClearBuffer::Input)
             .map_err(|e| e.to_string())
@@ -385,6 +398,7 @@ impl Bus {
 
     /// A timeout returns zero; disconnected ports and other I/O failures return Err.
     pub fn read_raw(&mut self, buffer: &mut [u8]) -> Result<usize, String> {
+        self.check_connected()?;
         match self.port.read(buffer) {
             Ok(size) => {
                 self.rx_bytes = self.rx_bytes.saturating_add(size as u64);
@@ -405,6 +419,7 @@ impl Bus {
     pub fn write_raw(&mut self, mut bytes: &[u8]) -> Result<(), String> {
         let start = Instant::now();
         while !bytes.is_empty() {
+            self.check_connected()?;
             if start.elapsed() >= self.timeout {
                 return Err("Serial write timed out".into());
             }

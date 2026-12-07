@@ -1,0 +1,18 @@
+{
+  "binary_sha256": "7614bb143954361614eeb8069cd64afa64d6f05f221ae564b9ff89569d81d8ec",
+  "automated_tests": 121,
+  "fmt": "passed",
+  "clippy": "passed",
+  "gui": "installed binary, local Xvfb :98, Chinese and English, production worker and independent PTY peer",
+  "gui_cases": [
+    "open/search/select/read feedback",
+    "peer removal clears devices and feedback and reports disconnect",
+    "explicit reopen/search after same-path PTY replacement",
+    "Chinese/English rendered messages"
+  ],
+  "simulated_tx_read_frames": 848,
+  "simulated_write_frames": 0,
+  "physical": "CH340 enumerated as ttyUSB0 after reconnect. Read-only scan at 1 Mbps and 115200 had no valid replies; user subsequently reported device works. No further physical probing after that report.",
+  "independent_ubuntu_guest": "not run",
+  "windows": "unchanged"
+}

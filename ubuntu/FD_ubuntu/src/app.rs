@@ -3,7 +3,7 @@ use crate::{
     device::{Device, Feedback, Motion},
     firmware::FirmwareMode,
     formats::{FirmwareImage, ParameterFile},
-    protocol::{self, Protocol, WriteMode},
+    protocol::{Protocol, WriteMode},
     worker::{self, Command, Event, Sequence},
 };
 use eframe::egui::{self, Color32};
@@ -154,6 +154,8 @@ pub struct App {
     settings: Settings,
     worker: worker::Worker,
     ports: Vec<String>,
+    port_inventory: crate::serial_ports::Inventory,
+    ports_checked: Instant,
     connected: bool,
     initializing: bool,
     busy: bool,
@@ -242,10 +244,12 @@ impl App {
         if let Some(english) = options.english {
             settings.english = english;
         }
-        let ports = protocol::ports();
-        if settings.port.is_empty() && ports.len() == 1 {
-            settings.port = ports[0].clone();
-        }
+        let port_inventory = crate::serial_ports::available().unwrap_or_default();
+        settings.port = port_inventory.selection(
+            &settings.port,
+            crate::serial_ports::is_device(&settings.port),
+        );
+        let ports = port_inventory.names.clone();
         let worker = worker::spawn();
         let initializing = options.smoke_dir.is_none()
             && worker
@@ -288,6 +292,8 @@ impl App {
             settings,
             worker,
             ports,
+            port_inventory,
+            ports_checked: Instant::now(),
             connected: false,
             initializing,
             busy: initializing,
@@ -367,6 +373,31 @@ impl App {
                 files: vec![],
                 failure: None,
             }),
+        }
+    }
+    fn refresh_ports(&mut self, force: bool, editing: bool) {
+        if !force && self.ports_checked.elapsed() < Duration::from_secs(1) {
+            return;
+        }
+        self.ports_checked = Instant::now();
+        if let Ok(inventory) = crate::serial_ports::available() {
+            if !self.connected
+                && !self.busy
+                && !editing
+                && (force || inventory != self.port_inventory)
+            {
+                self.settings.port = inventory.selection(
+                    &self.settings.port,
+                    crate::serial_ports::is_device(&self.settings.port),
+                );
+            }
+            // Defer selection while a path is being typed; retry after focus leaves.
+            if !editing && !self.busy && !self.connected {
+                self.port_inventory = inventory;
+                self.ports.clone_from(&self.port_inventory.names);
+            } else {
+                self.ports = inventory.names;
+            }
         }
     }
     fn send(&mut self, command: Command) -> bool {
@@ -490,6 +521,9 @@ impl App {
                     self.status = "串口已打开 / Serial port open".into();
                 }
                 Event::Closed => {
+                    self.testing = false;
+                    self.sequence_update = None;
+                    self.samples.clear();
                     self.torque_state = None;
                     self.feedback_failed = false;
                     self.parameter_status = None;
@@ -875,6 +909,7 @@ impl eframe::App for App {
         let previous_tab = self.tab;
         let editing_at_frame_start = ctx.wants_keyboard_input();
         self.drain();
+        self.refresh_ports(false, editing_at_frame_start);
         let e = self.settings.english;
         if self.tab == 2
             && !ctx.wants_keyboard_input()
@@ -911,6 +946,21 @@ impl eframe::App for App {
             }
         }
         egui::TopBottomPanel::bottom("status").show(ctx, |ui| {
+            if !self.connected {
+                ui.horizontal_wrapped(|ui| {
+                    if ui.add_enabled(!self.busy, egui::Button::new(t(e, "刷新串口", "Refresh ports"))).clicked() {
+                        self.refresh_ports(true, false);
+                    }
+                    let valid = crate::serial_ports::is_device(&self.settings.port);
+                    ui.label(if valid {
+                        t(e, "串口已就绪，点击打开后搜索舵机。", "Port ready. Click Open, then Search for servos.")
+                    } else if self.port_inventory.usb.is_empty() {
+                        t(e, "未检测到 USB 串口：请接好数据线；列表每秒自动刷新。", "No USB serial adapter detected. Connect the data cable; the list refreshes every second.")
+                    } else {
+                        t(e, "请选择当前存在的串口；USB 转接板重插后编号可能改变。", "Select an available port; its number may change after reconnecting USB.")
+                    });
+                });
+            }
             ui.horizontal_wrapped(|ui| {
                 ui.add_enabled_ui(self.pending_file.is_none(), |ui| {
                     ui.menu_button(t(e, "设置", "Settings"), |ui| {
